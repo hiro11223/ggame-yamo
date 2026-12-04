@@ -161,6 +161,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:akari21/kingdoms-worst-mediator": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://akari21.itch.io/kingdoms-worst-mediator"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:akicodes/rule-of-3": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://akicodes.itch.io/rule-of-3"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:akilargie/last-missing": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -215,6 +233,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:alicetear/when-the-candle-dies": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://alicetear.itch.io/when-the-candle-dies"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:alnhirap/sound-travel": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
@@ -242,6 +269,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:anastasescucristian93-max/bucurestiul-mort": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://anastasescucristian93-max.itch.io/bucurestiul-mort"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:andriykodev/unholy-pepperoni": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -255,6 +291,15 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://andromedaghostgames.itch.io/nro"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:annuaicoder/behind-your-eyes-demo": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://annuaicoder.itch.io/behind-your-eyes-demo"
   ],
   "evidence": [],
   "method": "auto",
@@ -773,6 +818,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:cyanidetimegames/horsefield": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://cyanidetimegames.itch.io/horsefield"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:cyanisdabestofficial/scary-baboon-22-update-no-servers": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://cyanisdabestofficial.itch.io/scary-baboon-22-update-no-servers"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:d4rkw4tch/the-dungeon-remembers": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -804,6 +867,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://dave-3301.itch.io/lockshopdown"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:dawntown/winion-virus-demo": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://dawntown.itch.io/winion-virus-demo"
   ],
   "evidence": [],
   "method": "auto",
@@ -908,6 +980,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:dragonsnake51/limbo21": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://dragonsnake51.itch.io/limbo21"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:drozd-studios/the-usher-below": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -921,6 +1002,15 @@
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://dyskom.itch.io/fire-taming"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:dystopianserenity/catenberg": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://dystopianserenity.itch.io/catenberg"
   ],
   "evidence": [],
   "method": "auto",
@@ -989,10 +1079,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:ember-rose-games/dark-wood-leather": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://ember-rose-games.itch.io/dark-wood-leather"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:endyg45/lockdown": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
    "https://endyg45.itch.io/lockdown"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:escapebox/not-my-dad": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://escapebox.itch.io/not-my-dad"
   ],
   "evidence": [],
   "method": "auto",
@@ -1088,6 +1196,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:flappyxonline/flappy-x": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://flappyxonline.itch.io/flappy-x"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:flat-fighter/save-the-princess-syndrome-all-stars": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -1128,6 +1245,15 @@
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://frontier115studio.itch.io/the-seventh-night-funeral"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:gabithox/horrorexe": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://gabithox.itch.io/horrorexe"
   ],
   "evidence": [],
   "method": "auto",
@@ -1427,6 +1553,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:heyhappy-studio/azetin": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://heyhappy-studio.itch.io/azetin"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:hmzdev/dont-look-your-behind": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -1517,6 +1652,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:interiorfault/interiorfault": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://interiorfault.itch.io/interiorfault"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:invisiblemilk/your-new-roommate": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -1571,10 +1715,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:jankford/quackening-3d": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://jankford.itch.io/quackening-3d"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:jaydenchii/slice-of-life-warmindo": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
    "https://jaydenchii.itch.io/slice-of-life-warmindo"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:jaydram/do-not-reply": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://jaydram.itch.io/do-not-reply"
   ],
   "evidence": [],
   "method": "auto",
@@ -1598,10 +1760,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:jedi796/sprunki-phase-3-tud": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://jedi796.itch.io/sprunki-phase-3-tud"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:jimmy-jedi/dial-zero": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://jimmy-jedi.itch.io/dial-zero"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:jonathanfrakesjunior/belzebub-advance": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://jonathanfrakesjunior.itch.io/belzebub-advance"
   ],
   "evidence": [],
   "method": "auto",
@@ -1782,6 +1962,15 @@
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://kotach.itch.io/0333-store"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:krispocalypse/deadsector": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://krispocalypse.itch.io/deadsector"
   ],
   "evidence": [],
   "method": "auto",
@@ -2081,6 +2270,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:marquise-toomer/crater": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://marquise-toomer.itch.io/crater"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:maruhide/maruhide-night-watch-king": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
@@ -2117,10 +2315,37 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:medianochegames/leyendas-de-medianoche": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://medianochegames.itch.io/leyendas-de-medianoche"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:meganekun-e/lucidity": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://meganekun-e.itch.io/lucidity"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:megumih/under-the-blanket": {
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://megumih.itch.io/under-the-blanket"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:meiri/the-wormchelor": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://meiri.itch.io/the-wormchelor"
   ],
   "evidence": [],
   "method": "auto",
@@ -2314,6 +2539,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:noelnoah123/the-hollow": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://noelnoah123.itch.io/the-hollow"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:nomnomnami/date-senbei": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -2350,6 +2584,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:nuezenzo/peaje-13": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://nuezenzo.itch.io/peaje-13"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:null-sector/ghost-echo": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -2372,6 +2615,24 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://ohadianoush.itch.io/cut-again"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:okhhen/mold-rush": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://okhhen.itch.io/mold-rush"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:okhhen/monkeys": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://okhhen.itch.io/monkeys"
   ],
   "evidence": [],
   "method": "auto",
@@ -2638,6 +2899,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:pranavpras/the-hadal-zone": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://pranavpras.itch.io/the-hadal-zone"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:proteus1121/baby-monitor": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -2651,6 +2921,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://prototypefps.itch.io/ricka-the-false-rabbit-tapes"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:pugsgames/iwanttobeachild": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://pugsgames.itch.io/iwanttobeachild"
   ],
   "evidence": [],
   "method": "auto",
@@ -2795,6 +3074,15 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://regulatornzl.itch.io/quota-or-die"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:rengidev/echo-blind-thief": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://rengidev.itch.io/echo-blind-thief"
   ],
   "evidence": [],
   "method": "auto",
@@ -2948,6 +3236,15 @@
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
    "https://samuellences.itch.io/dead-frequency"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:santyanimations7776/strunkett": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://santyanimations7776.itch.io/strunkett"
   ],
   "evidence": [],
   "method": "auto",
@@ -3114,6 +3411,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:shotframe/gravewire": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://shotframe.itch.io/gravewire"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:shubh355/just-let-me-in": {
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
@@ -3145,6 +3451,15 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://silvrred.itch.io/lucerna-reliqua"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:simoncreates/3-2-1blink": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://simoncreates.itch.io/3-2-1blink"
   ],
   "evidence": [],
   "method": "auto",
@@ -3267,6 +3582,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:strrrannik/robi-robin-zon": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://strrrannik.itch.io/robi-robin-zon"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:sullyjrose/backroads": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://sullyjrose.itch.io/backroads"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:suzazai/tom-and-jerry": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -3375,6 +3708,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:techr904/patriot-defense": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://techr904.itch.io/patriot-defense"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:tenji-games/the-unreal": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -3402,6 +3744,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:the-bleeding-smiles/project": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://the-bleeding-smiles.itch.io/project"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:thebetterpotat0/in-case-of-emergency": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -3424,6 +3775,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://theegg467.itch.io/till-dawn-comes"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:thelazysavant/worlds-worst-job-interview": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://thelazysavant.itch.io/worlds-worst-job-interview"
   ],
   "evidence": [],
   "method": "auto",
@@ -3537,6 +3897,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:treehero901/trees-cloud-terror": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://treehero901.itch.io/trees-cloud-terror"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:triadotnet/kelas-malam": {
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
@@ -3577,6 +3946,15 @@
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
    "https://ucstudios.itch.io/condition-zero"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:umbrella6/badguy": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://umbrella6.itch.io/badguy"
   ],
   "evidence": [],
   "method": "auto",
@@ -3780,6 +4158,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:yama16/search-up-en-passant-field-trip-67-demo": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://yama16.itch.io/search-up-en-passant-field-trip-67-demo"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:yeonse250123/meari": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -3829,6 +4216,15 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://zajalist.itch.io/the-nightmare-of-responsibility"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:zerotracestudios/backrooms-infinite": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://zerotracestudios.itch.io/backrooms-infinite"
   ],
   "evidence": [],
   "method": "auto",
@@ -3935,6 +4331,21 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:1282760": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/1282760/",
+   "http://www.craftshop-arts.com/",
+   "http://www.craftshop-arts.com/press",
+   "http://www.craftshop-arts.com/presskit",
+   "http://www.craftshop-arts.com/press-kit",
+   "http://www.craftshop-arts.com/streaming",
+   "http://www.craftshop-arts.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:1285360": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
@@ -4012,6 +4423,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/1496970/",
    "https://mastersofmayhemgame.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:1557220": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/1557220/"
   ],
   "evidence": [],
   "method": "auto",
@@ -4176,6 +4596,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/1699710/",
    "https://playism.com/en/game/the-dream-of-a-cockspur/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:1734110": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/1734110/"
   ],
   "evidence": [],
   "method": "auto",
@@ -4505,6 +4934,18 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2113350": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2113350/",
+   "https://www.heartspellgame.com/",
+   "https://www.heartspellgame.com/press",
+   "https://www.heartspellgame.com/press-kit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2119590": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -4729,6 +5170,15 @@
    "https://store.steampowered.com/app/2313720/",
    "https://noun.town/",
    "https://noun.town/press"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2315020": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2315020/"
   ],
   "evidence": [],
   "method": "auto",
@@ -5344,6 +5794,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2672470": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2672470/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2701080": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -5418,6 +5877,16 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2765340/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2768380": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2768380/",
+   "http://www.ChuteApps.com"
   ],
   "evidence": [],
   "method": "auto",
@@ -5610,6 +6079,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2835460": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2835460/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2835650": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -5698,6 +6176,40 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2870790": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2870790/",
+   "https://playdumpstergang.com/",
+   "https://playdumpstergang.com/press",
+   "https://playdumpstergang.com/presskit",
+   "https://playdumpstergang.com/press-kit",
+   "https://playdumpstergang.com/streaming",
+   "https://playdumpstergang.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2871980": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2871980/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2873750": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2873750/",
+   "http://bitgolemgames.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2873810": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -5773,6 +6285,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2890910": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2890910/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2891940": {
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
@@ -5797,6 +6318,15 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2899240/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2906280": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2906280/"
   ],
   "evidence": [],
   "method": "auto",
@@ -5859,6 +6389,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2928770": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2928770/",
+   "https://www.beyondbooleans.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2933200": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -5878,6 +6418,16 @@
    "http://www.wyrmhall.com/press-kit",
    "http://www.wyrmhall.com/streaming",
    "http://www.wyrmhall.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2941360": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2941360/",
+   "https://monstershopgames.com/"
   ],
   "evidence": [],
   "method": "auto",
@@ -5938,6 +6488,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:2959010": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2959010/",
+   "https://lovish.dangenentertainment.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:2960770": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -5961,6 +6521,17 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2964280/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2964550": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2964550/",
+   "https://vr-realms.com/",
+   "https://vr-realms.com/faq"
   ],
   "evidence": [],
   "method": "auto",
@@ -6157,6 +6728,16 @@
    "https://store.steampowered.com/app/3010610/",
    "http://www.loveeternalgame.com",
    "http://www.loveeternalgame.com/presskit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3013460": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3013460/",
+   "https://drive.google.com/drive/folders/1GQaFi8hjsw04BuCpLix9OmXWi4AhKAkg"
   ],
   "evidence": [],
   "method": "auto",
@@ -6415,6 +6996,17 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3097510": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3097510/",
+   "https://www.nanuq.co.th/bounty-brawl-most-wanted",
+   "https://www.nanuq.co.th/press-kit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3100210": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -6514,6 +7106,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/3133010/",
    "https://nobrakesgames.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3135260": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3135260/"
   ],
   "evidence": [],
   "method": "auto",
@@ -6685,6 +7286,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3189790": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3189790/",
+   "https://sgradegames.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3199870": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -6708,6 +7319,16 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3207300/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3208910": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3208910/",
+   "https://www.poultrypartygames.com"
   ],
   "evidence": [],
   "method": "auto",
@@ -6843,6 +7464,15 @@
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3233130/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3234760": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3234760/"
   ],
   "evidence": [],
   "method": "auto",
@@ -6994,6 +7624,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3296990": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3296990/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3301370": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -7021,6 +7660,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3306920": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3306920/",
+   "https://www.guzzoproductions.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3307120": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -7028,6 +7677,16 @@
    "https://magicnotion.com",
    "https://magicnotion.com/press",
    "https://magicnotion.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3308200": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3308200/",
+   "https://www.midwestgames.com/game/tombwater"
   ],
   "evidence": [],
   "method": "auto",
@@ -7239,6 +7898,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3358170": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3358170/",
+   "https://bornmonkie.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3358340": {
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
@@ -7303,10 +7972,29 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3372090": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3372090/",
+   "http://tayfuntuna.com.tr/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3372990": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3372990/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3376020": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3376020/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7389,6 +8077,16 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3394770/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3395500": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3395500/",
+   "https://noffty.com/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7561,10 +8259,28 @@
   "method": "auto",
   "verdict": "ok"
  },
+ "steam:3439320": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3439320/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3444220": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3444220/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3446430": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3446430/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7583,6 +8299,15 @@
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3447620/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3447920": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3447920/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7725,6 +8450,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3485770": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3485770/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3486970": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3486970/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3489670": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -7739,6 +8482,16 @@
   "checked_urls": [
    "https://store.steampowered.com/app/3492120/",
    "https://surefire.games/press/legion-was-here/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3495110": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3495110/",
+   "https://rosesrot.carrd.co/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7792,6 +8545,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3514630": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3514630/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3516580": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3516580/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3520030": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -7810,6 +8581,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3528910": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3528910/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3529390": {
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
@@ -7823,6 +8603,15 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3529690/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3531630": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3531630/"
   ],
   "evidence": [],
   "method": "auto",
@@ -7987,11 +8776,30 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3564090": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3564090/",
+   "https://smokebreakgame.crd.co"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3564340": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3564340/",
    "https://www.joygame.com/en/select/steam-games/hold-your-king"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3565080": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3565080/"
   ],
   "evidence": [],
   "method": "auto",
@@ -8014,6 +8822,39 @@
   "evidence": [],
   "method": "auto",
   "verdict": "unknown"
+ },
+ "steam:3567620": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3567620/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3572020": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3572020/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "Playtime: 15 to 60 minutes ◆ Video Streaming Guidelines Streaming is allowed for both individuals and businesses without prior permission.",
+    "matched": [
+     "without prior permission"
+    ],
+    "url": "https://store.steampowered.com/app/3572020/"
+   },
+   {
+    "excerpt": "◆ Video Streaming Guidelines Streaming is allowed for both individuals and businesses without prior permission.",
+    "matched": [
+     "without prior permission"
+    ],
+    "url": "https://store.steampowered.com/app/3572020/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "conditional"
  },
  "steam:3573120": {
   "checked_at": "2026-11-15T12:45:14Z",
@@ -8038,6 +8879,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/3577630/",
    "http://www.eyesineverything.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3582360": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3582360/"
   ],
   "evidence": [],
   "method": "auto",
@@ -8279,6 +9129,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3618880": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3618880/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3621200": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -8338,6 +9197,24 @@
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3634430/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3636960": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3636960/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3638180": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3638180/"
   ],
   "evidence": [],
   "method": "auto",
@@ -8608,6 +9485,15 @@
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3691430/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3691640": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3691640/"
   ],
   "evidence": [],
   "method": "auto",
@@ -8884,6 +9770,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3746950": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3746950/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3748640": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -8930,6 +9825,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3774940": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3774940/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3775510": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
@@ -8952,6 +9856,15 @@
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3777270/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3777300": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3777300/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9033,6 +9946,15 @@
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3807550/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3808010": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3808010/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9140,6 +10062,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3825740": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3825740/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3826670": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -9219,6 +10150,16 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3834600/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3835650": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3835650/",
+   "https://unboundcreations.com/games/cleaning-up/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9343,6 +10284,23 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3863090": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3863090/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "You may also monetize that gameplay, but only by using the features on online video platforms.",
+    "matched": [
+     "you may also monetiz"
+    ],
+    "url": "https://store.steampowered.com/app/3863090/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "ok"
+ },
  "steam:3864450": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -9458,6 +10416,15 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3894170/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3894390": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3894390/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9599,6 +10566,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3919140": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3919140/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3919190": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -9624,6 +10600,15 @@
    "https://www.rhombicogames.com/game/consumption-line/",
    "https://www.rhombicogames.com/press",
    "https://www.rhombicogames.com/press-kit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3920890": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3920890/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9762,6 +10747,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:3954460": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3954460/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:3956170": {
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
@@ -9787,6 +10781,31 @@
    "https://midnightgamestudios.com/",
    "https://midnightgamestudios.com/press",
    "https://midnightgamestudios.com/press-kit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3962270": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3962270/",
+   "https://rogueduck.net",
+   "https://rogueduck.net/press",
+   "https://rogueduck.net/presskit",
+   "https://rogueduck.net/press-kit",
+   "https://rogueduck.net/streaming",
+   "https://rogueduck.net/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3962400": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3962400/",
+   "https://elsewheregame.net"
   ],
   "evidence": [],
   "method": "auto",
@@ -9838,6 +10857,28 @@
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3970920/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3971470": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3971470/",
+   "https://vfs.edu/",
+   "https://vfs.edu/press"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3971710": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3971710/",
+   "https://armorgamesstudios.com/",
+   "https://armorgamesstudios.com/press"
   ],
   "evidence": [],
   "method": "auto",
@@ -9911,6 +10952,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3987420/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3987620": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3987620/"
   ],
   "evidence": [],
   "method": "auto",
@@ -10158,6 +11208,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4024600": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4024600/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4033680": {
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
@@ -10205,6 +11264,15 @@
    "https://solarsuit.games/press-kit",
    "https://solarsuit.games/streaming",
    "https://solarsuit.games/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4046950": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4046950/"
   ],
   "evidence": [],
   "method": "auto",
@@ -10519,6 +11587,16 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4132210": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4132210/",
+   "http://zhamsters.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4132890": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -10669,6 +11747,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4152840": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4152840/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4154100": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -10716,6 +11803,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4159680": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4159680/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4161140": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -10757,6 +11853,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/4167960/",
    "https://www.jadenw.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4168280": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4168280/"
   ],
   "evidence": [],
   "method": "auto",
@@ -10827,10 +11932,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4181370": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4181370/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4181410": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4181410/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4182030": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4182030/"
   ],
   "evidence": [],
   "method": "auto",
@@ -11104,6 +12227,16 @@
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4226350/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4227090": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4227090/",
+   "https://blazingplanetstudio.com/"
   ],
   "evidence": [],
   "method": "auto",
@@ -11776,6 +12909,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4389810": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4389810/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4391590": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
@@ -11869,6 +13011,15 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4415740/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4416070": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4416070/"
   ],
   "evidence": [],
   "method": "auto",
@@ -12126,6 +13277,15 @@
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4479970/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4481110": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4481110/"
   ],
   "evidence": [],
   "method": "auto",
@@ -12404,6 +13564,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4559800": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4559800/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4562850": {
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
@@ -12458,10 +13627,45 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4566690": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4566690/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "As long as you follow the points above, videos and streams are very welcome.",
+    "matched": [
+     "streams are very welcome"
+    ],
+    "url": "https://store.steampowered.com/app/4566690/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "ok"
+ },
+ "steam:4567020": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4567020/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4568220": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4568220/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4571080": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4571080/"
   ],
   "evidence": [],
   "method": "auto",
@@ -12501,6 +13705,15 @@
   ],
   "method": "auto",
   "verdict": "ok"
+ },
+ "steam:4580120": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4580120/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
  },
  "steam:4580600": {
   "checked_at": "2026-11-15T02:24:04Z",
@@ -12648,6 +13861,15 @@
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4599500/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4601470": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4601470/"
   ],
   "evidence": [],
   "method": "auto",
@@ -12967,6 +14189,23 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4683530": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4683530/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "You are free to record or stream this game.",
+    "matched": [
+     "free to record"
+    ],
+    "url": "https://store.steampowered.com/app/4683530/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "ok"
+ },
  "steam:4691990": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -13013,6 +14252,15 @@
    "https://ducktalkgames.com/press-kit",
    "https://ducktalkgames.com/streaming",
    "https://ducktalkgames.com/faq"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4714820": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4714820/"
   ],
   "evidence": [],
   "method": "auto",
@@ -13197,6 +14445,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4814340": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4814340/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4815320": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -13280,6 +14537,15 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4835250/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4836310": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4836310/"
   ],
   "evidence": [],
   "method": "auto",
@@ -13429,6 +14695,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4895060": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4895060/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4895330": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -13570,6 +14845,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4945580": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4945580/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4945790": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
@@ -13592,6 +14876,15 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4969200/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4973950": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4973950/"
   ],
   "evidence": [],
   "method": "auto",
@@ -13743,6 +15036,16 @@
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5023090/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5023480": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5023480/",
+   "https://cuppakill.com"
   ],
   "evidence": [],
   "method": "auto",
@@ -14035,6 +15338,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5119790": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5119790/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5128170": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5128170/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5131440": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -14062,6 +15383,24 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5149240": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5149240/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5152560": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5152560/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5154340": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -14070,6 +15409,23 @@
   "evidence": [],
   "method": "auto",
   "verdict": "unknown"
+ },
+ "steam:5163250": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5163250/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "You are free to stream, broadcast, and upload videos of this game, including monetized content.",
+    "matched": [
+     "free to stream"
+    ],
+    "url": "https://store.steampowered.com/app/5163250/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "ok"
  },
  "steam:5167420": {
   "checked_at": "2026-11-19T11:35:35Z",
@@ -14144,6 +15500,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5239830": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5239830/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5259730": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -14165,10 +15530,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5273080": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5273080/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5279620": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5279620/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5283650": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5283650/"
   ],
   "evidence": [],
   "method": "auto",
@@ -14230,6 +15613,40 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5349710": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5349710/",
+   "https://hinanlab.com/games/fear-diagnosis/"
+  ],
+  "evidence": [
+   {
+    "excerpt": "Streaming and videos Streams and videos of this game (including the demo) are very welcome. No need to contact us or ask for permission.",
+    "matched": [
+     "ask for permission"
+    ],
+    "url": "https://store.steampowered.com/app/5349710/"
+   },
+   {
+    "excerpt": "No need to contact us or ask for permission. Live streams, recorded videos, clips and shorts are all fine Monetization (ads, donations, memberships, etc.) is allowed",
+    "matched": [
+     "ask for permission"
+    ],
+    "url": "https://store.steampowered.com/app/5349710/"
+   }
+  ],
+  "method": "auto",
+  "verdict": "conditional"
+ },
+ "steam:5356210": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5356210/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5356470": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -14266,11 +15683,30 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5393710": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5393710/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5394070": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5394070/",
    "https://hadwagames.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5397330": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5397330/",
+   "https://hesoworks.com"
   ],
   "evidence": [],
   "method": "auto",
@@ -14292,6 +15728,26 @@
   ],
   "method": "auto",
   "verdict": "ok"
+ },
+ "steam:5404590": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5404590/",
+   "https://lonosgames.com"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5405460": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5405460/",
+   "https://alawar.com/games/beholder-the-landlords-handbook"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
  },
  "steam:5450430": {
   "checked_at": "2026-11-19T11:35:35Z",
@@ -14315,6 +15771,15 @@
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5513980/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5520650": {
+  "checked_at": "2026-12-04T04:12:18Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5520650/"
   ],
   "evidence": [],
   "method": "auto",
