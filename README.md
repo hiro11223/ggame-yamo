@@ -1,6 +1,6 @@
 # yamo — 実況ネタ探索サイト ジェネレータ
 
-Steam と itch.io から実況向けのゲーム（ホラー / バカゲー など）を集め、
+Steam と itch.io から実況向けのゲーム（ホラー / リミナルスペース など）を集め、
 おすすめ順と配信可否つきの一覧ページを作ります。GitHub Actions で週2回自動更新し、GitHub Pages で公開します。
 
 - サーバーや外部DBは使いません。静的な HTML と JS だけです
@@ -72,12 +72,22 @@ categories:
       volume: 0.3                    # レビュー数の「ちょうど良さ」の重み
       recency: 0.3                   # 新しさの重み
       volume_sweet_spot: 150         # このレビュー数で volume が最大になる（少なめ＝出たばかりの作品が有利）
-      recency_half_life_years: 1.0   # 発売からこの年数で「新しさ」が半分になる（省略時 2.0）
+      recency_half_life_years: 0.25  # 発売からこの年数で「新しさ」が半分になる（省略時 2.0。短いほど上位が入れ替わりやすい）
     max_items: 1000                  # スコア上位この件数までを掲載
 ```
 
 - 1つの作品が複数のカテゴリに入ることがあります
 - タグ名は Steam のストアに表示される英語名です。実在しないタグを書くと、ページの「警告」に表示されます
+- Steam にタグがない題材は、`steam:` に `keywords_any` を書くと、タイトルか英語の短い説明文にどれかの語を含む作品だけに絞れます（大文字小文字は区別しない・部分一致）。広めのタグで集めてから絞る使い方です
+
+```yaml
+  liminal:
+    label: リミナルスペース
+    steam:
+      require_any: [Horror, Psychological Horror, Exploration, Walking Simulator, Atmospheric, Surreal]
+      keywords_any: [liminal, backroom, poolroom, dreamcore, weirdcore]
+    itch: { tags: [liminal, liminal-space, backrooms] }
+```
 - タグが実在するかは、手元で `python -m yamo check-tags` を実行しても確かめられます
 
 ### itch.io の設定
@@ -94,7 +104,8 @@ itch_scoring:                          # itch はレビュー数がないので�
   price: 0.2                           # 安さの重み
   tag_match: 0.3                       # カテゴリのタグにいくつ当てはまるか
   recency_half_life_days: 180          # この日数で「新しさ」が半分になる
-  feed_bonus: { top_rated: 25, popular: 15 } # 人気・高評価フィードに載っていれば加点
+  feed_bonus: { top_rated: 15, popular: 8 }  # 人気・高評価フィードに載っていれば加点
+  scale: 0.85                          # 基本点（新しさ・安さ・タグ）に掛ける倍率。1.0 だと itch が上位を独占しやすい
 ```
 
 - RSS は新しい作品から36件ずつしか返さないので、実行のたびに見つけた作品を蓄積していきます

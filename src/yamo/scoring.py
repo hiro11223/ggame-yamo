@@ -87,6 +87,6 @@ def itch_score(
     wanted = set(category_tags)
     tag_match = len(wanted & set(tags_matched)) / len(wanted) if wanted else 0.0
     total = weights.recency + weights.price + weights.tag_match
-    base = 100 * (weights.recency * recency + weights.price * price + weights.tag_match * tag_match) / total
+    base = 100 * weights.scale * (weights.recency * recency + weights.price * price + weights.tag_match * tag_match) / total
     bonus = sum(v for k, v in weights.feed_bonus.items() if k in feeds)
     return round(base + bonus, 1)

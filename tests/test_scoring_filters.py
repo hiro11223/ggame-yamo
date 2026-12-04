@@ -67,3 +67,13 @@ def test_final_filter_require_demo(cfg):
     cat.filters.require_demo = True
     assert filters.final_filter(_details(), 950, 50, cat, cfg.defaults)[1] == "デモなし"
     assert filters.final_filter(_details(has_demo=True), 950, 50, cat, cfg.defaults) == (True, "")
+
+
+def test_final_filter_keywords(cfg):
+    cat = cfg.categories["horror"].model_copy(deep=True)
+    cat.steam.keywords_any = ["liminal", "backroom"]
+    ff = lambda **kw: filters.final_filter(_details(**kw), 950, 50, cat, cfg.defaults)  # noqa: E731
+    assert ff(name="Escape the BACKROOMS", short_description="")[0]
+    assert ff(name="Quiet", short_description="Wander through liminal spaces.")[0]
+    assert ff(name="Quiet", short_description="A ghost story.")[1] == "キーワード不一致"
+    assert ff()[1] == "キーワード不一致"  # 名前も説明文もない

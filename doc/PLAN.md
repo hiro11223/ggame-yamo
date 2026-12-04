@@ -88,6 +88,7 @@
 3. 本フィルタ（価格・好評率・レビュー数・言語・デモ・発売日）とスコア計算。加点タグは各作品の上位20タグで判定します。
    - カテゴリごとにスコア上位 `max_items`（既定1000件）だけを掲載します。複数カテゴリに入る作品は、上位に入ったカテゴリのタブにだけ出します
    - 2026-11-15 の実測: 条件通過は horror 3,372件・bakage 3,734件で、掲載は各300件（重複を除いて552件）。条件通過の1割弱しか載っていなかったため、同日に各1000件へ上げました
+   - 2026-12-04: バカゲー（bakage）は使わないため廃止し、リミナルスペース（liminal）を追加。Steam に該当タグがない（全446タグを確認）ため、`steam.keywords_any` を追加し、雰囲気系タグで集めた作品をタイトル・英語の短い説明文のキーワードで絞る（本フィルタで「キーワード不一致」として除外）。実測で収集 48,321件 → 条件通過 118件。収集件数が増えるため `query_max_items` を 80000 に上げた
    - 掲載が約2,000件（埋め込みデータ約3MB）になるので、一覧は最初の200件だけ描き、表の下の「さらに表示」ボタンが画面に近づいたら200件ずつ足します（ボタンを押しても可）。タブ・絞り込み・並べ替えを変えると最初の200件から描き直します。PC での実測では、ホラー1,200件の初回描画が全件描画の約700msから約200msに減りました
 4. **appdetails** は、公式サイトURLを取るためだけに使います（StoreItem の `links` は SNS しか含まないため）。
    - 対象は掲載作品（各カテゴリ上位 `max_items` 件）だけで、スコア順に1件ずつ、上限 `max_new_fetch` 件。30日キャッシュです（公式サイトURLはほぼ変わらず、掲載1000件×2カテゴリでも週2回・1回300件で追いつくため）
@@ -210,24 +211,26 @@ categories:
       volume: 0.3            # レビュー数の「ちょうど良さ」
       recency: 0.3
       volume_sweet_spot: 150 # このレビュー数で volume が最大
-      recency_half_life_years: 1.0
+      recency_half_life_years: 0.25
     max_items: 1000          # スコア上位この件数までを掲載
-  bakage:
-    label: バカゲー
+  liminal:
+    label: リミナルスペース
     steam:
-      # 「笑い・ネタ」を直接表すタグのみ。Surreal / Experimental は範囲が広すぎるので使わない
-      require_any: [Funny, Comedy, Memes, Parody, Satire, Dark Humor, Dark Comedy]
-      exclude:     [Sexual Content]
-      bonus:       { Short: 5, Online Co-Op: 8, Local Multiplayer: 3, Physics: 3, Destruction: 3, Party Game: 3 }
-    itch: { tags: [funny, comedy, meme, parody] }
+      # Steam には「Liminal Space」タグがない。雰囲気系タグで広く集め、キーワードで絞る
+      require_any: [Horror, Psychological Horror, Survival Horror, Exploration, Walking Simulator,
+                    Atmospheric, Surreal, Mystery, Abstract]
+      exclude:     [Sexual Content, Nudity]
+      keywords_any: [liminal, backroom, poolroom, dreamcore, weirdcore]   # タイトルか英語説明文に含む作品だけ残す
+      bonus:       { Short: 5, Atmospheric: 3, Exploration: 3, Online Co-Op: 5 }
+    itch: { tags: [liminal, liminal-space, backrooms] }
     filters:
-      max_price_jpy: 1500
-      min_positive_ratio: 0.80
-      reviews: { min: 30, max: 5000 }
-    weights: { rating: 0.4, volume: 0.3, recency: 0.3, volume_sweet_spot: 150, recency_half_life_years: 1.0 }
+      max_price_jpy: 2000
+      min_positive_ratio: 0.75
+      reviews: { min: 10, max: 5000 }
+    weights: { rating: 0.4, volume: 0.3, recency: 0.3, volume_sweet_spot: 80, recency_half_life_years: 1.0 }
     max_items: 1000
 
-itch_scoring: { recency: 0.5, price: 0.2, tag_match: 0.3 }
+itch_scoring: { recency: 0.5, price: 0.2, tag_match: 0.3, feed_bonus: { top_rated: 15, popular: 8 }, scale: 0.85 }
 ```
 
 ### overrides例
@@ -244,9 +247,11 @@ itch_scoring: { recency: 0.5, price: 0.2, tag_match: 0.3 }
 
 - **Steam**: 100 × (rating × Wilson下限(好評率) + volume × V + recency × R) + bonus
   - V は、log10(レビュー数) が sweet_spot で最大になる釣鐘型です
-  - R は、発売からの経過で減衰します（`recency_half_life_years` で半減。既定 2年、設定例は 1年）
+  - R は、発売からの経過で減衰します（`recency_half_life_years` で半減。既定 2年、horror の設定例は 3か月）
+  - 2026-12-04: 1年だと週2回の更新で上位20件のうち1〜5件しか入れ替わらなかったため、horror は 0.25年（3か月）に短縮
   - 出たばかりの実況向き作品を優先するため、設定例では sweet_spot を 150 件と少なめにし、レビュー 5000 件超は除外しています
-- **itch**: 新しさ、価格（安いほど高い）、カテゴリタグの一致数を正規化して重み付けします
+- **itch**: 100 × scale × (新しさ・価格（安いほど高い）・カテゴリタグの一致数の重み付き平均) + フィード加点
+  - 2026-12-04: horror の上位100件のうち95件が itch で、Steam より上に居座っていた（無料・タグ一致の新作は基本点が100近く、さらに加点 +25/+15）。`scale: 0.85` を追加し、加点を +15/+8 に下げた。実データの試算では上位50件のうち itch は6件、上位100件では36件
   - Steamとは別基準なので、ページでは「itch基準」と明示します
   - 統合した作品は、Steam側のスコアを使います
 

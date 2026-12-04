@@ -122,6 +122,12 @@ def test_itch_score_components():
     assert _score(feeds=["popular", "top_rated", "newest"]) - _score() == 15
 
 
+def test_itch_score_scale_applies_to_base_only():
+    scaled = ItchScoringConfig(scale=0.5)
+    assert _score(weights=scaled) == round(_score() * 0.5, 1)
+    assert _score(weights=scaled, feeds=["top_rated"]) - _score(weights=scaled) == 10  # 加点は倍率の対象外
+
+
 def test_itch_filter():
     cfg = make_config()
     cat = cfg.categories["horror"]

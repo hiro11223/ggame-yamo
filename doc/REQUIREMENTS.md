@@ -1,7 +1,7 @@
 # 実況ネタ探索サイト 要件定義 v3
 
 ## 目的
-実況向けのゲーム(ホラー/バカゲー等)を Steam / itch.io から横断収集し、
+実況向けのゲーム(ホラー/リミナルスペース等)を Steam / itch.io から横断収集し、
 おすすめ順+配信可否つきの一覧ページを週2回自動更新で公開する。
 
 ## 構成
@@ -15,7 +15,8 @@
 
 ## カテゴリ(config.yaml で追加可能)
 - horror: Steamタグ例 Horror, Psychological Horror, Survival Horror, Atmospheric, Short / itchタグ例 horror
-- bakage: Steamタグ例 Funny, Comedy, Memes, Parody, Dark Humor, Physics, Party Game / itchタグ例 funny, comedy, meme, parody
+- liminal(リミナルスペース): Steam にタグがないため、Horror / Exploration / Walking Simulator / Atmospheric などで集め、タイトル・説明文のキーワード(liminal, backroom, poolroom, dreamcore, weirdcore)で絞る / itchタグ例 liminal, liminal-space, backrooms
+- (2026-12-04 に bakage(バカゲー)は利用しないため廃止)
 - カテゴリごとに: 含めるタグ、除外タグ、価格上限、好評率下限、レビュー数範囲、スコア重み
 - 1作品が複数カテゴリに属してよい
 - 起動時にタグ名の実在を検証し、存在しないタグは警告(0件の見逃し防止)
@@ -57,7 +58,7 @@
 - 30日経過した判定は「要再確認」表示。
 
 ## 出力ページ
-- カテゴリのタブ(horror / bakage / 全部)。
+- カテゴリのタブ(horror / liminal / 全部)。
 - 列: タイトル、サムネ、ソース、価格、好評率、レビュー数、タグ、デモ、対応言語、配信可否(+根拠)、スコア。
 - 並べ替え、配信可否・タグ・言語での絞り込み(クライアントサイドJS)。
 - NEW: 前回の出力に存在しなかった作品に付与。

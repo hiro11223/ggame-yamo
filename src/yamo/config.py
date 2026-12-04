@@ -87,6 +87,17 @@ class SteamTagsConfig(_Strict):
     exclude: list[str] = []
     # 持っていれば加点（作品の上位20タグで判定）
     bonus: dict[str, float] = {}
+    # 指定があれば、タイトルか英語の短い説明文にどれかを含む作品だけを残す（大文字小文字は区別しない）。
+    # Steam にタグがない題材（例: リミナルスペース）を、広めのタグで集めてから絞るために使う
+    keywords_any: list[str] = []
+
+    @field_validator("keywords_any")
+    @classmethod
+    def _keywords(cls, v: list[str]) -> list[str]:
+        out = [k.strip().lower() for k in v]
+        if any(not k for k in out):
+            raise ValueError("keywords_any に空の語があります")
+        return out
 
     def all_tags(self) -> set[str]:
         return set(self.require_any) | set(self.exclude) | set(self.bonus)
@@ -143,6 +154,9 @@ class ItchScoringConfig(_Strict):
     recency_half_life_days: float = Field(180, gt=0)
     # 人気・高評価フィードに載っていれば加点（itch には評価数がないため、品質の目安として使う）
     feed_bonus: dict[FeedKind, float] = {"top_rated": 10, "popular": 5}
+    # 基本点（新しさ・価格・タグ一致度）に掛ける倍率。itch は無料・タグ一致の新作だと基本点が 100 近くになり、
+    # Steam の上位より常に上に来てしまうため、下げて Steam と混ざるようにする
+    scale: float = Field(1.0, gt=0, le=1)
 
     @model_validator(mode="after")
     def _nonzero(self) -> "ItchScoringConfig":

@@ -25,6 +25,15 @@ def review_match(positive: int, negative: int, cat: CategoryConfig) -> tuple[boo
     return True, ""
 
 
+def keyword_match(details: dict[str, Any], cat: CategoryConfig) -> bool:
+    """steam.keywords_any があれば、タイトルか英語の短い説明文にどれかを含むか。指定なしなら常に True。"""
+    words = cat.steam.keywords_any if cat.steam else []
+    if not words:
+        return True
+    text = f"{details.get('name') or ''}\n{details.get('short_description') or ''}".lower()
+    return any(w in text for w in words)
+
+
 def final_filter(
     details: dict[str, Any],
     positive: int,
@@ -37,6 +46,8 @@ def final_filter(
         return False, "ストア情報なし"
     if details.get("type") not in (None, "game"):
         return False, f"種別 {details.get('type')}"
+    if not keyword_match(details, cat):
+        return False, "キーワード不一致"
     ok, why = review_match(positive, negative, cat)
     if not ok:
         return ok, why

@@ -6,7 +6,7 @@ user_agent: "yamo/0.1 (+https://github.com/hiro11223/ggame-yamo)"
 fetch:
   steam_interval_sec: 2.0          # Steam API（StoreQuery / GetItems / appdetails）
   query_page_size: 1000            # StoreQuery 1回あたりの件数（上限 1000）
-  query_max_items: 50000           # 1カテゴリで取得する最大件数
+  query_max_items: 80000           # 1カテゴリで取得する最大件数（liminal は約5.1万件）
   getitems_batch_size: 100         # GetItems 1回あたりの件数
   web_interval_sec: 2.0            # 公式サイト / itch ページ
   timeout_sec: 30
@@ -58,27 +58,32 @@ categories:
       volume: 0.3            # レビュー数の「ちょうど良さ」
       recency: 0.3
       volume_sweet_spot: 150 # このレビュー数で volume が最大
-      recency_half_life_years: 1.0   # 発売から1年で「新しさ」が半分
+      recency_half_life_years: 0.25  # 発売から3か月で「新しさ」が半分（1年だと上位がほとんど入れ替わらなかった）
     max_items: 1000          # スコア上位この件数までを掲載
-  bakage:
-    label: バカゲー
+  liminal:
+    label: リミナルスペース
     steam:
-      # 「笑い・ネタ」を直接表すタグのみ。Surreal / Experimental は範囲が広すぎるので使わない
-      require_any: [Funny, Comedy, Memes, Parody, Satire, Dark Humor, Dark Comedy]
-      exclude:     [Sexual Content]
-      bonus:       { Short: 5, Online Co-Op: 8, Local Multiplayer: 3, Physics: 3, Destruction: 3, Party Game: 3 }
-    itch: { tags: [funny, comedy, meme, parody] }
+      # Steam には「Liminal Space」タグがない（2026-12 時点、全446タグを確認）。
+      # 雰囲気系のタグで広く集め、タイトル・英語説明文のキーワードで絞る
+      require_any: [Horror, Psychological Horror, Survival Horror, Exploration, Walking Simulator,
+                    Atmospheric, Surreal, Mystery, Abstract]
+      exclude:     [Sexual Content, Nudity]
+      keywords_any: [liminal, backroom, poolroom, dreamcore, weirdcore]
+      bonus:       { Short: 5, Atmospheric: 3, Exploration: 3, Online Co-Op: 5 }
+    itch: { tags: [liminal, liminal-space, backrooms] }
     filters:
-      max_price_jpy: 1500
-      min_positive_ratio: 0.80
-      reviews: { min: 30, max: 5000 }
-    weights: { rating: 0.4, volume: 0.3, recency: 0.3, volume_sweet_spot: 150, recency_half_life_years: 1.0 }
+      max_price_jpy: 2000
+      min_positive_ratio: 0.75
+      reviews: { min: 10, max: 5000 }   # 小規模な作品が多いので下限を緩める
+    weights: { rating: 0.4, volume: 0.3, recency: 0.3, volume_sweet_spot: 80, recency_half_life_years: 1.0 }
     max_items: 1000
 
 # itch はレビュー数がないので別基準: 新しさ・価格・タグ一致度（＋人気/高評価フィードに載っていれば加点）
+# 2026-12-04 時点の実測で horror 上位100件のうち95件が itch だったため、scale と feed_bonus を下げて Steam と混ぜる
 itch_scoring:
   recency: 0.5
   price: 0.2
   tag_match: 0.3
   recency_half_life_days: 180
-  feed_bonus: { top_rated: 25, popular: 15 }   # 品質の目安。新着だけの作品が上位を占めないよう大きめ
+  feed_bonus: { top_rated: 15, popular: 8 }    # 品質の目安。新着だけの作品よりは上に来るように
+  scale: 0.85                                  # 基本点に掛ける倍率（Steam のスコアと釣り合わせる）
