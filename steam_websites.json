@@ -1,4 +1,12 @@
 {
+ "steam:1003600": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1020270": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
+ },
  "steam:1027990": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -6,6 +14,10 @@
  "steam:1032520": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://site-37.com/jermaslots"
+ },
+ "steam:1032830": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://eldervale.com/"
  },
  "steam:1035890": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -35,9 +47,17 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://rhomegame.com"
  },
+ "steam:1063530": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.instagram.com/gormlorm/"
+ },
  "steam:1065020": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://morphcat.de/micromages/"
+ },
+ "steam:1066140": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1067220": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -71,6 +91,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://www.golfaroundgame.com/"
  },
+ "steam:1091960": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.origamihero.com"
+ },
  "steam:1092630": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
@@ -91,6 +115,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "http://kittensgame.com"
  },
+ "steam:1111210": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.pieonaplateproductions.com/the-backrooms-game"
+ },
  "steam:1114030": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -98,6 +126,10 @@
  "steam:1114650": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://horrorvale.net/"
+ },
+ "steam:1129030": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.artifexmundi.com/"
  },
  "steam:1131540": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -113,6 +145,10 @@
  },
  "steam:1137910": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:1141030": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1141550": {
@@ -151,6 +187,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://ironmeat.com"
  },
+ "steam:1158720": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1161640": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -158,6 +198,10 @@
  "steam:1163690": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://playwizards.net"
+ },
+ "steam:1169020": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.ghostvigil.darkfallgames.co.uk"
  },
  "steam:1171320": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -179,13 +223,25 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://www.hstgamestudios.com/"
  },
+ "steam:1186030": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.facebook.com/Death-Park-112616863459566/"
+ },
  "steam:1188720": {
   "fetched_at": "2026-11-14T17:50:58Z",
+  "website": null
+ },
+ "steam:1188760": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1191770": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:1192940": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.monkeyhappy.com/"
  },
  "steam:1198040": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -207,6 +263,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.petalcrash.com/"
  },
+ "steam:1212850": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1215950": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://oddscure.com/"
@@ -223,9 +283,21 @@
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "http://visitrollinghills.com"
  },
+ "steam:1251690": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://yaigameworks.com/"
+ },
  "steam:1257030": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://heartwormgame.com/"
+ },
+ "steam:1257860": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://invertmouse.com/clea2/"
+ },
+ "steam:1264920": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.facebook.com/IndieAnon"
  },
  "steam:1271400": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -247,6 +319,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://www.alienhominid.com"
  },
+ "steam:1291370": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1291790": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -259,6 +335,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://uani.de/b_2/"
  },
+ "steam:1298080": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1304350": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -269,6 +349,10 @@
  },
  "steam:1304640": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:1305050": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1305150": {
@@ -315,6 +399,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1339900": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1343340": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -335,6 +423,30 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://jourev.wixsite.com/teamv"
  },
+ "steam:1359920": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://grimtalin.com/lazarus"
+ },
+ "steam:1360430": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1364010": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://whiteblanketgames.com/"
+ },
+ "steam:1364980": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1365390": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.inertiasoftware.com/"
+ },
+ "steam:1372210": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://meltingparrot.com"
+ },
  "steam:1375750": {
   "fetched_at": "2026-12-04T04:12:18Z",
   "website": "http://gameclaw.io"
@@ -351,13 +463,25 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://crawlygames.com/draft-of-darkness"
  },
+ "steam:1382730": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://whiteblanketgames.com/"
+ },
  "steam:1384380": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://gmodecorp.com/cs/kuukiyomi2/"
  },
+ "steam:1386940": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.uebernatural.com/"
+ },
  "steam:1395230": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://almostmyfloor.com/"
+ },
+ "steam:1397030": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1397980": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -371,9 +495,25 @@
   "fetched_at": "2026-12-04T04:12:18Z",
   "website": "https://www.triviatricks.net"
  },
+ "steam:1410200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.notagamestudio.com"
+ },
  "steam:1410450": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
+ },
+ "steam:1416460": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1418540": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1425130": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.forgotten-hill.com/"
  },
  "steam:1425980": {
   "fetched_at": "2026-11-14T17:50:58Z",
@@ -391,9 +531,17 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://blackheartgame.com/"
  },
+ "steam:1432200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.dionous.com/not-another-weekend/"
+ },
  "steam:1436640": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:1436810": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.aegongames.com"
  },
  "steam:1438190": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -407,6 +555,14 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://smarto.club/"
  },
+ "steam:1448800": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1450650": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://moonanagames.com/"
+ },
  "steam:1451480": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -415,9 +571,21 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://goostronaut-games.com"
  },
+ "steam:1457740": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1458300": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://thegapgame.com"
+ },
+ "steam:1458690": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.mango-game.com/"
+ },
+ "steam:1458930": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.novasoftinteractive.com/meridian-157-chapter-2"
  },
  "steam:1459710": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -430,6 +598,14 @@
  "steam:1462700": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "http://www.analogjokergames.com/"
+ },
+ "steam:1463470": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1464000": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://fireapples.com/"
  },
  "steam:1465260": {
   "fetched_at": "2026-11-26T12:26:58Z",
@@ -463,21 +639,77 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://www.armaturegames.com/"
  },
+ "steam:1490980": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://mirrorlayers.com"
+ },
+ "steam:1492980": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1496970": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://mastersofmayhemgame.com/"
+ },
+ "steam:1499300": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1500380": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1500600": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1500740": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://discord.gg/EP7pEUar2n"
  },
+ "steam:1501650": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1506820": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1510630": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://www.bonte-avond.com/"
  },
+ "steam:1511670": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1512390": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1513120": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://zodiactrial.com"
+ },
+ "steam:1515490": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.actualnerds.com/"
+ },
  "steam:1521110": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:1523150": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1524250": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1525890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://euphoriagames.ru/"
  },
  "steam:1529470": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -487,6 +719,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://linktr.ee/90percentdenny"
  },
+ "steam:1532650": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1534270": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -495,13 +731,29 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://games.amc.com/game/fearmachine/"
  },
+ "steam:1543460": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://vk.com/babushcanura"
+ },
  "steam:1546790": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://azamatika.com"
  },
+ "steam:1550870": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1553320": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1556010": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://www.drive-crazy.tubezgames.com"
+ },
+ "steam:1557060": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://wonhon-game.com/"
  },
  "steam:1557220": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -515,8 +767,16 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://linktr.ee/90percentdenny"
  },
+ "steam:1559570": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1562920": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:1563340": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1564060": {
@@ -539,6 +799,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:1572270": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1573630": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://blazingplanetstudio.com/"
@@ -546,6 +810,10 @@
  "steam:1574570": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://blazingplanetstudio.com/"
+ },
+ "steam:1577880": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1578720": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -606,6 +874,10 @@
  "steam:1602620": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://caiysware.com"
+ },
+ "steam:1603500": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1604630": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -699,6 +971,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.playboxknight.com"
  },
+ "steam:1679700": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.nomore500.com/suhoshin/"
+ },
  "steam:1681480": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://eruptingavocado.com/"
@@ -723,6 +999,10 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
+ "steam:1692430": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1696960": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
@@ -738,6 +1018,14 @@
  "steam:1699710": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://playism.com/en/game/the-dream-of-a-cockspur/"
+ },
+ "steam:1705590": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1705930": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1707400": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -759,9 +1047,17 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://locomotivegame.com"
  },
+ "steam:1711420": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://fuzzyg.host/qmp/"
+ },
  "steam:1715980": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://freestyle-games.jp/obakeidoro-steam"
+ },
+ "steam:1717810": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://westwoodshadows.com"
  },
  "steam:1719180": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -771,6 +1067,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1725440": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1726750": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
@@ -778,6 +1078,10 @@
  "steam:1727210": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://mindhack.xyz/?page_id=1145"
+ },
+ "steam:1727660": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1728610": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -839,6 +1143,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1761910": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.momentumgames.com/"
+ },
  "steam:1762480": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://www.brendan.games/karisvale"
@@ -858,6 +1166,14 @@
  "steam:1772530": {
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://www.krakenempire.com/toy-tactics/"
+ },
+ "steam:1773490": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1775110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1775960": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -879,12 +1195,24 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1785120": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://unseeninteractive.wixsite.com/website-6"
+ },
  "steam:1785420": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
  "steam:1785940": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:1786640": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.dreadxp.com/spookware"
+ },
+ "steam:1787860": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1797930": {
@@ -907,8 +1235,16 @@
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://beyondthosehills.com/quantum-pi/"
  },
+ "steam:1814770": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.attainableent.com/"
+ },
  "steam:1816880": {
   "fetched_at": "2026-11-16T11:11:09Z",
+  "website": null
+ },
+ "steam:1817470": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1820100": {
@@ -935,6 +1271,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://nightloopsgame.com/"
  },
+ "steam:1828690": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1828800": {
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://www.dykomsoftware.net"
@@ -942,6 +1282,10 @@
  "steam:1829420": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://twitter.com/ApocalypseCat1"
+ },
+ "steam:1829810": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://gzstorm.com"
  },
  "steam:1830720": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -971,9 +1315,21 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:1844860": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://twitter.com/flyingwhale20"
+ },
+ "steam:1847120": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1848490": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://jpeloquin16bf.wixsite.com/bunnygirlrpg"
+ },
+ "steam:1848960": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1849040": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -994,6 +1350,10 @@
  "steam:1861440": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.mangoprotocol.com"
+ },
+ "steam:1862210": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1864730": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -1031,6 +1391,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:1887330": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1888330": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -1038,6 +1402,10 @@
  "steam:1889640": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://www.recode.games"
+ },
+ "steam:1890520": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1892140": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -1051,6 +1419,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1896750": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1896900": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://railroute.eu"
@@ -1058,6 +1430,10 @@
  "steam:1897060": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://odysseyergames.com/"
+ },
+ "steam:1900280": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.strangagames.com"
  },
  "steam:1902650": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -1071,6 +1447,14 @@
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://www.flatterthanearth.com"
  },
+ "steam:1907440": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.lonesurvivor.co.uk"
+ },
+ "steam:1908240": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.juggernautet.com/impasto"
+ },
  "steam:1908870": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://berch1n.com"
@@ -1081,6 +1465,14 @@
  },
  "steam:1910600": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:1911560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1915740": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1916890": {
@@ -1107,13 +1499,33 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:1922060": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.backroomsvirtualreality.com/"
+ },
  "steam:1924360": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:1925940": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1926170": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.forgotten-hill.com/"
+ },
+ "steam:1928010": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:1929360": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
+ },
+ "steam:1930440": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://vnstudioelan.com/"
  },
  "steam:1932590": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -1127,6 +1539,14 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:1936710": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1937840": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1937880": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
@@ -1134,6 +1554,14 @@
  "steam:1939390": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://studionachtwerk.com/dino-party"
+ },
+ "steam:1941110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:1942120": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://pgwave.net/"
  },
  "steam:1944040": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -1143,6 +1571,10 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://twitter.com/xxgamestudio"
  },
+ "steam:1947300": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.patreon.com/kaffein"
+ },
  "steam:1948490": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -1151,9 +1583,17 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
+ "steam:1952590": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1954750": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://nordicempire.games/"
+ },
+ "steam:1956370": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:1957230": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -1195,6 +1635,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:1987060": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:1987400": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://nyctophilestudios.com"
@@ -1227,6 +1671,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://cato.woll.team"
  },
+ "steam:1999630": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.liminalphasevr.se"
+ },
  "steam:1999940": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -1255,6 +1703,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://www.patreon.com/616games"
  },
+ "steam:2018560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2019760": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -1262,6 +1714,10 @@
  "steam:2019830": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
+ },
+ "steam:2025520": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://jumpthegun.net/"
  },
  "steam:2025660": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -1274,6 +1730,14 @@
  "steam:2058140": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://henrygame.com/"
+ },
+ "steam:2059250": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2059290": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2061620": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -1295,6 +1759,18 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:2065840": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2069760": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2074460": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2075630": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
@@ -1311,6 +1787,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "https://thethirdshiftgame.com/"
  },
+ "steam:2084110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2088360": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -1323,6 +1803,10 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
+ "steam:2091510": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2092620": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.transcendpixels.com"
@@ -1331,9 +1815,29 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
+ "steam:2093380": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2093760": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:2099110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://liminallabs.ca/theclassrooms/"
+ },
+ "steam:2100780": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://dumbvideogamestuff.com/"
+ },
+ "steam:2100790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://gobbogoes.info/"
+ },
+ "steam:2103680": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.mediterraneainferno.com"
  },
  "steam:2103950": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -1357,6 +1861,10 @@
  },
  "steam:2108600": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:2110460": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2110510": {
@@ -1395,9 +1903,17 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:2118540": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://strangagames.com"
+ },
  "steam:2118850": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:2119240": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://twitter.com/616_games"
  },
  "steam:2119590": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -1410,6 +1926,10 @@
  "steam:2121150": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://www.tiktok.com/@warcoins"
+ },
+ "steam:2121930": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.archrebels.com/ghostcam"
  },
  "steam:2124930": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -1426,6 +1946,10 @@
  "steam:2137700": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://notovia.net/"
+ },
+ "steam:2137790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2138410": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -1475,8 +1999,16 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2158740": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://shattereddisplay.com/"
+ },
  "steam:2161450": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:2162960": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2163450": {
@@ -1491,6 +2023,14 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2166640": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2172260": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://pgwave.net/"
+ },
  "steam:2174720": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -1498,6 +2038,14 @@
  "steam:2176070": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://spatialquotient.com/transliminal/"
+ },
+ "steam:2176940": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2178670": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2179520": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -1530,6 +2078,10 @@
  "steam:2194790": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
+ },
+ "steam:2197760": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://whiteblanketgames.com/"
  },
  "steam:2197890": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -1567,6 +2119,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2215690": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.remdigitalstudios.com"
+ },
  "steam:2216360": {
   "fetched_at": "2026-11-15T02:12:22Z",
   "website": "https://www.toplitz-productions.com/"
@@ -1586,6 +2142,10 @@
  "steam:2221500": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://twitter.com/Raven_Scape"
+ },
+ "steam:2224400": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2226870": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -1611,6 +2171,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://serenityforge.com/games/roman-sands-re-build"
  },
+ "steam:2231900": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2232600": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -1623,8 +2187,16 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2236880": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2238040": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:2240220": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2240790": {
@@ -1638,6 +2210,10 @@
  "steam:2244520": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.teamk6.games"
+ },
+ "steam:2245460": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2245620": {
   "fetched_at": "2026-11-14T17:50:58Z",
@@ -1691,6 +2267,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "https://kigyodev.com"
  },
+ "steam:2270020": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2271270": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://studiointerlude.com"
@@ -1715,6 +2295,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://scarecrow-game.com/"
  },
+ "steam:2283350": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2284460": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://discade.dev"
@@ -1735,6 +2319,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://earlvsthemutants.com"
  },
+ "steam:2298080": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2299040": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -1750,6 +2338,10 @@
  "steam:2300230": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
+ },
+ "steam:2300840": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://subliminalgame.com"
  },
  "steam:2301510": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -1771,9 +2363,21 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:2304620": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2304730": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
+ },
+ "steam:2309800": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2310400": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.exodrifter.space/"
  },
  "steam:2312160": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -1841,6 +2445,10 @@
  },
  "steam:2339330": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:2339930": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2343240": {
@@ -1939,6 +2547,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:2392160": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.beyondbooleans.com/"
+ },
  "steam:2392230": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -1957,6 +2569,14 @@
  },
  "steam:2397840": {
   "fetched_at": "2026-11-19T11:35:35Z",
+  "website": null
+ },
+ "steam:2398310": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2400880": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2401230": {
@@ -2083,6 +2703,10 @@
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://twitter.com/KingofsilenceG"
  },
+ "steam:2434760": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.josyan.com"
+ },
  "steam:2436970": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
@@ -2099,12 +2723,24 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2439100": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2439560": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://www.storiagame.com/aw-test"
  },
  "steam:2442020": {
   "fetched_at": "2026-11-14T17:50:58Z",
+  "website": null
+ },
+ "steam:2442060": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2442440": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2443360": {
@@ -2114,6 +2750,10 @@
  "steam:2444000": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://twitter.com/PenguinGamers_"
+ },
+ "steam:2444470": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2444700": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -2162,6 +2802,10 @@
  "steam:2464090": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://www.gemcraftgames.com"
+ },
+ "steam:2465930": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2466130": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -2263,6 +2907,10 @@
   "fetched_at": "2026-12-04T04:12:18Z",
   "website": "https://www.turbolentogames.com/"
  },
+ "steam:2510850": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2510970": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://freemind.games/"
@@ -2319,6 +2967,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2533430": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://creepypixelstudio.com/"
+ },
  "steam:2536260": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
@@ -2361,6 +3013,14 @@
  },
  "steam:2555580": {
   "fetched_at": "2026-11-23T12:31:03Z",
+  "website": null
+ },
+ "steam:2558580": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2559530": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2560530": {
@@ -2439,6 +3099,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:2589200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://github.com/dabardibid/Budget-Backrooms"
+ },
  "steam:2590250": {
   "fetched_at": "2026-11-15T02:12:22Z",
   "website": null
@@ -2467,6 +3131,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:2611890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2616200": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://otterclub.io/"
@@ -2478,6 +3146,10 @@
  "steam:2616720": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://072project.com/?source=steam_gestalt&amp;utm_source=steam&amp;utm_medium=gestalt&amp;utm_campaign=store_link"
+ },
+ "steam:2621420": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://elisioneffect.com/"
  },
  "steam:2624280": {
   "fetched_at": "2026-11-14T17:50:58Z",
@@ -2535,6 +3207,10 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://imaginaryfriend.store/"
  },
+ "steam:2644620": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2649990": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
@@ -2581,6 +3257,10 @@
  },
  "steam:2672470": {
   "fetched_at": "2026-12-04T04:12:18Z",
+  "website": null
+ },
+ "steam:2674190": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2680280": {
@@ -2647,6 +3327,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "http://noplayersonline.net/"
  },
+ "steam:2702190": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2704090": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://www.celestialreturn.com"
@@ -2695,9 +3379,21 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "http://afterplacegame.com"
  },
+ "steam:2725700": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2726560": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://ckchronicle.com/chronicle/project/%eb%88%88%ed%86%a0%eb%81%bc%eb%8b%a8/"
+ },
+ "steam:2730180": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:2730890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2731330": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -2727,9 +3423,17 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
  },
+ "steam:2742750": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2744260": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://www.fishtingames.com"
+ },
+ "steam:2745110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://jeistar.com/"
  },
  "steam:2746420": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -2879,6 +3583,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:2787750": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2788360": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
@@ -2894,6 +3602,10 @@
  "steam:2791180": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://serslumsocials.carrd.co/"
+ },
+ "steam:2792450": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://mascotbro.com"
  },
  "steam:2793540": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -2953,6 +3665,10 @@
  },
  "steam:2821110": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:2821400": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2822980": {
@@ -3045,6 +3761,10 @@
  },
  "steam:2846290": {
   "fetched_at": "2026-11-15T10:00:59Z",
+  "website": null
+ },
+ "steam:2846790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2849680": {
@@ -3227,6 +3947,10 @@
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://www.castledoombad.com"
  },
+ "steam:2888730": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:2888860": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://www.loafsoft.com/games/go-go-hamster-chef"
@@ -3237,6 +3961,10 @@
  },
  "steam:2891940": {
   "fetched_at": "2026-11-15T12:21:22Z",
+  "website": null
+ },
+ "steam:2892660": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:2894960": {
@@ -3343,6 +4071,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:2933490": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://indiefist.com"
+ },
  "steam:2935840": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -3446,6 +4178,10 @@
  "steam:2964550": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "https://vr-realms.com/"
+ },
+ "steam:2964920": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:2967630": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -3775,6 +4511,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://www.lockedongames.com/"
  },
+ "steam:3042370": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3044030": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://linktr.ee/vinhill"
@@ -4043,6 +4783,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:3137560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://airem.pl"
+ },
  "steam:3140620": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
@@ -4109,6 +4853,10 @@
  },
  "steam:3156640": {
   "fetched_at": "2026-11-15T12:45:14Z",
+  "website": null
+ },
+ "steam:3156820": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3157310": {
@@ -4546,6 +5294,10 @@
  "steam:3293250": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": null
+ },
+ "steam:3294440": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://goldengratus.com/"
  },
  "steam:3294890": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -4999,6 +5751,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://underthebedgames.com/"
  },
+ "steam:3412000": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3412160": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://toxicstudio.games/"
@@ -5011,6 +5767,10 @@
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
  },
+ "steam:3414240": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3416450": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -5021,6 +5781,10 @@
  },
  "steam:3418430": {
   "fetched_at": "2026-11-19T11:35:35Z",
+  "website": null
+ },
+ "steam:3419660": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3421740": {
@@ -5211,6 +5975,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:3470560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3471670": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -5269,6 +6037,10 @@
  },
  "steam:3489670": {
   "fetched_at": "2026-11-14T16:42:40Z",
+  "website": null
+ },
+ "steam:3491960": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3492120": {
@@ -5395,6 +6167,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:3542420": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.youtube.com/@Ravenhomegamer"
+ },
  "steam:3543000": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
@@ -5462,6 +6238,10 @@
  "steam:3555980": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://www.wildartsgames.com/caput-mortum"
+ },
+ "steam:3558470": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.youtube.com/@vastophobia-w3h"
  },
  "steam:3560370": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -5603,6 +6383,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:3587260": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3588490": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
@@ -5681,6 +6465,10 @@
  },
  "steam:3603100": {
   "fetched_at": "2026-11-16T11:11:09Z",
+  "website": null
+ },
+ "steam:3604260": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3604430": {
@@ -5838,6 +6626,10 @@
  "steam:3645890": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://gonestudios.onrender.com/"
+ },
+ "steam:3646280": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:3648240": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -6347,6 +7139,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:3781550": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://serenityforge.com/"
+ },
  "steam:3782120": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
@@ -6395,6 +7191,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:3807720": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3808010": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
@@ -6437,6 +7237,10 @@
  },
  "steam:3816550": {
   "fetched_at": "2026-11-16T11:11:09Z",
+  "website": null
+ },
+ "steam:3816820": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3817240": {
@@ -6667,8 +7471,16 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:388450": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.greyaliengames.com/spookybonus/index.php"
+ },
  "steam:3885590": {
   "fetched_at": "2026-11-14T17:50:58Z",
+  "website": null
+ },
+ "steam:3886200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:3889480": {
@@ -6839,6 +7651,10 @@
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
  },
+ "steam:3931720": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://sites.google.com/view/allthattime?usp=sharing"
+ },
  "steam:3933150": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
@@ -6923,6 +7739,14 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://midnightgamestudios.com/"
  },
+ "steam:3960200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:3961890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:3962270": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "https://rogueduck.net"
@@ -6958,6 +7782,10 @@
  "steam:3971710": {
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": "https://armorgamesstudios.com/"
+ },
+ "steam:3973630": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:3975830": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -7439,6 +8267,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:4149700": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4150180": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://www.outcaststudios.net/"
@@ -7671,6 +8503,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:4214720": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4215780": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
@@ -7755,6 +8591,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:4242080": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4242850": {
   "fetched_at": "2026-12-04T04:12:18Z",
   "website": "https://www.socah.org/leaves/"
@@ -7774,6 +8614,14 @@
  "steam:4246830": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
+ },
+ "steam:4247110": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:4247310": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://toxicdev.ru/games/2"
  },
  "steam:4247680": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -7815,6 +8663,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:425650": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://imaginarymonsters.com/games/halloween-forever/"
+ },
  "steam:4258770": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
@@ -7845,6 +8697,10 @@
  },
  "steam:4272020": {
   "fetched_at": "2026-11-15T12:21:22Z",
+  "website": null
+ },
+ "steam:4272200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:4272370": {
@@ -8018,6 +8874,10 @@
  "steam:4342570": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
+ },
+ "steam:434370": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.buriedgame.com"
  },
  "steam:4344480": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -8203,6 +9063,10 @@
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
  },
+ "steam:4427280": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4429700": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://whichsausagemate.com/"
@@ -8294,6 +9158,10 @@
  "steam:4467540": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
+ },
+ "steam:446910": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.nightblights.com"
  },
  "steam:4470920": {
   "fetched_at": "2026-11-19T11:35:35Z",
@@ -8447,6 +9315,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:453790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://sites.google.com/view/candicetrick"
+ },
  "steam:4539950": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": "https://unanswered.whiteroot.studio"
@@ -8458,6 +9330,10 @@
  "steam:4540510": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": null
+ },
+ "steam:454160": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.arifgames.com/launch/darkfear"
  },
  "steam:4547970": {
   "fetched_at": "2026-11-14T16:42:40Z",
@@ -8662,6 +9538,10 @@
  "steam:4629600": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
+ },
+ "steam:463020": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://unwonted.studio"
  },
  "steam:4632530": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -8923,6 +9803,10 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
  },
+ "steam:4795430": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4795460": {
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://impress.games/press-kit/reliquary-software/the-citadel-project"
@@ -8930,6 +9814,10 @@
  "steam:4796160": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
+ },
+ "steam:4797280": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://trudgegame.com/"
  },
  "steam:4801780": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -9103,6 +9991,10 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:4914590": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4916560": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "https://minimartsurvivors.com/"
@@ -9127,6 +10019,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:4927530": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:4935510": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": null
@@ -9147,9 +10043,21 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:494810": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://hoshi.games"
+ },
+ "steam:495700": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.activision.com/"
+ },
  "steam:4957380": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": null
+ },
+ "steam:496760": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.activision.com/"
  },
  "steam:4969200": {
   "fetched_at": "2026-11-14T17:50:58Z",
@@ -9195,6 +10103,10 @@
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "http://resicatstudio.site"
  },
+ "steam:499910": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://gosatsu.com/bbd/"
+ },
  "steam:5000170": {
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": null
@@ -9206,6 +10118,10 @@
  "steam:5005100": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "https://crazishgames.com/"
+ },
+ "steam:500580": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.ensenasoft.com"
  },
  "steam:5006850": {
   "fetched_at": "2026-12-04T04:12:18Z",
@@ -9265,6 +10181,18 @@
  },
  "steam:5037510": {
   "fetched_at": "2026-11-14T16:42:40Z",
+  "website": null
+ },
+ "steam:504000": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
+ },
+ "steam:5041470": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:5041880": {
+  "fetched_at": "2026-12-04T19:00:07Z",
   "website": null
  },
  "steam:5044390": {
@@ -9370,6 +10298,10 @@
  "steam:5105650": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://geismgame.com/"
+ },
+ "steam:510590": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:5109640": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -9487,6 +10419,10 @@
   "fetched_at": "2026-12-04T04:12:18Z",
   "website": null
  },
+ "steam:527420": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
+ },
  "steam:5279620": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
@@ -9595,6 +10531,14 @@
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
  },
+ "steam:546200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.facebook.com/8FloorGames"
+ },
+ "steam:551190": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.impulsegamestudios.com"
+ },
  "steam:5513980": {
   "fetched_at": "2026-11-30T13:32:45Z",
   "website": null
@@ -9607,13 +10551,33 @@
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://unruledgames.com/games/no-asteroids"
  },
+ "steam:558450": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.rezenov.com"
+ },
  "steam:559330": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "http://afishermanstale-game.com"
  },
+ "steam:574260": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
+ },
  "steam:579840": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "http://www.bloodytrapland.com"
+ },
+ "steam:594350": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.curseboxstudios.com/"
+ },
+ "steam:615350": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
+ },
+ "steam:621080": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.artifexmundi.com/page/news/"
  },
  "steam:629000": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -9623,6 +10587,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://judasbrothers.com/"
  },
+ "steam:642020": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:643870": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://lokator-studio.ru"
@@ -9631,6 +10599,10 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "http://baconmaydie.com/"
  },
+ "steam:649890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://blackthorn-media.com"
+ },
  "steam:651380": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "http://www.indiedb.com/games/bang-bang"
@@ -9638,6 +10610,10 @@
  "steam:655350": {
   "fetched_at": "2026-11-26T12:26:58Z",
   "website": "https://astroduel2.com"
+ },
+ "steam:657040": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
  },
  "steam:661940": {
   "fetched_at": "2026-11-15T12:45:14Z",
@@ -9651,9 +10627,25 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:677790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:686340": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://insanity.vlyn.at/"
+ },
+ "steam:687830": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://colorless-black.lofter.com/"
+ },
  "steam:695970": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "http://www.treadnauts.com"
+ },
+ "steam:696560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.eyejam-games.com/"
  },
  "steam:699180": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -9662,6 +10654,18 @@
  "steam:703680": {
   "fetched_at": "2026-11-15T12:45:14Z",
   "website": "https://www.massivecrystal.com"
+ },
+ "steam:709450": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.towardsthepantheon.com"
+ },
+ "steam:710600": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:710710": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://pizzagame.party/"
  },
  "steam:720030": {
   "fetched_at": "2026-11-15T10:00:59Z",
@@ -9675,17 +10679,37 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:741990": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:746400": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": "http://speeddatingforghosts.com"
+ },
+ "steam:749890": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:758500": {
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:761070": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://traumendes-madchen.com/"
+ },
  "steam:762930": {
   "fetched_at": "2026-11-23T12:31:03Z",
   "website": "http://mangagamer.org/supipara"
+ },
+ "steam:774221": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:777200": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  },
  "steam:780270": {
   "fetched_at": "2026-11-16T11:11:09Z",
@@ -9695,9 +10719,17 @@
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": null
  },
+ "steam:791770": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:792710": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://www.bscotch.net/games/levelhead"
+ },
+ "steam:802040": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.deadinsidestudio.com/"
  },
  "steam:808610": {
   "fetched_at": "2026-11-15T12:21:22Z",
@@ -9711,13 +10743,37 @@
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "http://www.ninjingame.com/"
  },
+ "steam:821320": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:841270": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.trapjucar.com/"
+ },
+ "steam:846880": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:852090": {
   "fetched_at": "2026-11-14T16:42:40Z",
   "website": "https://www.penkopark.com/"
  },
+ "steam:854870": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://titanitegames.com/en/gry/perseverance-part-1/"
+ },
+ "steam:865270": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
  "steam:866540": {
   "fetched_at": "2026-11-14T17:50:58Z",
   "website": "https://twitter.com/WaitForItFelix"
+ },
+ "steam:867050": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://www.artifexmundi.com/"
  },
  "steam:880730": {
   "fetched_at": "2026-11-23T12:31:03Z",
@@ -9731,6 +10787,10 @@
   "fetched_at": "2026-11-15T10:00:59Z",
   "website": null
  },
+ "steam:893790": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.newfoundcourage.com/"
+ },
  "steam:895140": {
   "fetched_at": "2026-11-15T12:21:22Z",
   "website": null
@@ -9743,8 +10803,44 @@
   "fetched_at": "2026-11-16T11:11:09Z",
   "website": null
  },
+ "steam:916160": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.artifexmundi.com/"
+ },
+ "steam:918670": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:931560": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "http://fruitbatfactory.com/7days/"
+ },
+ "steam:932220": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://www.witherstudios.com/immure/"
+ },
+ "steam:937850": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://manichyena.com/"
+ },
  "steam:950230": {
   "fetched_at": "2026-11-19T11:35:35Z",
   "website": "https://wonderfulelephant.com"
+ },
+ "steam:950300": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": "https://twitter.com/REDO_99"
+ },
+ "steam:959410": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:965640": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
+ },
+ "steam:993170": {
+  "fetched_at": "2026-12-04T19:00:07Z",
+  "website": null
  }
 }
