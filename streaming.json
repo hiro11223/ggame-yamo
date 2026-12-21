@@ -26,6 +26,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:404pro/phare-noir": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://404pro.itch.io/phare-noir"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:4feb/dreaming-gorillas": {
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
@@ -66,6 +75,24 @@
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://5kids2feed.itch.io/fista-complete-nes-collection"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:6ggames/nusantara-valley-3d": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://6ggames.itch.io/nusantara-valley-3d"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:8u88legum451/debackroop": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://8u88legum451.itch.io/debackroop"
   ],
   "evidence": [],
   "method": "auto",
@@ -125,6 +152,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:adventower/adventuretime-demo": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://adventower.itch.io/adventuretime-demo"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:afonsohe/wilsonexe": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -143,10 +179,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:agamemaker12/no-clip-return-to-earth": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://agamemaker12.itch.io/no-clip-return-to-earth"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:agentalex22/experiment-343": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
    "https://agentalex22.itch.io/experiment-343"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:agoodpan/flight-418": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://agoodpan.itch.io/flight-418"
   ],
   "evidence": [],
   "method": "auto",
@@ -683,6 +737,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:ballman6/angel-of-death": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://ballman6.itch.io/angel-of-death"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:barelyanonymousgaming/escape-gungahlin": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -858,6 +921,15 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://bolodev.itch.io/dish-pit"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:boo64/hollow-hare": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://boo64.itch.io/hollow-hare"
   ],
   "evidence": [],
   "method": "auto",
@@ -1056,6 +1128,15 @@
   "checked_at": "2026-12-14T19:06:14Z",
   "checked_urls": [
    "https://casperelgato.itch.io/find-anomalie"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:cdndope/backrooms-pac-man": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://cdndope.itch.io/backrooms-pac-man"
   ],
   "evidence": [],
   "method": "auto",
@@ -1511,10 +1592,46 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:dev240p/burger-burgers-now-hiring-demo": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://dev240p.itch.io/burger-burgers-now-hiring-demo"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:devnamedashar/thraxis": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://devnamedashar.itch.io/thraxis"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:dewsmoke/backrooms-escape": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://dewsmoke.itch.io/backrooms-escape"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:dewsmoke/backrooms-escape-the-poolrooms": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://dewsmoke.itch.io/backrooms-escape-the-poolrooms"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:dewsmoke/backrooms-ground-level": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://dewsmoke.itch.io/backrooms-ground-level"
   ],
   "evidence": [],
   "method": "auto",
@@ -2186,10 +2303,37 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:ghosthostgame/nightlight": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://ghosthostgame.itch.io/nightlight"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:ghostible/day-of-a-doll": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://ghostible.itch.io/day-of-a-doll"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:ghostmushroomstudio/santa-saw-you": {
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
    "https://ghostmushroomstudio.itch.io/santa-saw-you"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:ghostreapperdocaos/ghostzinhoe-o-mundo-secreto-2": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://ghostreapperdocaos.itch.io/ghostzinhoe-o-mundo-secreto-2"
   ],
   "evidence": [],
   "method": "auto",
@@ -2560,6 +2704,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:horse-stealer-55/deep-clean-demo": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://horse-stealer-55.itch.io/deep-clean-demo"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:hyeon-dea/escapedudu": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
@@ -2672,6 +2825,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://ioi-games.itch.io/ear-to-ear"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:isattt/my-dream-boyfriend": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://isattt.itch.io/my-dream-boyfriend"
   ],
   "evidence": [],
   "method": "auto",
@@ -2821,6 +2983,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:jim636085/si-lou-hong-yi-3d": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://jim636085.itch.io/si-lou-hong-yi-3d"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:jimmy-jedi/dial-zero": {
   "checked_at": "2026-11-23T12:31:03Z",
   "checked_urls": [
@@ -2857,10 +3028,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:joseosmarmartins/sethios-prototype": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://joseosmarmartins.itch.io/sethios-prototype"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:joshghamelin/the-post": {
   "checked_at": "2026-11-15T02:12:22Z",
   "checked_urls": [
    "https://joshghamelin.itch.io/the-post"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:joud2024/mystery-horror": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://joud2024.itch.io/mystery-horror"
   ],
   "evidence": [],
   "method": "auto",
@@ -3010,10 +3199,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:kessel-hub/the-blackwood-legacy": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://kessel-hub.itch.io/the-blackwood-legacy"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:khazap/bounceback-golf-2": {
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://khazap.itch.io/bounceback-golf-2"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:khuongtram17/binhandemtoi": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://khuongtram17.itch.io/binhandemtoi"
   ],
   "evidence": [],
   "method": "auto",
@@ -3546,6 +3753,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:mandotaria/psx-kittys-house-asset-pack": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://mandotaria.itch.io/psx-kittys-house-asset-pack"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:mandotaria/the-broken-elevator": {
   "checked_at": "2026-12-04T19:00:07Z",
   "checked_urls": [
@@ -3834,6 +4050,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:mono-vate-jota/cabo-oscuro": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://mono-vate-jota.itch.io/cabo-oscuro"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:moonbit/suzy-says": {
   "checked_at": "2026-12-14T19:06:14Z",
   "checked_urls": [
@@ -3919,6 +4144,15 @@
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
    "https://mysticalmist.itch.io/battle-bears-grizzly-fortress"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:mysticforgegames/seven-photographs": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://mysticforgegames.itch.io/seven-photographs"
   ],
   "evidence": [],
   "method": "auto",
@@ -4080,6 +4314,15 @@
   "checked_at": "2026-12-17T09:44:46Z",
   "checked_urls": [
    "https://nirtlin.itch.io/propal"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:nobrowiiuport/kogda-duet-veter": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://nobrowiiuport.itch.io/kogda-duet-veter"
   ],
   "evidence": [],
   "method": "auto",
@@ -4391,6 +4634,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:pac-man-likes/pacman-analog-horror": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://pac-man-likes.itch.io/pacman-analog-horror"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:pacbl84/sprunki-1996-legacy-archive": {
   "checked_at": "2026-11-14T17:50:58Z",
   "checked_urls": [
@@ -4440,6 +4692,15 @@
   "checked_at": "2026-11-16T11:11:09Z",
   "checked_urls": [
    "https://paperwastaken.itch.io/specimen-001"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:paprikomo/submarine-stranger": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://paprikomo.itch.io/submarine-stranger"
   ],
   "evidence": [],
   "method": "auto",
@@ -5074,6 +5335,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:rlf-studio/speedrun-haunted-house": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://rlf-studio.itch.io/speedrun-haunted-house"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:roadywood/dead-air": {
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
@@ -5155,6 +5425,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:rulekeeper/rules-horror-prototype": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://rulekeeper.itch.io/rules-horror-prototype"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:rushdevstudios/sleep-tapes": {
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
@@ -5186,6 +5465,15 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://sacerdotex.itch.io/mi-piso-de-11-m2"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:saltiepng/mollys-marvelous-photos": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://saltiepng.itch.io/mollys-marvelous-photos"
   ],
   "evidence": [],
   "method": "auto",
@@ -5496,6 +5784,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:shivasah09/last-local-the-missing-name": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://shivasah09.itch.io/last-local-the-missing-name"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:shiwans/aam-chor": {
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
@@ -5548,6 +5845,15 @@
   ],
   "method": "auto",
   "verdict": "conditional"
+ },
+ "itch:sidharth-juyal/bhangarh": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://sidharth-juyal.itch.io/bhangarh"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
  },
  "itch:sieun-studio/light-burn": {
   "checked_at": "2026-11-30T13:32:45Z",
@@ -5621,10 +5927,28 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:snowstudiosoffical/rapture": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://snowstudiosoffical.itch.io/rapture"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:socialpathic/djt-pinball-for-winners": {
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://socialpathic.itch.io/djt-pinball-for-winners"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:soizub/case-file-004-villa-ombrosa": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://soizub.itch.io/case-file-004-villa-ombrosa"
   ],
   "evidence": [],
   "method": "auto",
@@ -5652,6 +5976,15 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://solotechgames.itch.io/grim-rooms"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:sorenpg/dead-hand": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://sorenpg.itch.io/dead-hand"
   ],
   "evidence": [],
   "method": "auto",
@@ -5904,6 +6237,15 @@
   "checked_at": "2026-11-26T12:26:58Z",
   "checked_urls": [
    "https://tacoz1105.itch.io/no-two-weeks-notice"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:tangel-dangel69/santa-man-burger": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://tangel-dangel69.itch.io/santa-man-burger"
   ],
   "evidence": [],
   "method": "auto",
@@ -6359,6 +6701,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:uimi-mu00/reprieved-sunken-lament": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://uimi-mu00.itch.io/reprieved-sunken-lament"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:umbrella6/badguy": {
   "checked_at": "2026-12-04T04:12:18Z",
   "checked_urls": [
@@ -6417,6 +6768,15 @@
   "checked_at": "2026-11-30T13:32:45Z",
   "checked_urls": [
    "https://usagiryu.itch.io/the-iou-club"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:uwagadude/padik": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://uwagadude.itch.io/padik"
   ],
   "evidence": [],
   "method": "auto",
@@ -6683,6 +7043,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:x007xyz/the-last-elevator": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://x007xyz.itch.io/the-last-elevator"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:xdgamess/dead-end": {
   "checked_at": "2026-11-15T02:24:04Z",
   "checked_urls": [
@@ -6696,6 +7065,15 @@
   "checked_at": "2026-12-04T19:00:07Z",
   "checked_urls": [
    "https://xtheredviper.itch.io/a-ultima-locadora"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:xuan-games/fixer-bath": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://xuan-games.itch.io/fixer-bath"
   ],
   "evidence": [],
   "method": "auto",
@@ -6818,6 +7196,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "itch:zaxtronic/the-last-floor": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://zaxtronic.itch.io/the-last-floor"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "itch:zerodepend/last-shift-at-st-judes": {
   "checked_at": "2026-12-04T19:00:07Z",
   "checked_urls": [
@@ -6858,6 +7245,15 @@
   "checked_at": "2026-12-14T19:06:14Z",
   "checked_urls": [
    "https://zieelane.itch.io/helping-your-boyfriend"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "itch:zlhawawww/3am-mart": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://zlhawawww.itch.io/3am-mart"
   ],
   "evidence": [],
   "method": "auto",
@@ -7557,7 +7953,7 @@
   "verdict": "unknown"
  },
  "steam:1558800": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/1558800/"
   ],
@@ -8129,7 +8525,7 @@
   "verdict": "unknown"
  },
  "steam:1848490": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/1848490/",
    "https://jpeloquin16bf.wixsite.com/bunnygirlrpg"
@@ -8347,7 +8743,7 @@
   "verdict": "unknown"
  },
  "steam:1937880": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/1937880/"
   ],
@@ -8376,7 +8772,7 @@
   "verdict": "unknown"
  },
  "steam:1944040": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/1944040/"
   ],
@@ -8478,7 +8874,7 @@
   "verdict": "unknown"
  },
  "steam:2063480": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2063480/",
    "https://coyotetimepublishing.com/"
@@ -8918,7 +9314,7 @@
   "verdict": "unknown"
  },
  "steam:2263250": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2263250/"
   ],
@@ -9142,7 +9538,7 @@
   "verdict": "unknown"
  },
  "steam:2347390": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2347390/"
   ],
@@ -9208,7 +9604,7 @@
   "verdict": "unknown"
  },
  "steam:2392810": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2392810/",
    "https://www.aspidochelonestudios.com/woundman/",
@@ -9261,7 +9657,7 @@
   "verdict": "unknown"
  },
  "steam:2408350": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2408350/",
    "https://hermitandpig.com/",
@@ -9283,7 +9679,7 @@
   "verdict": "unknown"
  },
  "steam:2412200": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2412200/"
   ],
@@ -9292,7 +9688,7 @@
   "verdict": "unknown"
  },
  "steam:2415050": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2415050/"
   ],
@@ -9509,6 +9905,15 @@
   "checked_at": "2026-12-17T09:44:46Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2495730/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:2496090": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/2496090/"
   ],
   "evidence": [],
   "method": "auto",
@@ -9795,7 +10200,7 @@
   "verdict": "unknown"
  },
  "steam:2611580": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2611580/"
   ],
@@ -9933,7 +10338,7 @@
   "verdict": "unknown"
  },
  "steam:2657900": {
-  "checked_at": "2026-11-15T02:12:22Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2657900/"
   ],
@@ -10122,7 +10527,7 @@
   "verdict": "unknown"
  },
  "steam:2765340": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2765340/"
   ],
@@ -10141,7 +10546,7 @@
   "verdict": "unknown"
  },
  "steam:2768420": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2768420/",
    "https://endysis.net/winterknight"
@@ -10215,7 +10620,7 @@
   "verdict": "unknown"
  },
  "steam:2780850": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2780850/"
   ],
@@ -10504,7 +10909,7 @@
   "verdict": "unknown"
  },
  "steam:2851700": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2851700/"
   ],
@@ -10540,7 +10945,7 @@
   "verdict": "unknown"
  },
  "steam:2869560": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/2869560/",
    "https://vk.com/tomotoro",
@@ -11212,7 +11617,7 @@
   "verdict": "unknown"
  },
  "steam:3003120": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3003120/"
   ],
@@ -11230,7 +11635,7 @@
   "verdict": "unknown"
  },
  "steam:3004140": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3004140/",
    "https://penguinsautumn.com",
@@ -11340,7 +11745,7 @@
   "verdict": "unknown"
  },
  "steam:3019550": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3019550/",
    "https://www.peanutbutton.net/riddlewoodmanor"
@@ -11628,7 +12033,7 @@
   "verdict": "unknown"
  },
  "steam:3080050": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3080050/"
   ],
@@ -11741,7 +12146,7 @@
   "verdict": "unknown"
  },
  "steam:3113030": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3113030/",
    "https://ryanrburns.com/"
@@ -11902,7 +12307,7 @@
   "verdict": "unknown"
  },
  "steam:3155010": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3155010/"
   ],
@@ -12405,7 +12810,7 @@
   "verdict": "unknown"
  },
  "steam:3272170": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3272170/"
   ],
@@ -12971,7 +13376,7 @@
   "verdict": "unknown"
  },
  "steam:3383040": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3383040/",
    "http://beatdown.city"
@@ -13520,7 +13925,7 @@
   "verdict": "conditional"
  },
  "steam:3503300": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3503300/",
    "https://yurikissaten.com/",
@@ -13553,6 +13958,15 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3510740/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3511850": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3511850/"
   ],
   "evidence": [],
   "method": "auto",
@@ -13982,7 +14396,7 @@
   "verdict": "unknown"
  },
  "steam:3583310": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3583310/",
    "https://motamot.co/"
@@ -14152,7 +14566,7 @@
   "verdict": "unknown"
  },
  "steam:3607770": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3607770/",
    "https://firefootstudios.com/"
@@ -14174,6 +14588,15 @@
   "checked_at": "2026-11-15T10:00:59Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3609320/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3611760": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3611760/"
   ],
   "evidence": [],
   "method": "auto",
@@ -14287,7 +14710,7 @@
   "verdict": "unknown"
  },
  "steam:3629290": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3629290/"
   ],
@@ -14389,7 +14812,7 @@
   "verdict": "unknown"
  },
  "steam:3648400": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3648400/"
   ],
@@ -14477,7 +14900,7 @@
   "verdict": "unknown"
  },
  "steam:3670630": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3670630/"
   ],
@@ -14495,7 +14918,7 @@
   "verdict": "unknown"
  },
  "steam:3670740": {
-  "checked_at": "2026-11-15T12:45:14Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3670740/",
    "https://www.terribleposture.com"
@@ -14505,7 +14928,7 @@
   "verdict": "unknown"
  },
  "steam:3671850": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3671850/",
    "https://searchinginteractive.com"
@@ -14561,7 +14984,7 @@
   "verdict": "unknown"
  },
  "steam:3685900": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3685900/",
    "https://old-hard.ru/",
@@ -14658,7 +15081,7 @@
   "verdict": "unknown"
  },
  "steam:3695930": {
-  "checked_at": "2026-11-15T02:12:22Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3695930/"
   ],
@@ -14680,6 +15103,16 @@
   "checked_urls": [
    "https://store.steampowered.com/app/3702120/",
    "https://immetastudios.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:3704540": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/3704540/",
+   "https://britneypringlegames.com/"
   ],
   "evidence": [],
   "method": "auto",
@@ -14797,7 +15230,7 @@
   "verdict": "unknown"
  },
  "steam:3726370": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3726370/",
    "http://krufsproductions.com"
@@ -14835,7 +15268,7 @@
   "verdict": "unknown"
  },
  "steam:3734400": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3734400/"
   ],
@@ -14891,7 +15324,7 @@
   "verdict": "unknown"
  },
  "steam:3743090": {
-  "checked_at": "2026-11-15T12:45:14Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3743090/",
    "https://deadlydelivery.com"
@@ -15211,7 +15644,7 @@
   "verdict": "unknown"
  },
  "steam:3823650": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3823650/",
    "https://opticubestudio.com/"
@@ -15268,7 +15701,7 @@
   "verdict": "unknown"
  },
  "steam:3828980": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3828980/"
   ],
@@ -15735,7 +16168,7 @@
   "verdict": "unknown"
  },
  "steam:3916390": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3916390/"
   ],
@@ -15866,7 +16299,7 @@
   "verdict": "unknown"
  },
  "steam:3930510": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3930510/"
   ],
@@ -15903,7 +16336,7 @@
   "verdict": "unknown"
  },
  "steam:3940340": {
-  "checked_at": "2026-11-15T02:12:22Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3940340/"
   ],
@@ -15980,7 +16413,7 @@
   "verdict": "unknown"
  },
  "steam:3958640": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/3958640/"
   ],
@@ -16405,7 +16838,7 @@
   "verdict": "unknown"
  },
  "steam:4018210": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4018210/"
   ],
@@ -16582,7 +17015,7 @@
   "verdict": "unknown"
  },
  "steam:4057670": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4057670/"
   ],
@@ -16641,7 +17074,7 @@
   "verdict": "unknown"
  },
  "steam:4069480": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4069480/"
   ],
@@ -16679,7 +17112,7 @@
   "verdict": "unknown"
  },
  "steam:4080010": {
-  "checked_at": "2026-11-15T12:45:14Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4080010/"
   ],
@@ -16688,7 +17121,7 @@
   "verdict": "unknown"
  },
  "steam:4086480": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4086480/"
   ],
@@ -16829,7 +17262,7 @@
   "verdict": "unknown"
  },
  "steam:4131900": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4131900/",
    "http://www.genuine-studio.com"
@@ -17007,7 +17440,7 @@
   "verdict": "unknown"
  },
  "steam:4152310": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4152310/",
    "https://www.dimitars.dev/"
@@ -17035,7 +17468,7 @@
   "verdict": "unknown"
  },
  "steam:4154810": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4154810/"
   ],
@@ -17055,7 +17488,7 @@
   "verdict": "unknown"
  },
  "steam:4159130": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4159130/"
   ],
@@ -17064,7 +17497,7 @@
   "verdict": "unknown"
  },
  "steam:4159350": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4159350/"
   ],
@@ -17317,9 +17750,10 @@
   "verdict": "unknown"
  },
  "steam:4189480": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
-   "https://store.steampowered.com/app/4189480/"
+   "https://store.steampowered.com/app/4189480/",
+   "https://cosmicarcadegames.itch.io/poolscape"
   ],
   "evidence": [],
   "method": "auto",
@@ -17522,7 +17956,7 @@
   "verdict": "unknown"
  },
  "steam:4231470": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4231470/"
   ],
@@ -17531,7 +17965,7 @@
   "verdict": "unknown"
  },
  "steam:4232760": {
-  "checked_at": "2026-11-15T02:12:22Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4232760/"
   ],
@@ -17586,8 +18020,17 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4244640": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4244640/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4246300": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4246300/"
   ],
@@ -17655,6 +18098,15 @@
   "checked_urls": [
    "https://store.steampowered.com/app/4251070/",
    "https://lexipgames.com/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4251370": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4251370/"
   ],
   "evidence": [],
   "method": "auto",
@@ -18078,7 +18530,7 @@
   "verdict": "unknown"
  },
  "steam:4344480": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4344480/",
    "https://www.skullqueens.games/"
@@ -18182,7 +18634,7 @@
   "verdict": "unknown"
  },
  "steam:4372240": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4372240/"
   ],
@@ -18219,7 +18671,7 @@
   "verdict": "unknown"
  },
  "steam:4380750": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4380750/"
   ],
@@ -18316,7 +18768,7 @@
   "verdict": "unknown"
  },
  "steam:4398770": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4398770/"
   ],
@@ -18426,7 +18878,7 @@
   "verdict": "unknown"
  },
  "steam:4424420": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4424420/"
   ],
@@ -18543,14 +18995,22 @@
   "verdict": "unknown"
  },
  "steam:4453680": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4453680/",
    "http://dawnbell.usagistore.com"
   ],
-  "evidence": [],
+  "evidence": [
+   {
+    "excerpt": "Monetization is allowed.",
+    "matched": [
+     "monetization is allowed"
+    ],
+    "url": "https://store.steampowered.com/app/4453680/"
+   }
+  ],
   "method": "auto",
-  "verdict": "unknown"
+  "verdict": "ok"
  },
  "steam:4456630": {
   "checked_at": "2026-11-30T13:32:45Z",
@@ -18562,7 +19022,7 @@
   "verdict": "unknown"
  },
  "steam:4458840": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4458840/"
   ],
@@ -18590,7 +19050,7 @@
   "verdict": "unknown"
  },
  "steam:4464630": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4464630/"
   ],
@@ -18664,7 +19124,7 @@
   "verdict": "unknown"
  },
  "steam:4483120": {
-  "checked_at": "2026-11-15T12:45:14Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4483120/",
    "https://www.616games.com"
@@ -18692,7 +19152,7 @@
   "verdict": "unknown"
  },
  "steam:4494970": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4494970/",
    "https://drive.google.com/drive/folders/1TqyI4aoJy8ab2pe-sllqpMPRA-XNAVZb"
@@ -18720,7 +19180,7 @@
   "verdict": "unknown"
  },
  "steam:4504460": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4504460/"
   ],
@@ -18775,7 +19235,7 @@
   "verdict": "unknown"
  },
  "steam:4516880": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4516880/"
   ],
@@ -18846,7 +19306,7 @@
   "verdict": "unknown"
  },
  "steam:4530240": {
-  "checked_at": "2026-11-15T02:12:22Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4530240/"
   ],
@@ -18855,7 +19315,7 @@
   "verdict": "unknown"
  },
  "steam:4530780": {
-  "checked_at": "2026-11-15T10:00:59Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4530780/"
   ],
@@ -18948,7 +19408,7 @@
   "verdict": "unknown"
  },
  "steam:4554330": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4554330/"
   ],
@@ -19161,7 +19621,7 @@
   "verdict": "unknown"
  },
  "steam:4585000": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4585000/",
    "https://www.feverfiction.com/our-bad-ending/"
@@ -19331,7 +19791,7 @@
   "verdict": "unknown"
  },
  "steam:4612480": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4612480/"
   ],
@@ -19450,7 +19910,7 @@
   "verdict": "unknown"
  },
  "steam:4645760": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4645760/"
   ],
@@ -19525,7 +19985,7 @@
   "verdict": "unknown"
  },
  "steam:4661070": {
-  "checked_at": "2026-11-15T12:45:14Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4661070/",
    "https://games.artdock.studio"
@@ -19581,7 +20041,7 @@
   "verdict": "unknown"
  },
  "steam:4673140": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4673140/",
    "https://oneflowman.com"
@@ -19644,7 +20104,7 @@
   "verdict": "unknown"
  },
  "steam:4699110": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4699110/"
   ],
@@ -19656,6 +20116,15 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4703560/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:4703570": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4703570/"
   ],
   "evidence": [],
   "method": "auto",
@@ -19765,7 +20234,7 @@
   "verdict": "unknown"
  },
  "steam:4757300": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4757300/"
   ],
@@ -19844,7 +20313,7 @@
   "verdict": "unknown"
  },
  "steam:4789900": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4789900/"
   ],
@@ -19886,7 +20355,7 @@
   "verdict": "unknown"
  },
  "steam:4796160": {
-  "checked_at": "2026-11-15T02:24:04Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4796160/"
   ],
@@ -20019,7 +20488,7 @@
   "verdict": "unknown"
  },
  "steam:4836650": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4836650/"
   ],
@@ -20055,7 +20524,7 @@
   "verdict": "unknown"
  },
  "steam:4852580": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4852580/"
   ],
@@ -20219,7 +20688,7 @@
   "verdict": "unknown"
  },
  "steam:4910780": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4910780/"
   ],
@@ -20277,7 +20746,7 @@
   "verdict": "unknown"
  },
  "steam:4918300": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4918300/"
   ],
@@ -20330,6 +20799,17 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4941420": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4941420/",
+   "https://coffeemothgames.com/",
+   "https://coffeemothgames.com/press"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4945580": {
   "checked_at": "2026-12-04T04:12:18Z",
   "checked_urls": [
@@ -20340,7 +20820,7 @@
   "verdict": "unknown"
  },
  "steam:4945790": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4945790/"
   ],
@@ -20422,8 +20902,18 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:4980620": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/4980620/",
+   "https://ziggurat.games/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:4981040": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/4981040/",
    "https://drive.google.com/drive/folders/1ZrdvhLrcYeyFXWTCT_DqReB0Q2uL1GVF"
@@ -20693,7 +21183,7 @@
   "verdict": "unknown"
  },
  "steam:5051090": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5051090/"
   ],
@@ -20710,6 +21200,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5056390": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5056390/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:5067360": {
   "checked_at": "2026-11-15T12:45:14Z",
   "checked_urls": [
@@ -20721,7 +21220,7 @@
   "verdict": "unknown"
  },
  "steam:5070190": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5070190/"
   ],
@@ -20889,7 +21388,7 @@
   "verdict": "unknown"
  },
  "steam:5113760": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5113760/"
   ],
@@ -21008,6 +21507,15 @@
   "checked_at": "2026-11-19T11:35:35Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5167420/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
+ "steam:5167940": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5167940/"
   ],
   "evidence": [],
   "method": "auto",
@@ -21336,7 +21844,7 @@
   "verdict": "unknown"
  },
  "steam:5394070": {
-  "checked_at": "2026-11-19T11:35:35Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/5394070/",
    "https://hadwagames.com"
@@ -21497,6 +22005,15 @@
   "method": "auto",
   "verdict": "unknown"
  },
+ "steam:5711870": {
+  "checked_at": "2026-12-21T10:28:53Z",
+  "checked_urls": [
+   "https://store.steampowered.com/app/5711870/"
+  ],
+  "evidence": [],
+  "method": "auto",
+  "verdict": "unknown"
+ },
  "steam:621080": {
   "checked_at": "2026-12-10T18:03:34Z",
   "checked_urls": [
@@ -21508,7 +22025,7 @@
   "verdict": "unknown"
  },
  "steam:636270": {
-  "checked_at": "2026-11-16T11:11:09Z",
+  "checked_at": "2026-12-21T10:28:53Z",
   "checked_urls": [
    "https://store.steampowered.com/app/636270/",
    "http://judasbrothers.com/"
