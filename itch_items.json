@@ -1,4 +1,27 @@
 {
+ "itch:04static/the-yellow-quiet": {
+  "author": "04static",
+  "currency": "USD",
+  "description": "Backrooms. It can't see you. It can hear you breathe. A first-person horror game of endless yellow rooms.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTE2OTkwLnBuZw==/315x250%23c/kZ36Fu.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 3.0,
+  "price_jpy": 450.0,
+  "published": "2026-12-28T01:20:00Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "The Yellow Quiet",
+  "updated": "2026-12-28T01:27:37Z",
+  "url": "https://04static.itch.io/the-yellow-quiet"
+ },
  "itch:0rdinal/tsugumorimura": {
   "author": "0rdinal",
   "currency": "USD",
@@ -194,7 +217,7 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzI2NzQ4OTcwLnBuZw==/315x250%23c/wQ0GpI.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -217,7 +240,7 @@
   ],
   "first_seen": "2026-12-07T13:16:15Z",
   "image": "https://img.itch.zone/aW1nLzMzNDU0NTU3LnBuZw==/315x250%23c/Unnyj7.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 2.09,
   "price_jpy": 313.5,
@@ -604,6 +627,29 @@
   "updated": "2026-11-22T23:59:46Z",
   "url": "https://7rbosh.itch.io/fallrush7rosh"
  },
+ "itch:8blstudio/shubbak9": {
+  "author": "8blstudio",
+  "currency": "USD",
+  "description": "أخوك اختفى بشبّاك المفقودات. خذ مكانه.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyMjA0LnBuZw==/315x250%23c/H8McR9.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:23:14Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "شبّاك ٩ | Shubbak 9",
+  "updated": "2026-12-28T10:56:00Z",
+  "url": "https://8blstudio.itch.io/shubbak9"
+ },
  "itch:8u88legum451/debackroop": {
   "author": "8u88legum451",
   "currency": "USD",
@@ -637,7 +683,7 @@
   ],
   "first_seen": "2026-12-14T19:06:14Z",
   "image": "https://img.itch.zone/aW1nLzEyMDk3MzM4LmpwZw==/315x250%23c/lEs3jj.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -743,6 +789,27 @@
   "updated": "2026-12-23T00:28:04Z",
   "url": "https://a02nina.itch.io/looping-forward"
  },
+ "itch:aa-dystopiolore/minimaland": {
+  "author": "aa-dystopiolore",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTYzNDI4LnBuZw==/315x250%23c/y6iFyt.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T20:10:35Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Minimaland",
+  "updated": "2026-12-26T20:13:38Z",
+  "url": "https://aa-dystopiolore.itch.io/minimaland"
+ },
  "itch:aa-studios67/tom-pearl-simulator": {
   "author": "aa-studios67",
   "currency": "USD",
@@ -787,6 +854,27 @@
   "title": "Keep Rolling",
   "updated": "2026-11-14T21:44:20Z",
   "url": "https://aaaclabs.itch.io/keep-rolling"
+ },
+ "itch:aabdii/behind-the-report": {
+  "author": "aabdii",
+  "currency": "USD",
+  "description": "You an Envistigator of Supranatural, you noticing something deep, dark. You have no choice to leave.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU4MTMzLnBuZw==/315x250%23c/7VOBNG.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:25:51Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Behind the Report",
+  "updated": "2026-12-28T11:14:53Z",
+  "url": "https://aabdii.itch.io/behind-the-report"
  },
  "itch:aak581/engineering-marvels-from-hell": {
   "author": "aak581",
@@ -1037,6 +1125,29 @@
   "updated": "2026-12-02T11:42:35Z",
   "url": "https://absolutered-studio.itch.io/sheep-house-palace"
  },
+ "itch:abyr-studio/roadbound": {
+  "author": "abyr-studio",
+  "currency": "USD",
+  "description": "Drive the haunted road. Reach Dawn Point before sunrise",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDQ5MjQ4LnBuZw==/315x250%23c/8PAeVz.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T14:14:31Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Roadbound",
+  "updated": "2026-12-28T10:14:32Z",
+  "url": "https://abyr-studio.itch.io/roadbound"
+ },
  "itch:acetechno/astro-gets-a-snack-at-234-am-playable-engine": {
   "author": "acetechno",
   "currency": "USD",
@@ -1114,18 +1225,18 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
-  "price": 4.99,
-  "price_jpy": 748.5,
+  "price": 9.99,
+  "price_jpy": 1498.5,
   "published": "2023-08-08T03:40:15Z",
   "tags_matched": [
    "horror"
   ],
   "title": "CHORDOSIS",
-  "updated": "2026-12-14T03:45:16Z",
+  "updated": "2026-12-28T10:07:26Z",
   "url": "https://adamdubigames.itch.io/chordosis"
  },
  "itch:adamgryu/a-short-hike": {
@@ -1163,7 +1274,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzg3MzM4NTEuZ2lm/original/R0bBdx.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -1209,7 +1320,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI5ODEwMjcxLmpwZw==/315x250%23c/1PegtD.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -1571,6 +1682,29 @@
   "updated": "2026-11-26T12:23:40Z",
   "url": "https://ahihipro.itch.io/blackout-quarry"
  },
+ "itch:ahmed-deftoner/subliminal": {
+  "author": "ahmed-deftoner",
+  "currency": "USD",
+  "description": "a journey through liminal spaces to your birthday",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDMyNzMzLmpwZw==/315x250%23c/KsRfe%2B.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T11:04:20Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Subliminal",
+  "updated": "2026-12-27T11:31:42Z",
+  "url": "https://ahmed-deftoner.itch.io/subliminal"
+ },
  "itch:ahmedalee/bhag-modi-bhag": {
   "author": "ahmedalee",
   "currency": "USD",
@@ -1855,7 +1989,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEyOTQzOTYzLnBuZw==/315x250%23c/uY7ctb.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -2127,6 +2261,29 @@
   "updated": "2026-10-30T19:30:22Z",
   "url": "https://akilargie.itch.io/last-missing"
  },
+ "itch:akillot/wait-for-the-wind": {
+  "author": "akillot",
+  "currency": "USD",
+  "description": "A coworker asks you to cover for him for an hour. The AI says you're getting better at it.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODU2NTE0LnBuZw==/315x250%23c/D0VnP9.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T22:48:38Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Wait for the wind",
+  "updated": "2026-12-26T23:09:15Z",
+  "url": "https://akillot.itch.io/wait-for-the-wind"
+ },
  "itch:akovmobile/epic-flick": {
   "author": "akovmobile",
   "currency": "USD",
@@ -2160,7 +2317,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI3OTE1NDkyLnBuZw==/315x250%23c/gM3DQJ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -2392,7 +2549,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5NDY4Mzc4LnBuZw==/315x250%23c/pOmvwb.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -2511,7 +2668,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI1NTQ0NjQ3LmdpZg==/original/qK14b3.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -2537,7 +2694,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE2ODg1MTk1LmpwZw==/315x250%23c/J%2Bf50x.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -3153,7 +3310,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE3NDk5NjA1LmpwZw==/315x250%23c/yllzXE.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -3390,7 +3547,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI4OTc3OTc3LmpwZw==/315x250%23c/imnPBe.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -3495,6 +3652,29 @@
   "title": "Aqua Simulator",
   "updated": "2026-11-14T19:50:34Z",
   "url": "https://aqua-simulator-official.itch.io/aqua-simulator"
+ },
+ "itch:aquilanuzhat/room-141": {
+  "author": "aquilanuzhat",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyMTMwLnBuZw==/315x250%23c/juviPh.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T07:53:00Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Room 141",
+  "updated": "2026-12-28T09:41:14Z",
+  "url": "https://aquilanuzhat.itch.io/room-141"
  },
  "itch:arbustin/terapeuta": {
   "author": "arbustin",
@@ -3781,7 +3961,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE5NDE1OTg3LnBuZw==/315x250%23c/J0eaB8.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -3806,7 +3986,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEzOTkzMzYwLmpwZw==/315x250%23c/4q5kww.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -3829,7 +4009,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwODM4NTY1LnBuZw==/315x250%23c/urm1Ik.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -4120,6 +4300,29 @@
   "updated": "2026-11-15T12:37:26Z",
   "url": "https://ashwingproject.itch.io/dont-hit-post"
  },
+ "itch:asjadalamgir/last-fare": {
+  "author": "asjadalamgir",
+  "currency": "USD",
+  "description": "Drive a night taxi. One of your passengers is not a person.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU3NTI1LnBuZw==/315x250%23c/ysKicW.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:29:08Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Last Fare",
+  "updated": "2026-12-28T10:41:17Z",
+  "url": "https://asjadalamgir.itch.io/last-fare"
+ },
  "itch:aslanpel/el-laberinto-de-misco-jones": {
   "author": "aslanpel",
   "currency": "USD",
@@ -4176,7 +4379,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MjI2NTgyLmdpZg==/original/KMSCWl.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -4210,6 +4413,29 @@
   "title": "Generic Fighter Maybe",
   "updated": "2025-08-29T03:02:34Z",
   "url": "https://astrobardgames.itch.io/generic-fighter-maybe"
+ },
+ "itch:astromoos/home-le-centre": {
+  "author": "astromoos",
+  "currency": "USD",
+  "description": "Night 412 in a children's sleep research centre. Count to one hundred. Do not wake up last.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU2ODM3LmpwZw==/315x250%23c/XflDqH.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:08:27Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Home : le centre",
+  "updated": "2026-12-28T10:52:47Z",
+  "url": "https://astromoos.itch.io/home-le-centre"
  },
  "itch:astroray/director-were-over-budget": {
   "author": "astroray",
@@ -5164,6 +5390,29 @@
   "updated": "2026-11-23T12:26:35Z",
   "url": "https://backo1000.itch.io/lockout"
  },
+ "itch:backroomun/still": {
+  "author": "backroomun",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTUwMDc4LmpwZw==/315x250%23c/QrKjiC.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 2.0,
+  "price_jpy": 300.0,
+  "published": "2026-12-26T16:03:13Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "still humming",
+  "updated": "2026-12-26T17:48:57Z",
+  "url": "https://backroomun.itch.io/still"
+ },
  "itch:bad-pet/devil-express": {
   "author": "bad-pet",
   "currency": "USD",
@@ -5679,6 +5928,29 @@
   "updated": "2026-12-17T08:15:13Z",
   "url": "https://bawcikibawaw.itch.io/tylerland-animal-kingdom"
  },
+ "itch:bbunsik/ncnb": {
+  "author": "bbunsik",
+  "currency": "USD",
+  "description": "Fool a demon and get fooled back.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTQ5MjgwLnBuZw==/315x250%23c/LSjkjH.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:31:24Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Nobody cheats me, nobody beats me",
+  "updated": "2026-12-28T10:16:04Z",
+  "url": "https://bbunsik.itch.io/ncnb"
+ },
  "itch:bearxing907/campfire": {
   "author": "bearxing907",
   "currency": "USD",
@@ -5712,7 +5984,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI2NzQ0MzYwLnBuZw==/315x250%23c/15wVk2.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -5847,7 +6119,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxMDcxNTExLnBuZw==/315x250%23c/GHGeup.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -6872,6 +7144,30 @@
   "updated": "2026-12-06T00:19:28Z",
   "url": "https://bossdev123.itch.io/maze"
  },
+ "itch:botirbek777/rem-shift": {
+  "author": "botirbek777",
+  "currency": "USD",
+  "description": "You are paid to sleep. Escape seven dreamcore dreams, or go deeper for more money.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDY4MjI1LnBuZw==/315x250%23c/kkF2P1.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T16:59:59Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "REM SHIFT",
+  "updated": "2026-12-27T17:14:27Z",
+  "url": "https://botirbek777.itch.io/rem-shift"
+ },
  "itch:boubeur/meme-showdown": {
   "author": "boubeur",
   "currency": "USD",
@@ -7025,7 +7321,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzc3MzU4ODcucG5n/315x250%23c/yXQsxY.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -7092,7 +7388,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxMTczMjkwLnBuZw==/315x250%23c/RA3W9z.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -7116,7 +7412,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIwMTM5MzM4LmdpZg==/original/3b1eLk.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -7178,6 +7474,29 @@
   "title": "Backroom",
   "updated": "2026-12-24T08:58:45Z",
   "url": "https://brohihere-the-secound.itch.io/backroom"
+ },
+ "itch:brohihere-the-secound/backrooms": {
+  "author": "brohihere-the-secound",
+  "currency": "USD",
+  "description": "Explore an endless yellow maze, solve eerie signal puzzles, and hide from the creature hunting you.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0Njk3ODc1LnBuZw==/315x250%23c/6TP87X.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T08:50:32Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Backrooms",
+  "updated": "2026-12-27T09:17:31Z",
+  "url": "https://brohihere-the-secound.itch.io/backrooms"
  },
  "itch:broken-arrow-games/here-in-the-backrooms": {
   "author": "broken-arrow-games",
@@ -7268,6 +7587,29 @@
   "title": "Hutang Belantara",
   "updated": "2026-12-15T10:25:52Z",
   "url": "https://bryant-marchianno-j.itch.io/hutang-belantara"
+ },
+ "itch:bszalek-del/gothic-blood-bath": {
+  "author": "bszalek-del",
+  "currency": "USD",
+  "description": "A gothic bullet heaven. Every corpse is yours, until the bell tolls.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUxOTAxLnBuZw==/315x250%23c/bTXlWt.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:17:33Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Gothic Blood Bath",
+  "updated": "2026-12-28T09:22:59Z",
+  "url": "https://bszalek-del.itch.io/gothic-blood-bath"
  },
  "itch:bubu07/the-noise-inside": {
   "author": "bubu07",
@@ -8086,6 +8428,29 @@
   "updated": "2026-12-10T17:09:20Z",
   "url": "https://caokynb.itch.io/regrets"
  },
+ "itch:caramelise/the-only-beautiful-curse": {
+  "author": "caramelise",
+  "currency": "USD",
+  "description": "A short horror visual novel in the “Reading scratch art” style, yuri-flavored ☆",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUzMzY3LnBuZw==/315x250%23c/sbv3Z%2B.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:37:58Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "美しい呪縛～The only beautiful curse～",
+  "updated": "2026-12-28T10:14:41Z",
+  "url": "https://caramelise.itch.io/the-only-beautiful-curse"
+ },
  "itch:carlburton/islands": {
   "author": "carlburton",
   "currency": "USD",
@@ -8096,7 +8461,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1hZ2UvNzY0MTYvNDU3MjUyLmpwZw==/315x250%23c/IbEV7k.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -8248,6 +8613,29 @@
   "title": "Political Shift",
   "updated": "2026-12-03T15:34:50Z",
   "url": "https://ccarokh.itch.io/political-shift"
+ },
+ "itch:ccstudios2009/the-unlit-demo": {
+  "author": "ccstudios2009",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODcxMzIyLnBuZw==/315x250%23c/WdIxMB.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T00:09:38Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "The Unlit demo",
+  "updated": "2026-12-26T11:31:13Z",
+  "url": "https://ccstudios2009.itch.io/the-unlit-demo"
  },
  "itch:ccy12023/hiss-clicker-chubby-cat": {
   "author": "ccy12023",
@@ -8544,7 +8932,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzkwNDkzMDUucG5n/315x250%23c/XR4zXH.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -9363,7 +9751,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5OTUyMzQ5LnBuZw==/315x250%23c/f0LiwF.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -9386,7 +9774,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI3MzM5MDk2LnBuZw==/315x250%23c/%2F26AU1.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "linux",
@@ -9654,7 +10042,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI2NjE3NzMwLnBuZw==/315x250%23c/z0B0lC.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -9678,7 +10066,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMyODk2MTE4LnBuZw==/315x250%23c/Qwkyg%2F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -9717,6 +10105,31 @@
   "title": "Dead Mall: Black Friday",
   "updated": "2026-12-18T23:12:47Z",
   "url": "https://cosmicraycast.itch.io/deadmall-blackfriday"
+ },
+ "itch:cosmorogue/visitors-must-leave": {
+  "author": "cosmorogue",
+  "currency": "USD",
+  "description": "An endless hospital. Every ward has a rule on the wall. Do what it says.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTYwNDk2LnBuZw==/315x250%23c/sM%2FY%2FH.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "linux",
+   "osx",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T11:00:10Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Visitors Must Leave",
+  "updated": "2026-12-28T11:08:52Z",
+  "url": "https://cosmorogue.itch.io/visitors-must-leave"
  },
  "itch:cosmoska/nosweetfixes": {
   "author": "cosmoska",
@@ -9993,6 +10406,30 @@
   "updated": "2026-11-26T20:58:31Z",
   "url": "https://critex.itch.io/limitless-depths"
  },
+ "itch:critical-success-games/beneath-the-backrooms": {
+  "author": "critical-success-games",
+  "currency": "USD",
+  "description": "Explore the endless Backrooms in this liminal analog horror game. Your eyes will lie to you. The cameras never do.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDc4ODc4LnBuZw==/315x250%23c/hgR9dq.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T05:32:22Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal"
+  ],
+  "title": "Beneath the Backrooms",
+  "updated": "2026-12-28T08:01:32Z",
+  "url": "https://critical-success-games.itch.io/beneath-the-backrooms"
+ },
  "itch:crookedbeargames/doctors-appointment": {
   "author": "crookedbeargames",
   "currency": "USD",
@@ -10029,7 +10466,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI2MTMyODEzLnBuZw==/315x250%23c/VMuFb5.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -10145,7 +10582,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE4ODEzMTY5LnBuZw==/315x250%23c/oRCqSD.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -10286,7 +10723,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIxNDc2NzkxLmdpZg==/original/AWPx1Z.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -10401,7 +10838,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NjQ3OTY5LnBuZw==/315x250%23c/EiwaYd.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -10942,7 +11379,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzk0MjI0MTEucG5n/315x250%23c/u369Pl.png",
-  "last_seen": "2026-12-04T19:00:07Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -10989,7 +11426,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI4NjAwMTE4LnBuZw==/315x250%23c/VPZBV8.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -11226,7 +11663,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIxNjg0NTMucG5n/315x250%23c/%2BB0A8k.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -11250,7 +11687,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5NjA4NTU4LnBuZw==/315x250%23c/VcongW.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -11511,7 +11948,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzczNzI0MjgucG5n/315x250%23c/nIQ1QT.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -11624,7 +12061,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE3NjU4MjE1LmpwZw==/315x250%23c/aoX%2BV7.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -11649,7 +12086,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIwMTMzODgwLmpwZw==/315x250%23c/ptybNV.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "osx",
@@ -11908,7 +12345,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzkzNDM3MzMucG5n/315x250%23c/MOr4MG.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -12001,7 +12438,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzExOTA4NDM3LnBuZw==/315x250%23c/V6zEsE.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -12202,6 +12639,29 @@
   "title": "Last Spark",
   "updated": "2026-11-23T08:39:30Z",
   "url": "https://dhthing.itch.io/last-spark"
+ },
+ "itch:diabeticspoon/courtyardgame": {
+  "author": "diabeticspoon",
+  "currency": "USD",
+  "description": "Help Conal finish his shopping before time runs out!",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzE3MDg0LmpwZw==/315x250%23c/%2B673wP.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-20T21:52:01Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Late Night Shopping with Conal Gallen",
+  "updated": "2026-12-24T13:34:19Z",
+  "url": "https://diabeticspoon.itch.io/courtyardgame"
  },
  "itch:dialobic/hide-luig": {
   "author": "dialobic",
@@ -12441,7 +12901,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzQyNDA0MDIucG5n/315x250%23c/truQkk.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -12467,7 +12927,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzQzNzk3MDYuanBn/315x250%23c/y%2FzZ6Y.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -12516,7 +12976,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzk3MDE3MTEucG5n/315x250%23c/24%2FLr4.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -12791,6 +13251,29 @@
   "updated": "2026-12-14T16:59:13Z",
   "url": "https://donatello-91.itch.io/no-more-sleep"
  },
+ "itch:dongwha05/seoul-drop": {
+  "author": "dongwha05",
+  "currency": "USD",
+  "description": "A first-person zombie wave shooter on the night streets of Seoul",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU4NTU3LnBuZw==/315x250%23c/1G6yua.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:44:25Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "SEOUL DROP",
+  "updated": "2026-12-28T11:03:12Z",
+  "url": "https://dongwha05.itch.io/seoul-drop"
+ },
  "itch:donnafrump/the-boss": {
   "author": "donnafrump",
   "currency": "USD",
@@ -12836,6 +13319,29 @@
   "title": "You Have To Peek",
   "updated": "2026-12-03T19:30:53Z",
   "url": "https://donovanlafferty.itch.io/you-have-to-peek"
+ },
+ "itch:doreeee/dont-open": {
+  "author": "doreeee",
+  "currency": "USD",
+  "description": "Not every voice behind the door is human.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU1NDc3LnBuZw==/315x250%23c/Rihsql.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:10:23Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "DON'T OPEN",
+  "updated": "2026-12-28T10:06:11Z",
+  "url": "https://doreeee.itch.io/dont-open"
  },
  "itch:double-system-games/gorilla-warfare": {
   "author": "double-system-games",
@@ -13056,7 +13562,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEzMTkyMTg4LnBuZw==/315x250%23c/RixyGS.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -13144,6 +13650,30 @@
   "updated": "2026-11-14T21:35:49Z",
   "url": "https://drozd-studios.itch.io/the-usher-below"
  },
+ "itch:drozd-studios/voices-from-the-backrooms": {
+  "author": "drozd-studios",
+  "currency": "USD",
+  "description": "1–6 player Backrooms horror with proximity chat. Your friend is beside you. Why is their voice coming from the hall?",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDQzODYzLnBuZw==/315x250%23c/2CQkrD.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.99,
+  "price_jpy": 148.5,
+  "published": "2026-12-27T09:34:58Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "Voices from the Backrooms",
+  "updated": "2026-12-27T13:13:13Z",
+  "url": "https://drozd-studios.itch.io/voices-from-the-backrooms"
+ },
  "itch:dryrath/forty-toss": {
   "author": "dryrath",
   "currency": "USD",
@@ -13176,7 +13706,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1hZ2UvMTYwMjMvMTg4OTA4LnBuZw==/315x250%23c/6UTtGJ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -13200,7 +13730,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NjYyMjg3LmpwZw==/315x250%23c/O%2B%2B3GT.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -13209,7 +13739,7 @@
    "backrooms"
   ],
   "title": "NullVR",
-  "updated": "2026-12-24T00:02:08Z",
+  "updated": "2026-12-25T01:36:30Z",
   "url": "https://ducky-0v0.itch.io/nullvr"
  },
  "itch:dusk-spire-studios/sunset-motor-lodge": {
@@ -13547,7 +14077,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI1NzI2OTIzLnBuZw==/315x250%23c/t%2F1bWY.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -13595,7 +14125,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMyMjY1Nzk2LnBuZw==/315x250%23c/B35foH.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -14422,7 +14952,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIxNTk1MzgucG5n/315x250%23c/iiZYgm.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -14551,6 +15081,30 @@
   "title": "Parkour Troll",
   "updated": "2026-11-27T17:58:37Z",
   "url": "https://eupietrogamer.itch.io/parkour-troll"
+ },
+ "itch:evanciao/groceriesmaxxing": {
+  "author": "evanciao",
+  "currency": "USD",
+  "description": "4th wall breaking shopping sim.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDcxNTE1LmdpZg==/original/IHe%2Ftx.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T13:28:56Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "groceriesmaxxing",
+  "updated": "2026-12-27T22:09:13Z",
+  "url": "https://evanciao.itch.io/groceriesmaxxing"
  },
  "itch:evanyaa/doorcore": {
   "author": "evanyaa",
@@ -14928,7 +15482,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzQ5ODAzMzAucG5n/315x250%23c/Ot6wEh.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -15019,7 +15573,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzgyODYwMzEuZ2lm/original/oD9uFF.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -15438,7 +15992,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MzE0MDAzLnBuZw==/315x250%23c/IszH8R.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -15568,6 +16122,29 @@
   "updated": "2026-11-14T17:22:46Z",
   "url": "https://fitzunearthed.itch.io/watchfloor"
  },
+ "itch:fivfiv228/level-375": {
+  "author": "fivfiv228",
+  "currency": "USD",
+  "description": "A short Backrooms horror. You're stuck in a corridor and only your camera sees the code.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDA1MjAyLnBuZw==/315x250%23c/MwwWCF.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T04:53:59Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Level 375: The Camera Remembers",
+  "updated": "2026-12-27T06:14:32Z",
+  "url": "https://fivfiv228.itch.io/level-375"
+ },
  "itch:fixduck/kick": {
   "author": "fixduck",
   "currency": "USD",
@@ -15591,6 +16168,27 @@
   "title": "kick off",
   "updated": "2026-11-19T01:20:33Z",
   "url": "https://fixduck.itch.io/kick"
+ },
+ "itch:fizzyahhh/kgth": {
+  "author": "fizzyahhh",
+  "currency": "USD",
+  "description": "sloppy slop slop",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU1NTU4LnBuZw==/315x250%23c/nEp%2FIU.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:07:00Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "KGTH",
+  "updated": "2026-12-28T10:52:45Z",
+  "url": "https://fizzyahhh.itch.io/kgth"
  },
  "itch:flamethrowergamesstudio/chicken-slapper": {
   "author": "flamethrowergamesstudio",
@@ -15788,7 +16386,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NTcwMDMxLnBuZw==/315x250%23c/D6ZSD%2F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -15882,7 +16480,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE2MTI3MzYxLnBuZw==/315x250%23c/V2dhhE.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -15969,6 +16567,29 @@
   "title": "Last Bus, Route 9",
   "updated": "2026-12-14T17:28:33Z",
   "url": "https://foxaagames.itch.io/last-bus-route-9"
+ },
+ "itch:foxvuk/backrooms-game": {
+  "author": "foxvuk",
+  "currency": "USD",
+  "description": "A backrooms game by foxvuk",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": null,
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-06-10T15:48:48Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Backrooms Game",
+  "updated": "2026-12-27T13:14:29Z",
+  "url": "https://foxvuk.itch.io/backrooms-game"
  },
  "itch:foxyhombre/a-fox-life-demo": {
   "author": "foxyhombre",
@@ -16492,7 +17113,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE3NTg5NDcxLnBuZw==/315x250%23c/%2B%2BC8l7.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -16703,7 +17324,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE0OTkzOTEzLnBuZw==/315x250%23c/iw0AKo.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -16977,7 +17598,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -17414,7 +18035,7 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzM0MTQyMjU4LnBuZw==/315x250%23c/M8EplG.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -17969,7 +18590,7 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzMyOTc4NDkxLmpwZw==/315x250%23c/mS9ddz.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -18143,6 +18764,29 @@
   "title": "BRIDGE CHECKPOINT 9",
   "updated": "2026-11-23T09:51:02Z",
   "url": "https://graveposttapes.itch.io/bridge-checkpoint-9"
+ },
+ "itch:graysontheboi/fun-backrooms-horror": {
+  "author": "graysontheboi",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDAxOTkyLnBuZw==/315x250%23c/wuWHac.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T03:54:01Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "fun backrooms horror",
+  "updated": "2026-12-28T00:12:28Z",
+  "url": "https://graysontheboi.itch.io/fun-backrooms-horror"
  },
  "itch:great-terrible-games/ho-ho-hallways": {
   "author": "great-terrible-games",
@@ -18651,6 +19295,27 @@
   "updated": "2026-11-25T23:42:23Z",
   "url": "https://guja-vladislav.itch.io/hold-the-bucket"
  },
+ "itch:gumptonstudio/purgatory-in-the-hills": {
+  "author": "gumptonstudio",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzY2Nzg3LnBuZw==/315x250%23c/gIblBl.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T22:55:42Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Purgatory in the hills",
+  "updated": "2026-12-25T17:54:56Z",
+  "url": "https://gumptonstudio.itch.io/purgatory-in-the-hills"
+ },
  "itch:gusbena/black-friday-trainer": {
   "author": "gusbena",
   "currency": "USD",
@@ -19010,8 +19675,8 @@
    "popular"
   ],
   "first_seen": "2026-12-21T10:28:53Z",
-  "image": "https://img.itch.zone/aW1nLzMxNjI2NTI2LnBuZw==/315x250%23c/fopgSp.png",
-  "last_seen": "2026-12-21T10:28:53Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzQ4MDY4LnBuZw==/315x250%23c/qcleNX.png",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -19020,7 +19685,7 @@
    "backrooms"
   ],
   "title": "THE BACKROOMS 3DS",
-  "updated": "2026-10-31T14:02:58Z",
+  "updated": "2026-12-24T19:11:57Z",
   "url": "https://harmonica-charlie.itch.io/the-backrooms-3ds"
  },
  "itch:harzombiedestroyer/unreality": {
@@ -19312,24 +19977,21 @@
   "currency": "USD",
   "description": "A winter getaway takes a dangerous turn",
   "feeds": [
+   "popular",
    "top_rated"
   ],
   "first_seen": "2026-11-14T17:50:58Z",
-  "image": "https://img.itch.zone/aW1nLzE5MTkwODkwLmdpZg==/original/jljRpT.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
-  "platforms": [
-   "linux",
-   "osx",
-   "windows"
-  ],
+  "image": "https://img.itch.zone/aW1nLzM0ODUwNjcxLmdpZg==/original/hLfFAo.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
   "published": "2024-12-30T18:57:13Z",
   "tags_matched": [
    "horror"
   ],
-  "title": "Chilling Devotion (Day 1-2)",
-  "updated": "2026-04-11T21:54:16Z",
+  "title": "Chilling Devotion (Day 1-2 Update!)",
+  "updated": "2026-12-25T19:29:50Z",
   "url": "https://hereisremina.itch.io/chilling-devotion"
  },
  "itch:hertzmc/grand-theft-tractor": {
@@ -19448,6 +20110,29 @@
   "title": "Bến Sậy – Hồ sơ chưa khép",
   "updated": "2026-12-07T09:47:30Z",
   "url": "https://hieudt.itch.io/ben-say"
+ },
+ "itch:highkeybored/lethersday": {
+  "author": "highkeybored",
+  "currency": "USD",
+  "description": "A surreal FPS about getting your color back. Parry a giant phone with a flip phone.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTM4MTg0LnBuZw==/315x250%23c/06tSJ%2B.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 4.0,
+  "price_jpy": 600.0,
+  "published": "2026-12-28T06:16:39Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "LETHERSDAY",
+  "updated": "2026-12-28T06:37:11Z",
+  "url": "https://highkeybored.itch.io/lethersday"
  },
  "itch:himdib-tech/directors-blueprint": {
   "author": "himdib-tech",
@@ -19660,6 +20345,29 @@
   "title": "Dominick's Door-to-Door",
   "updated": "2026-11-26T14:57:50Z",
   "url": "https://hollowcanvashq.itch.io/dominicks-door-to-door"
+ },
+ "itch:hollowtorchofficial/hollowtorch": {
+  "author": "hollowtorchofficial",
+  "currency": "USD",
+  "description": "1931. The lighthouse is dark, your brother is gone, and something follows your light.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU3MTEwLnBuZw==/315x250%23c/%2BYzGob.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 4.99,
+  "price_jpy": 748.5,
+  "published": "2026-12-28T08:36:25Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Hollowtorch",
+  "updated": "2026-12-28T11:11:11Z",
+  "url": "https://hollowtorchofficial.itch.io/hollowtorch"
  },
  "itch:hollynovelly/larposophy": {
   "author": "hollynovelly",
@@ -19965,6 +20673,29 @@
   "updated": "2026-11-15T01:35:55Z",
   "url": "https://hulxjmd3000.itch.io/huy-game"
  },
+ "itch:hushbound-vr/hushbound-vr": {
+  "author": "hushbound-vr",
+  "currency": "USD",
+  "description": "Free multiplayer VR horror in the Backrooms. Escape together, or be the monster.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDk1NjI1LnBuZw==/315x250%23c/prnk8f.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T22:24:57Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Hushbound VR",
+  "updated": "2026-12-28T01:00:50Z",
+  "url": "https://hushbound-vr.itch.io/hushbound-vr"
+ },
  "itch:hwilson/chess-is-stupid": {
   "author": "hwilson",
   "currency": "USD",
@@ -20216,6 +20947,29 @@
   "title": "418 : Observer Redefined",
   "updated": "2026-11-14T17:42:11Z",
   "url": "https://hyponex.itch.io/418html"
+ },
+ "itch:hyxn812/mia-lost-child": {
+  "author": "hyxn812",
+  "currency": "USD",
+  "description": "A closed-down department store calls. They have a lost child. The child has your name.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDE0NjY3LnBuZw==/315x250%23c/qUSnlk.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T07:22:53Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "M.I.A. (미아)",
+  "updated": "2026-12-27T07:35:08Z",
+  "url": "https://hyxn812.itch.io/mia-lost-child"
  },
  "itch:i-choose-paradise/cat-with-knife": {
   "author": "i-choose-paradise",
@@ -20517,6 +21271,29 @@
   "updated": "2026-07-02T14:31:52Z",
   "url": "https://illomens.itch.io/no-one-is-going-to-buy-your-game"
  },
+ "itch:imaginary8/sparrow-house-thing-horror-scary-game": {
+  "author": "imaginary8",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTExMzk0LmpwZw==/315x250%23c/%2FTvhoC.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T00:14:44Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Sparrow house thing horror scary game",
+  "updated": "2026-12-28T00:16:15Z",
+  "url": "https://imaginary8.itch.io/sparrow-house-thing-horror-scary-game"
+ },
  "itch:imakestuffsc/annoying-ducks": {
   "author": "imakestuffsc",
   "currency": "USD",
@@ -20689,7 +21466,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxOTg1OTE4LnBuZw==/315x250%23c/gIkAAf.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -20736,7 +21513,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE5NzkxNDg5LnBuZw==/315x250%23c/4uT5Yl.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -20762,7 +21539,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE5NDkxOTA0LnBuZw==/315x250%23c/AWqGRJ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -20965,6 +21742,29 @@
   "updated": "2026-11-16T08:45:55Z",
   "url": "https://ioi-games.itch.io/ear-to-ear"
  },
+ "itch:ionathann/horror-hospital": {
+  "author": "ionathann",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyNzU3LnBuZw==/315x250%23c/nMK1Gz.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:29:16Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "horror hospital",
+  "updated": "2026-12-28T09:39:48Z",
+  "url": "https://ionathann.itch.io/horror-hospital"
+ },
  "itch:ircluzar/reverse-coaster": {
   "author": "ircluzar",
   "currency": "USD",
@@ -21017,11 +21817,12 @@
   "description": "A dream exploration game. There's nothing wrong about him.",
   "feeds": [
    "newest",
-   "popular"
+   "popular",
+   "top_rated"
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzM0MTkxNDg2LnBuZw==/315x250%23c/DTlBq8.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -21085,6 +21886,30 @@
   "title": "Qorongʻi Qasr 3D",
   "updated": "2026-12-03T22:39:39Z",
   "url": "https://iskandargames.itch.io/qorongi-qasr-3d"
+ },
+ "itch:ismailtaspinar/son-dolmus": {
+  "author": "ismailtaspinar",
+  "currency": "USD",
+  "description": "Night driver, last run. One of your passengers is not human.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDkzMTc3LnBuZw==/315x250%23c/PCFocS.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "osx",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T21:01:10Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Son Dolmuş / The Last Dolmuş",
+  "updated": "2026-12-28T10:57:17Z",
+  "url": "https://ismailtaspinar.itch.io/son-dolmus"
  },
  "itch:italian-east-africa-games/kyles-mod": {
   "author": "italian-east-africa-games",
@@ -21189,7 +22014,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzkwMjk4NTkuanBn/315x250%23c/zDSRA6.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -21279,7 +22104,7 @@
   ],
   "first_seen": "2026-12-14T19:06:14Z",
   "image": "https://img.itch.zone/aW1nLzMzMjk2NjEyLnBuZw==/315x250%23c/0KNDP1.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -21449,6 +22274,29 @@
   "title": "Neighbourhood Mayhem",
   "updated": "2026-11-15T10:29:04Z",
   "url": "https://jakeymistakey.itch.io/neighbourhood-mayhem"
+ },
+ "itch:jako-09/rec-past": {
+  "author": "jako-09",
+  "currency": "USD",
+  "description": "2D pixel escape horror. Stay off the cameras. The thing in this lab learns where you hide.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU1MzA1LnBuZw==/315x250%23c/9HAaI6.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:02:19Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "REC: PAST",
+  "updated": "2026-12-28T10:19:48Z",
+  "url": "https://jako-09.itch.io/rec-past"
  },
  "itch:jammanna/the-wrong-floor": {
   "author": "jammanna",
@@ -21633,6 +22481,29 @@
   "title": "Slice of life : Warmindo",
   "updated": "2026-11-14T15:07:27Z",
   "url": "https://jaydenchii.itch.io/slice-of-life-warmindo"
+ },
+ "itch:jaydied/sawed-off": {
+  "author": "jaydied",
+  "currency": "USD",
+  "description": "You shoot weird creepy guys full of blood in a liminal space. I make models and stuff.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDMxODUxLnBuZw==/315x250%23c/VnAhdL.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T11:02:30Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Sawed-Off",
+  "updated": "2026-12-27T11:39:27Z",
+  "url": "https://jaydied.itch.io/sawed-off"
  },
  "itch:jaydram/do-not-reply": {
   "author": "jaydram",
@@ -21877,7 +22748,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE1NTYwNjQ3LnBuZw==/315x250%23c/ZOChpM.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -21913,6 +22784,29 @@
   "title": "DO NOT LOOK BACK",
   "updated": "2026-12-19T05:30:39Z",
   "url": "https://jeremygamesnz.itch.io/do-not-look-back"
+ },
+ "itch:jeronemog/copycat-tape": {
+  "author": "jeronemog",
+  "currency": "USD",
+  "description": "Copycat Tape is a first-person Horror, VHS style game.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDg4ODg2LnBuZw==/315x250%23c/2iKKTb.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T20:09:00Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "CopyCat Tape",
+  "updated": "2026-12-27T20:46:04Z",
+  "url": "https://jeronemog.itch.io/copycat-tape"
  },
  "itch:jerryrd/iron-space": {
   "author": "jerryrd",
@@ -22189,6 +23083,29 @@
   "updated": "2026-11-23T11:29:08Z",
   "url": "https://jimmy-jedi.itch.io/dial-zero"
  },
+ "itch:jimmyjam123b/somewhere-youve-been": {
+  "author": "jimmyjam123b",
+  "currency": "USD",
+  "description": "You know these places. You don't know from where.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzQ0MzY0LnBuZw==/315x250%23c/AevXYo.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T18:24:50Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Somewhere You've Been.",
+  "updated": "2026-12-24T18:31:46Z",
+  "url": "https://jimmyjam123b.itch.io/somewhere-youve-been"
+ },
  "itch:jittercub/a-number-from-the-ghost": {
   "author": "jittercub",
   "currency": "USD",
@@ -22198,7 +23115,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5NTA3NzA4LnBuZw==/315x250%23c/fcN%2BKP.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -22221,7 +23138,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwMjMwNjk3LnBuZw==/315x250%23c/D3KpXw.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -22245,7 +23162,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwMjMwNDY5LnBuZw==/315x250%23c/wZXX8I.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -22268,7 +23185,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5NzM2MjcwLnBuZw==/315x250%23c/7sV2uf.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -22701,7 +23618,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI3NTA4NzU3LmpwZw==/315x250%23c/HfUaaw.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -22861,7 +23778,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI4NDM4MjQ3LnBuZw==/315x250%23c/2FeRYV.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -22923,6 +23840,29 @@
   "title": "SAI PRA LA - Vira Lata Simulator",
   "updated": "2026-11-16T06:11:43Z",
   "url": "https://juliocacko.itch.io/sai-pra-la"
+ },
+ "itch:juliocesar9/ferias-na-roa": {
+  "author": "juliocesar9",
+  "currency": "USD",
+  "description": "Seven days on your grandparents' farm. Something in the woods knows your name.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyMjExLnBuZw==/315x250%23c/NnRMZp.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:12:39Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Férias na roça",
+  "updated": "2026-12-28T10:02:50Z",
+  "url": "https://juliocesar9.itch.io/ferias-na-roa"
  },
  "itch:juliolgs/bass-rush": {
   "author": "juliolgs",
@@ -23004,7 +23944,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIyMzYyMjg2LmdpZg==/original/TgRiYi.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -23213,7 +24153,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEyNjEyMDc5LnBuZw==/315x250%23c/fZ6LOy.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -23319,6 +24259,29 @@
   "title": "Child's Play",
   "updated": "2026-11-15T11:58:00Z",
   "url": "https://kapilarny.itch.io/childs-play"
+ },
+ "itch:karubiwakame/backrooms-rec": {
+  "author": "karubiwakame",
+  "currency": "USD",
+  "description": "回収されたビデオテープの映像で遊ぶ、Backrooms 探索ホラー（非公式）",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzAwMTI5LnBuZw==/315x250%23c/yuRh25.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T09:19:53Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Backrooms:REC",
+  "updated": "2026-12-24T14:46:26Z",
+  "url": "https://karubiwakame.itch.io/backrooms-rec"
  },
  "itch:kasidev/recaptcha": {
   "author": "kasidev",
@@ -23518,7 +24481,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE2MDcyODU0LnBuZw==/315x250%23c/DOQEFV.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -23599,6 +24562,29 @@
   "updated": "2022-12-18T11:36:25Z",
   "url": "https://keelus.itch.io/old-backrooms"
  },
+ "itch:keip-juicey/all-papers-must-die": {
+  "author": "keip-juicey",
+  "currency": "USD",
+  "description": "A.P.M.D is a vr gorilla tag style movement based game about the series FPE (Fundamental Paper Education)",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODQ2ODgzLnBuZw==/315x250%23c/MyYiSR.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android"
+  ],
+  "price": 3.0,
+  "price_jpy": 450.0,
+  "published": "2026-12-19T21:31:22Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "All Papers Must DIE!",
+  "updated": "2026-12-27T08:57:58Z",
+  "url": "https://keip-juicey.itch.io/all-papers-must-die"
+ },
  "itch:kelebros/the-yellow-floor": {
   "author": "kelebros",
   "currency": "USD",
@@ -23653,7 +24639,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE1ODQ1MTU1LnBuZw==/315x250%23c/zp5LzS.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -23677,7 +24663,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI1MTkwMzMyLnBuZw==/315x250%23c/jnFxgN.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -23701,7 +24687,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzg5MTc5MTMucG5n/315x250%23c/C7aWVq.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -23725,7 +24711,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzgyMzY4MjEucG5n/315x250%23c/g67Nd4.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -23785,6 +24771,31 @@
   "title": "NİGHT LİNE",
   "updated": "2026-12-04T18:01:05Z",
   "url": "https://ker6m.itch.io/nght-lne"
+ },
+ "itch:kersantti-meemil/unseen-depths": {
+  "author": "kersantti-meemil",
+  "currency": "EUR",
+  "description": "",
+  "feeds": [
+   "newest",
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDg3MTA5LnBuZw==/315x250%23c/XQ69jW.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.68,
+  "price_jpy": 112.2,
+  "published": "2025-05-24T13:25:45Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "Unseen Depths",
+  "updated": "2026-12-27T19:57:47Z",
+  "url": "https://kersantti-meemil.itch.io/unseen-depths"
  },
  "itch:kessel-hub/the-blackwood-legacy": {
   "author": "kessel-hub",
@@ -23994,6 +25005,29 @@
   "updated": "2026-12-07T20:26:31Z",
   "url": "https://kibbitz.itch.io/0314"
  },
+ "itch:kickzot/wham-where-am-i": {
+  "author": "kickzot",
+  "currency": "USD",
+  "description": "Why am I here?",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTQ4OTQyLnBuZw==/315x250%23c/VUhf84.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T17:20:50Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Where am I? — Update Demo v0.2",
+  "updated": "2026-12-27T16:09:30Z",
+  "url": "https://kickzot.itch.io/wham-where-am-i"
+ },
  "itch:kid421/the-white-ward-20261115": {
   "author": "kid421",
   "currency": "USD",
@@ -24027,7 +25061,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE3NjIwMzIxLnBuZw==/315x250%23c/Co%2BKkq.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -24186,7 +25220,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE2NjU2NTk3LnBuZw==/315x250%23c/ncirZv.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "osx",
@@ -24293,6 +25327,29 @@
   "title": "neckedgorilla",
   "updated": "2026-12-10T15:18:05Z",
   "url": "https://kit-296.itch.io/neckedgorilla"
+ },
+ "itch:kitcherer/the-backrooms-found-footage": {
+  "author": "kitcherer",
+  "currency": "USD",
+  "description": "Jeu d'horreur first-person dans les Backrooms : 5 niveaux, entités, fusibles et ambiance found footage.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTA1NjAwLnBuZw==/315x250%23c/jFmnTO.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T23:09:35Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "The Backrooms — Found Footage",
+  "updated": "2026-12-27T23:39:25Z",
+  "url": "https://kitcherer.itch.io/the-backrooms-found-footage"
  },
  "itch:kithylinperth/the-backrooms": {
   "author": "kithylinperth",
@@ -24766,7 +25823,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI0MDk0NzQwLnBuZw==/315x250%23c/XQQ5Rp.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -24860,7 +25917,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwODM0ODgwLmpwZWc=/315x250%23c/bkZJPq.jpeg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -24929,7 +25986,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxMjU4MDU1LmdpZg==/original/pjqava.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -25093,7 +26150,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI1Mjk5ODI0LnBuZw==/315x250%23c/Johq9D.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -25187,7 +26244,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIwMDAwODIyLnBuZw==/315x250%23c/wyKYd0.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -25410,6 +26467,29 @@
   "updated": "2026-11-15T11:07:52Z",
   "url": "https://l1mon799.itch.io/sigma-game"
  },
+ "itch:la-geneze/the-curse-of-yaku": {
+  "author": "la-geneze",
+  "currency": "USD",
+  "description": "A first-person psychological horror game. By day, keep your routine. By night, break everything.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDUxNDAyLmpwZw==/315x250%23c/lEkmIy.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T11:03:49Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "The Curse of Yaku",
+  "updated": "2026-12-28T10:27:06Z",
+  "url": "https://la-geneze.itch.io/the-curse-of-yaku"
+ },
  "itch:lablabgames/yellow-hall-escape": {
   "author": "lablabgames",
   "currency": "USD",
@@ -25443,7 +26523,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIwMDUzMzIyLnBuZw==/315x250%23c/8Xf4YA.png",
-  "last_seen": "2026-12-21T10:28:53Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -25479,6 +26559,29 @@
   "title": "A Cottage Story",
   "updated": "2026-05-30T04:28:20Z",
   "url": "https://ladymeowsith.itch.io/a-cottage-story"
+ },
+ "itch:laincoma/wismak-dead-signal-129-42": {
+  "author": "laincoma",
+  "currency": "USD",
+  "description": "You have been let go. However, your services are still in demand.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTM5Nzc1LnBuZw==/315x250%23c/bdtovr.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T15:44:26Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "WISMAK: DEAD SIGNAL",
+  "updated": "2026-12-26T16:15:22Z",
+  "url": "https://laincoma.itch.io/wismak-dead-signal-129-42"
  },
  "itch:lambentlotus/ghost-talk": {
   "author": "lambentlotus",
@@ -25741,7 +26844,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwNzQ5MzM4LnBuZw==/315x250%23c/WSifG9.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -25787,7 +26890,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzM3NDY3NTMuZ2lm/original/wvUDvL.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -25928,7 +27031,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -25953,7 +27056,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -26028,7 +27131,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMzNDMyMDMyLnBuZw==/315x250%23c/1%2FgCBC.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android"
   ],
@@ -26039,7 +27142,7 @@
    "liminal-space"
   ],
   "title": "Gorilla Tag Horror",
-  "updated": "2026-12-12T14:25:02Z",
+  "updated": "2026-12-25T13:58:44Z",
   "url": "https://lemmondev-alt.itch.io/gorilla-tag-horror"
  },
  "itch:lemmondev-alt/gorilla-tag-horrorr": {
@@ -26051,7 +27154,7 @@
   ],
   "first_seen": "2026-12-07T13:16:15Z",
   "image": "https://img.itch.zone/aW1nLzI4Mjk0MzYxLmpwZw==/315x250%23c/o8PR9R.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android"
   ],
@@ -26062,7 +27165,7 @@
    "liminal-space"
   ],
   "title": "Gorilla Tag Horror",
-  "updated": "2026-12-12T14:22:48Z",
+  "updated": "2026-12-25T13:57:51Z",
   "url": "https://lemmondev-alt.itch.io/gorilla-tag-horrorr"
  },
  "itch:lendubs/the-good-doctor": {
@@ -26111,6 +27214,30 @@
   "title": "唐樓電梯 / The Lift Won't Stop",
   "updated": "2026-12-24T08:18:15Z",
   "url": "https://leocheung.itch.io/the-lift-wont-stop"
+ },
+ "itch:leomegaworks/the-dream-of-the-hotel": {
+  "author": "leomegaworks",
+  "currency": "USD",
+  "description": "Survive the lit hotel: flee the creepy butler, hide in rooms, lose him in the halls until time runs out.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDM1MTQyLnBuZw==/315x250%23c/aFxR2h.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T10:13:02Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "The Dream of the Hotel",
+  "updated": "2026-12-27T17:33:49Z",
+  "url": "https://leomegaworks.itch.io/the-dream-of-the-hotel"
  },
  "itch:leonardooberhauser/the-usual-please": {
   "author": "leonardooberhauser",
@@ -26168,7 +27295,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE4Nzc1NDQ4LmdpZg==/original/h4W1Ar.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -26415,6 +27542,29 @@
   "updated": "2026-12-19T20:44:54Z",
   "url": "https://leotemperini.itch.io/same-train"
  },
+ "itch:lesnoj-pivun/undergroundarchives": {
+  "author": "lesnoj-pivun",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTMwOTE4LmpwZw==/315x250%23c/Y8X%2BZ1.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T17:22:42Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Подземные Архивы Демо",
+  "updated": "2026-12-26T14:46:39Z",
+  "url": "https://lesnoj-pivun.itch.io/undergroundarchives"
+ },
  "itch:letjes/dreamata": {
   "author": "letjes",
   "currency": "USD",
@@ -26565,7 +27715,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI3ODgzNjk5LnBuZw==/315x250%23c/M9yMtQ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -26888,7 +28038,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE4Mjc4NzgyLnBuZw==/315x250%23c/nkA1x6.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -26914,7 +28064,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIxMzIyOTk2LnBuZw==/315x250%23c/CVV4Oa.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -26962,7 +28112,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIzNTY3MTI4LnBuZw==/315x250%23c/yUIh1J.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -26975,7 +28125,7 @@
    "horror"
   ],
   "title": "JACKKNIFE",
-  "updated": "2025-10-14T02:57:30Z",
+  "updated": "2026-12-28T05:39:51Z",
   "url": "https://llonelly.itch.io/jackknife"
  },
  "itch:lmarissen/lmarissen": {
@@ -27186,6 +28336,29 @@
   "title": "Bell Row",
   "updated": "2026-11-19T04:57:42Z",
   "url": "https://lostbiscuit.itch.io/bell-row"
+ },
+ "itch:louay-benziane/the-long-hike-repost": {
+  "author": "louay-benziane",
+  "currency": "USD",
+  "description": "This is just a re-release of the game; I have obtained permission from the original publisher. Thank you.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU0MjQ5LmpwZWc=/315x250%23c/AGZoO2.jpeg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:48:59Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "the long hike",
+  "updated": "2026-12-28T09:56:22Z",
+  "url": "https://louay-benziane.itch.io/the-long-hike-repost"
  },
  "itch:loulouvz/pizza-tower-academy-dating-sim": {
   "author": "loulouvz",
@@ -27633,7 +28806,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEwNTc5MzY3LnBuZw==/315x250%23c/lBhI5g.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -27656,7 +28829,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzQwNzYzNDAucG5n/315x250%23c/RyNITm.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -27836,6 +29009,52 @@
   "updated": "2026-11-23T10:13:07Z",
   "url": "https://ma-hangjie.itch.io/desktop-seagull"
  },
+ "itch:ma-magarine/blindwitcheswell": {
+  "author": "ma-magarine",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODIzMzIwLnBuZw==/315x250%23c/JwOjl%2F.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T13:02:39Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Blind Witches' Well",
+  "updated": "2026-12-28T08:33:24Z",
+  "url": "https://ma-magarine.itch.io/blindwitcheswell"
+ },
+ "itch:maak223/night-shift": {
+  "author": "maak223",
+  "currency": "USD",
+  "description": "Ten nights. Ten places. She crawls when you look away.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU5MjE5LnBuZw==/315x250%23c/HdZeSs.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:46:21Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Night Shift وردية الليل",
+  "updated": "2026-12-28T11:11:14Z",
+  "url": "https://maak223.itch.io/night-shift"
+ },
  "itch:macsome10/marcos-magical-girls": {
   "author": "macsome10",
   "currency": "USD",
@@ -27927,6 +29146,52 @@
   "title": "Hamuvér",
   "updated": "2026-12-24T08:18:28Z",
   "url": "https://maelog.itch.io/hamuver"
+ },
+ "itch:magma777/wrong-door-bean": {
+  "author": "magma777",
+  "currency": "USD",
+  "description": "Help Bean open a mysterious door and explore an endless dreamcore world built entirely with KAPLAY.js.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0Nzc3OTEyLnBuZw==/315x250%23c/R2xltH.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T02:04:16Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Wrong Door, Bean!",
+  "updated": "2026-12-25T02:21:37Z",
+  "url": "https://magma777.itch.io/wrong-door-bean"
+ },
+ "itch:mahangamestudio/super-kombat": {
+  "author": "mahangamestudio",
+  "currency": "USD",
+  "description": "Experience epic battles with 209 fighters, 36 arenas, challenging bosses and local multiplayer!",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTQ5Mjg2LnBuZw==/315x250%23c/jE7Nlu.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T08:31:22Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "SUPER KOMBAT",
+  "updated": "2026-12-28T09:35:31Z",
+  "url": "https://mahangamestudio.itch.io/super-kombat"
  },
  "itch:mahoragaanimes/lobotomykaisen-backroms": {
   "author": "mahoragaanimes",
@@ -28024,6 +29289,29 @@
   "updated": "2026-12-16T02:57:40Z",
   "url": "https://maiwanoreac.itch.io/voided"
  },
+ "itch:majiawen/persona-dungeon": {
+  "author": "majiawen",
+  "currency": "USD",
+  "description": "A roguelite where a patient fights his own delusions as 19 different professions. Take your medicine. Lose yourself.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU2NzA5LnBuZw==/315x250%23c/K7reRV.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:17:31Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Persona Dungeon",
+  "updated": "2026-12-28T11:03:10Z",
+  "url": "https://majiawen.itch.io/persona-dungeon"
+ },
  "itch:majkluss/one-more-bloody-take": {
   "author": "majkluss",
   "currency": "USD",
@@ -28071,6 +29359,31 @@
   "updated": "2026-11-22T14:19:11Z",
   "url": "https://makspivas.itch.io/golovach-gopnik-horror228"
  },
+ "itch:makustop/neuvazhenie-simulator": {
+  "author": "makustop",
+  "currency": "USD",
+  "description": "Симулятор Неуважение с легендарный Урбаном Савельевым",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUwMzM2LnBuZw==/315x250%23c/dLchAh.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "linux",
+   "osx",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T08:43:11Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Неуважение Симулятор",
+  "updated": "2026-12-28T10:31:43Z",
+  "url": "https://makustop.itch.io/neuvazhenie-simulator"
+ },
  "itch:mal98s/whiteout-block-17": {
   "author": "mal98s",
   "currency": "USD",
@@ -28103,7 +29416,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEyODEzNzk1LnBuZw==/315x250%23c/MNM1WF.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -28244,7 +29557,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMzMjE5NjA3LnBuZw==/315x250%23c/ZdW25p.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -28285,6 +29598,30 @@
   "updated": "2026-11-26T04:09:08Z",
   "url": "https://mangmingyee.itch.io/hodl-the-line"
  },
+ "itch:mango-fries/liminal-warfare": {
+  "author": "mango-fries",
+  "currency": "USD",
+  "description": "Inspired by \"The Never Ending War\" and \"Gilla\", This is a pre release so expect bugs and other stuff",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODg5MDQ1LnBuZw==/315x250%23c/Wg5vUJ.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T04:20:51Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "LIMINAL WARFARE V.0.12",
+  "updated": "2026-12-28T05:06:16Z",
+  "url": "https://mango-fries.itch.io/liminal-warfare"
+ },
  "itch:maq/the-last-show": {
   "author": "maq",
   "currency": "USD",
@@ -28319,7 +29656,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzU2NzQ2NTMuZ2lm/original/t1emXs.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -28654,7 +29991,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MTU0NzA5LmpwZw==/315x250%23c/fPcvyj.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -28737,6 +30074,29 @@
   "updated": "2026-11-24T00:42:16Z",
   "url": "https://masturvanda.itch.io/five-nights-at-cecytej-04"
  },
+ "itch:matcat-games/shouldnt-be-so-hard-to-get-out": {
+  "author": "matcat-games",
+  "currency": "USD",
+  "description": "A 15-minute first-person psychological horror game about leaving the office. Seven questions, four endings.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODM2NDk3LnBuZw==/315x250%23c/avSpBX.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T16:17:59Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Shouldn't be so hard to get out",
+  "updated": "2026-12-25T16:53:59Z",
+  "url": "https://matcat-games.itch.io/shouldnt-be-so-hard-to-get-out"
+ },
  "itch:mateussdev/noclipped-ch-1": {
   "author": "mateussdev",
   "currency": "USD",
@@ -28746,7 +30106,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzg3NTM1NTYucG5n/315x250%23c/7E9beK.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -28816,7 +30176,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxMzc1ODk2LnBuZw==/315x250%23c/SAjcUi.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -28839,7 +30199,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NDc2MDI1LnBuZw==/315x250%23c/AAM1%2Ba.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -28863,7 +30223,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMyNDY5NjExLnBuZw==/315x250%23c/oRFxla.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -29091,7 +30451,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE5OTAyNDM1LnBuZw==/315x250%23c/io%2Bn5F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -29340,6 +30700,29 @@
   "updated": "2026-12-06T18:32:19Z",
   "url": "https://meganekun-e.itch.io/lucidity"
  },
+ "itch:megomasystems/dead-mile-photorealistic-survival-horror": {
+  "author": "megomasystems",
+  "currency": "USD",
+  "description": "Your car stalled in the middle of nowhere. Find fuel,a and escape before it finds you. 4K",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU4OTcyLnBuZw==/315x250%23c/D%2BlkdR.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:25:18Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Dead Mile — Photorealistic Survival Horror",
+  "updated": "2026-12-28T10:58:07Z",
+  "url": "https://megomasystems.itch.io/dead-mile-photorealistic-survival-horror"
+ },
  "itch:megomasystems/free-samhain-film": {
   "author": "megomasystems",
   "currency": "USD",
@@ -29486,7 +30869,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE2ODg4NzIzLmdpZg==/original/ZJGOW0.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -29685,6 +31068,27 @@
   "updated": "2026-11-14T10:59:36Z",
   "url": "https://mhyte.itch.io/lucky-7-67-aura-farmer-exterminator"
  },
+ "itch:micah1210/chimp-coop": {
+  "author": "micah1210",
+  "currency": "USD",
+  "description": "Chimp Coop",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTI2OTMwLmpwZw==/315x250%23c/Txvc%2Bl.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T03:36:42Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Chimp Coop",
+  "updated": "2026-12-28T05:06:37Z",
+  "url": "https://micah1210.itch.io/chimp-coop"
+ },
  "itch:micr0byte/froggicycle": {
   "author": "micr0byte",
   "currency": "USD",
@@ -29739,7 +31143,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzkzOTIxNjMucG5n/315x250%23c/iP7Vi4.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -29875,7 +31279,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE0NjIyNDk0LnBuZw==/315x250%23c/sVIn2e.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -29980,6 +31384,29 @@
   "updated": "2026-11-20T21:31:11Z",
   "url": "https://milanesofamr.itch.io/aura-farming-battle"
  },
+ "itch:milkiwaey/closing-time": {
+  "author": "milkiwaey",
+  "currency": "USD",
+  "description": "A free incremental cleaning game with a dark side. You are the night janitor of an abandoned 80s mall. Be back by 6 AM.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTE2NjI4LnBuZw==/315x250%23c/jt6mFq.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-05T14:54:53Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "CLOSING TIME",
+  "updated": "2026-12-27T10:52:45Z",
+  "url": "https://milkiwaey.itch.io/closing-time"
+ },
  "itch:milkiwaey/not-today": {
   "author": "milkiwaey",
   "currency": "USD",
@@ -30013,7 +31440,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI3NTYyOTczLnBuZw==/315x250%23c/ejTCgn.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -30028,6 +31455,29 @@
   "updated": "2026-10-20T13:26:12Z",
   "url": "https://mimu2026.itch.io/empty-box"
  },
+ "itch:minasn/something-in-the-bottle": {
+  "author": "minasn",
+  "currency": "USD",
+  "description": "You broke a bottle. Something tiny woke up. Take care of it for ten days.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU0NzcxLnBuZw==/315x250%23c/XDOF3K.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:46:42Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Something in the Bottle",
+  "updated": "2026-12-28T10:12:52Z",
+  "url": "https://minasn.itch.io/something-in-the-bottle"
+ },
  "itch:mindinstudio/liminophobia": {
   "author": "mindinstudio",
   "currency": "USD",
@@ -30037,7 +31487,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIxMzA2NDk1LmpwZw==/315x250%23c/c5i3MK.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -30131,7 +31581,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI1NTU3MTA5LnBuZw==/315x250%23c/bKXc97.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -30144,7 +31594,7 @@
    "horror"
   ],
   "title": "WAN2TALK?",
-  "updated": "2026-09-08T20:25:04Z",
+  "updated": "2026-12-28T06:39:25Z",
   "url": "https://mirawakestudios.itch.io/wan2talk"
  },
  "itch:misakichi/the-precise-milkmaid": {
@@ -30215,6 +31665,29 @@
   "title": "The Knock",
   "updated": "2026-12-24T07:46:36Z",
   "url": "https://mistveil-studio.itch.io/the-knock"
+ },
+ "itch:mistystormrain/hotel": {
+  "author": "mistystormrain",
+  "currency": "USD",
+  "description": "Walk through an empty hotel. The lights are on. Is anyone home?",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzUwMTY3LmdpZg==/original/t%2BOrJe.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T19:39:46Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Hotel",
+  "updated": "2026-12-24T20:20:32Z",
+  "url": "https://mistystormrain.itch.io/hotel"
  },
  "itch:mkmakesapps/fart-math": {
   "author": "mkmakesapps",
@@ -30362,7 +31835,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE4MjE5MjkyLnBuZw==/315x250%23c/G2Qw6y.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -30496,6 +31969,52 @@
   "updated": "2026-12-21T07:55:24Z",
   "url": "https://mono-vate-jota.itch.io/cabo-oscuro"
  },
+ "itch:monochroma380/soup-the-vibe-explorer": {
+  "author": "monochroma380",
+  "currency": "USD",
+  "description": "a SOUP-like exploration game",
+  "feeds": [
+   "top_rated"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzI3Mjg2NTUzLmdpZg==/original/Ie9L1Y.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-05-03T21:58:50Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "SOUP : The Vibe Explorer",
+  "updated": "2026-10-08T20:27:27Z",
+  "url": "https://monochroma380.itch.io/soup-the-vibe-explorer"
+ },
+ "itch:monsterduke/the-red-chair": {
+  "author": "monsterduke",
+  "currency": "USD",
+  "description": "A liminal psychological horror prototype.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzMwMDE4LnBuZw==/315x250%23c/zVb411.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T15:39:45Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "The Red Chair",
+  "updated": "2026-12-24T18:23:39Z",
+  "url": "https://monsterduke.itch.io/the-red-chair"
+ },
  "itch:mookichuu/overdose": {
   "author": "mookichuu",
   "currency": "USD",
@@ -30505,7 +32024,7 @@
   ],
   "first_seen": "2026-11-15T02:12:22Z",
   "image": "https://img.itch.zone/aW1nLzMwNDk4NTYzLmdpZg==/original/L7HFbh.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -30664,7 +32183,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzg3NzkyMTYucG5n/315x250%23c/V%2Bd%2F0%2B.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -30688,7 +32207,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -31488,6 +33007,29 @@
   "updated": "2016-11-12T17:26:12Z",
   "url": "https://ncase.itch.io/wbwwb"
  },
+ "itch:nefiqueijaqgmailcom/elevador-100": {
+  "author": "nefiqueijaqgmailcom",
+  "currency": "USD",
+  "description": "Night shift, 100 floors down. Let the humans in. Shut the door on everything else. Don't trust what has no shadow.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU0NzY5LnBuZw==/315x250%23c/zjVBst.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:51:10Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Elevador 100",
+  "updated": "2026-12-28T10:18:29Z",
+  "url": "https://nefiqueijaqgmailcom.itch.io/elevador-100"
+ },
  "itch:negedev/backrooms-hunt": {
   "author": "negedev",
   "currency": "USD",
@@ -31583,7 +33125,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NDUzMTY0LmpwZw==/315x250%23c/gZ03AP.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -31630,7 +33172,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MzU2MzQyLnBuZw==/315x250%23c/HiB85e.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -32093,7 +33635,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE1OTIyMzAwLnBuZw==/315x250%23c/LhhCgP.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -32116,7 +33658,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE3MjAwOTE5LmdpZg==/original/Etk2fv.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -32444,8 +33986,13 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
-  "last_seen": "2026-12-24T10:16:17Z",
-  "platforms": [],
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "android",
+   "linux",
+   "osx",
+   "windows"
+  ],
   "price": 0.0,
   "price_jpy": 0.0,
   "published": "2025-10-04T08:15:23Z",
@@ -32453,7 +34000,7 @@
    "horror"
   ],
   "title": "Early Shift",
-  "updated": "2026-12-24T05:28:59Z",
+  "updated": "2026-12-27T02:19:48Z",
   "url": "https://noisybear.itch.io/early-shift"
  },
  "itch:nokia303/university-war": {
@@ -32743,7 +34290,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEyMjcyNTk5LmdpZg==/original/mIPifE.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -32790,7 +34337,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzgyNjY4NDQuZ2lm/original/xCvz%2Bz.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -33255,7 +34802,7 @@
   ],
   "first_seen": "2026-12-07T13:16:15Z",
   "image": "https://img.itch.zone/aW1nLzMxMzQwODcwLnBuZw==/315x250%23c/8ZJ87m.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -33278,7 +34825,7 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzI3OTA2ODQ1LnBuZw==/315x250%23c/%2FHM8Dw.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -33314,6 +34861,27 @@
   "title": "NULLSLEEP",
   "updated": "2026-12-02T18:02:14Z",
   "url": "https://obsessionsoul.itch.io/nullsleep"
+ },
+ "itch:occultstudios/last-pickup": {
+  "author": "occultstudios",
+  "currency": "USD",
+  "description": "Horror",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzY5NDc5LnBuZw==/315x250%23c/eIBFvt.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T23:34:19Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Last Pickup",
+  "updated": "2026-12-24T23:59:28Z",
+  "url": "https://occultstudios.itch.io/last-pickup"
  },
  "itch:octolab-studio/playjoy-nursery": {
   "author": "octolab-studio",
@@ -33531,7 +35099,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MTQ2ODU1LnBuZw==/315x250%23c/2o1ABp.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -33900,7 +35468,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI3NTYwMTY0LnBuZw==/315x250%23c/nH3ZtJ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -33937,6 +35505,29 @@
   "title": "Last Delivery",
   "updated": "2026-11-28T01:59:51Z",
   "url": "https://olmo-valter.itch.io/last-delivery"
+ },
+ "itch:omar22qqwgmailcom/aljard-alakhir": {
+  "author": "omar22qqwgmailcom",
+  "currency": "USD",
+  "description": "جارد ليلي وحيد في هايبرماركت مغلق… وفواتير بتاريخ باكر ٢:٤٧.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDY2NTM4LnBuZw==/315x250%23c/PB9XFI.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T16:44:00Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "الجرد الأخير",
+  "updated": "2026-12-28T10:38:02Z",
+  "url": "https://omar22qqwgmailcom.itch.io/aljard-alakhir"
  },
  "itch:omarcorrea/recuerdos-rotos": {
   "author": "omarcorrea",
@@ -34130,7 +35721,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NjQyOTkxLnBuZw==/315x250%23c/AioRE%2F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -35068,6 +36659,29 @@
   "updated": "2026-12-21T09:02:55Z",
   "url": "https://paprikomo.itch.io/submarine-stranger"
  },
+ "itch:parin-patel/wall-to-wall": {
+  "author": "parin-patel",
+  "currency": "USD",
+  "description": "A found-footage horror game through 32 levels of the Backrooms. Bring Almond Water. Don't run from the Hounds.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0Nzc2MTYxLmpwZw==/315x250%23c/kZdqwa.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T01:06:42Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Wall to Wall | Backrooms Horror",
+  "updated": "2026-12-26T14:13:33Z",
+  "url": "https://parin-patel.itch.io/wall-to-wall"
+ },
  "itch:parmitousinteractive/call-of-tiki": {
   "author": "parmitousinteractive",
   "currency": "USD",
@@ -35228,6 +36842,29 @@
   "updated": "2026-12-04T16:37:59Z",
   "url": "https://patrickjr.itch.io/geiger"
  },
+ "itch:patternvoid/stay-above-the-dead": {
+  "author": "patternvoid",
+  "currency": "USD",
+  "description": "Race the sunset across the rooftops. The infected can jump the gaps, too.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU3MjIwLnBuZw==/315x250%23c/0QWtTf.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:28:21Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Stay Above the Dead",
+  "updated": "2026-12-28T11:08:08Z",
+  "url": "https://patternvoid.itch.io/stay-above-the-dead"
+ },
  "itch:pauflifter67/second-wind-anomaly-protocol": {
   "author": "pauflifter67",
   "currency": "USD",
@@ -35283,7 +36920,7 @@
   ],
   "first_seen": "2026-12-17T09:44:46Z",
   "image": "https://img.itch.zone/aW1nLzIyMzIxODM2LmdpZg==/original/kXTbfX.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -35491,7 +37128,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzc3ODI2MzEucG5n/315x250%23c/7in0xy.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -35561,7 +37198,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzMwMDQ2NTQ2LnBuZw==/315x250%23c/KdYbLg.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -36161,7 +37798,7 @@
   ],
   "first_seen": "2026-12-10T18:03:34Z",
   "image": "https://img.itch.zone/aW1nLzEzODU2NzA2LnBuZw==/315x250%23c/OjInVe.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -36487,7 +38124,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzgyNjEyNjkucG5n/315x250%23c/vRT7xe.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -36690,7 +38327,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzcyNDkxNTIucG5n/315x250%23c/YLrvvd.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -36738,7 +38375,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI0NjY1NjgyLnBuZw==/315x250%23c/oBIk%2BW.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -36870,6 +38507,29 @@
   "updated": "2020-06-03T07:45:46Z",
   "url": "https://powerhoof.itch.io/the-inanimate-mr-coatrack"
  },
+ "itch:ppcrusher6669/dimout": {
+  "author": "ppcrusher6669",
+  "currency": "USD",
+  "description": "Explore an abandoned area, before being thrown into the Backrooms.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTI1MjEyLnBuZw==/315x250%23c/hDYZIt.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-11-29T22:18:57Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "DIMOUT DEMO",
+  "updated": "2026-12-28T03:13:04Z",
+  "url": "https://ppcrusher6669.itch.io/dimout"
+ },
  "itch:ppcrusher6669/the-backrooms-demo": {
   "author": "ppcrusher6669",
   "currency": "USD",
@@ -36988,6 +38648,29 @@
   "updated": "2026-11-16T05:39:43Z",
   "url": "https://pratyushshivam.itch.io/doodle-drive"
  },
+ "itch:pray4u9026/tidemark-osaka": {
+  "author": "pray4u9026",
+  "currency": "USD",
+  "description": "Every payphone in Umeda rings. You pick up and hear a missing person report. It’s yours.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU2ODIyLmpwZw==/315x250%23c/s5p59Q.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:20:07Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Tidemark · Osaka | 潮痕",
+  "updated": "2026-12-28T10:33:28Z",
+  "url": "https://pray4u9026.itch.io/tidemark-osaka"
+ },
  "itch:prikarin/where-winter-crows-go": {
   "author": "prikarin",
   "currency": "USD",
@@ -36998,7 +38681,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEzNzkwNTM2LnBuZw==/315x250%23c/a3UnLy.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "linux",
@@ -37061,6 +38744,29 @@
   "updated": "2026-12-04T15:53:06Z",
   "url": "https://primordialmass.itch.io/null-strain"
  },
+ "itch:prince-nan-chan/nedoskazannoe": {
+  "author": "prince-nan-chan",
+  "currency": "USD",
+  "description": "A small, quiet game about an empty building in the fog.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODY5NTQzLnBuZw==/315x250%23c/e5gGxM.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T23:43:35Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Недосказанное (The Unsaid)",
+  "updated": "2026-12-25T23:59:22Z",
+  "url": "https://prince-nan-chan.itch.io/nedoskazannoe"
+ },
  "itch:promotionfiverr96/anomaly-architect": {
   "author": "promotionfiverr96",
   "currency": "USD",
@@ -37070,7 +38776,7 @@
   ],
   "first_seen": "2026-12-07T13:16:15Z",
   "image": "https://img.itch.zone/aW1nLzMzMzEyNzg1LnBuZw==/315x250%23c/dcpqVQ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -37094,7 +38800,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE1NDA3OTE2LmdpZg==/original/ENkXdr.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -37374,7 +39080,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE1NTkzMzguZ2lm/original/UC6TZy.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -37398,7 +39104,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1hZ2UvMTA3MDc3LzkwODUxMy5naWY=/original/KAzbZ4.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -37491,7 +39197,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzMxNTk0NzQ1LmpwZw==/315x250%23c/70lewF.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "linux",
@@ -37654,7 +39360,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEzMDg1NTg4LnBuZw==/315x250%23c/E5R3A3.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -37678,7 +39384,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzc4NTMwMjUucG5n/315x250%23c/gt39s7.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -37773,7 +39479,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzI1ODE3MDA4LnBuZw==/315x250%23c/6igL29.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -37910,7 +39616,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIzNjcyNzY3LnBuZw==/315x250%23c/c9Th23.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -37955,7 +39661,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE5MjQ0NDc5LnBuZw==/315x250%23c/wtflM3.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -38047,7 +39753,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzk2ODczMTIucG5n/315x250%23c/in3D2N.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -38072,7 +39778,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -38097,7 +39803,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEwMTM5MjUxLnBuZw==/315x250%23c/tItICn.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -38123,7 +39829,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE2NzE3MDc4LnBuZw==/315x250%23c/itNyZG.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -38174,7 +39880,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI3NDg5NDY1LnBuZw==/315x250%23c/DAKmGz.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -38266,7 +39972,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NzAwNjQ1LnBuZw==/315x250%23c/rotceU.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -38351,6 +40057,29 @@
   "title": "побег из бекрумс от дингуса . ramazan",
   "updated": "2026-12-15T10:08:34Z",
   "url": "https://ramazan2097855892176-bee.itch.io/bacrooms-game2-2026"
+ },
+ "itch:ramen-tribe/in-liminal-demo": {
+  "author": "ramen-tribe",
+  "currency": "USD",
+  "description": "You Are In A Liminal Space",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzQ3MzUzMzUucG5n/315x250%23c/VtWpxb.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2020-12-06T03:28:38Z",
+  "tags_matched": [
+   "liminal"
+  ],
+  "title": "In Liminal (Demo)",
+  "updated": "2024-07-03T04:37:29Z",
+  "url": "https://ramen-tribe.itch.io/in-liminal-demo"
  },
  "itch:ramiborni/cut-epic-ai-jam-2026": {
   "author": "ramiborni",
@@ -38495,7 +40224,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzIwNTkyMzIzLmdpZg==/original/XUEB7j.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -38518,7 +40247,7 @@
   ],
   "first_seen": "2026-12-21T10:28:53Z",
   "image": "https://img.itch.zone/aW1nLzI4OTM0MjM4LmdpZg==/original/7FsKjE.gif",
-  "last_seen": "2026-12-21T10:28:53Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -38526,11 +40255,82 @@
   "price_jpy": 0.0,
   "published": "2026-07-30T10:38:16Z",
   "tags_matched": [
-   "backrooms"
+   "backrooms",
+   "liminal-space"
   ],
   "title": "Liminal Space Holiday",
   "updated": "2026-07-30T13:48:03Z",
   "url": "https://ravenhome.itch.io/liminal-space-holiday"
+ },
+ "itch:ravenhome/officer-down": {
+  "author": "ravenhome",
+  "currency": "USD",
+  "description": "Backrooms retro FPS",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzIzNjAyMjI4LmdpZg==/original/09AXjY.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2025-10-14T11:57:07Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "OFFICER DOWN",
+  "updated": "2025-10-24T10:45:31Z",
+  "url": "https://ravenhome.itch.io/officer-down"
+ },
+ "itch:ravenhome/sleep-demon": {
+  "author": "ravenhome",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzI1Nzc3NzgyLmdpZg==/original/QEYFAg.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-02-22T16:33:19Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Sleep Demon",
+  "updated": "2026-03-11T16:37:03Z",
+  "url": "https://ravenhome.itch.io/sleep-demon"
+ },
+ "itch:ravenhome/the-lost-painter": {
+  "author": "ravenhome",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzI1NzkxNzIyLmdpZg==/original/%2FCprmw.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2025-10-11T16:04:26Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "The Lost Painter",
+  "updated": "2026-02-24T18:07:59Z",
+  "url": "https://ravenhome.itch.io/the-lost-painter"
  },
  "itch:ravenstar-games/lost-in-limbo": {
   "author": "ravenstar-games",
@@ -38541,7 +40341,7 @@
   ],
   "first_seen": "2026-12-14T19:06:14Z",
   "image": "https://img.itch.zone/aW1nLzMzNzU4ODUwLnBuZw==/315x250%23c/zMhHSy.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "linux",
@@ -38978,6 +40778,29 @@
   "updated": "2026-12-17T00:35:16Z",
   "url": "https://redcap-games.itch.io/melisa"
  },
+ "itch:redlaser97/project-liminality": {
+  "author": "redlaser97",
+  "currency": "USD",
+  "description": "The tannoy says two swimmers remain. You can only see one, yourself. Explore a Welsh waterpark after closing time.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDk3MjIxLnBuZw==/315x250%23c/k2qAEY.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T21:37:28Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Project Liminality",
+  "updated": "2026-12-27T23:07:11Z",
+  "url": "https://redlaser97.itch.io/project-liminality"
+ },
  "itch:redspringstudio/touchstarved": {
   "author": "redspringstudio",
   "currency": "USD",
@@ -38988,7 +40811,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -39082,7 +40905,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzc5NjE0NTMuanBn/315x250%23c/pFRADO.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -39165,6 +40988,29 @@
   "title": "Stream Clash - Porcelain Wars",
   "updated": "2026-11-29T20:33:20Z",
   "url": "https://reizn7.itch.io/stream-clash-porcelain-wars"
+ },
+ "itch:rem-the-stars/bleedspace": {
+  "author": "rem-the-stars",
+  "currency": "USD",
+  "description": "A short psychological horror game about grief. He just wanted to sleep.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTE4OTkxLnBuZw==/315x250%23c/ZD99%2FJ.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T01:48:15Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Bleedspace",
+  "updated": "2026-12-28T02:05:57Z",
+  "url": "https://rem-the-stars.itch.io/bleedspace"
  },
  "itch:renansimmoesgmailcom/confia": {
   "author": "renansimmoesgmailcom",
@@ -39268,7 +41114,7 @@
   ],
   "first_seen": "2026-11-30T13:32:45Z",
   "image": "https://img.itch.zone/aW1nLzEwNDQzNzAxLnBuZw==/315x250%23c/wE01q%2F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -39471,6 +41317,29 @@
   "title": "Endless Night",
   "updated": "2026-11-14T15:24:29Z",
   "url": "https://rhinochoc.itch.io/endless-night"
+ },
+ "itch:riachio/as-written": {
+  "author": "riachio",
+  "currency": "USD",
+  "description": "A closing checklist where every answer you write becomes true.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTg4NjA4LnBuZw==/315x250%23c/VbRCYT.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T01:06:03Z",
+  "tags_matched": [
+   "liminal"
+  ],
+  "title": "As Written",
+  "updated": "2026-12-28T11:11:02Z",
+  "url": "https://riachio.itch.io/as-written"
  },
  "itch:rideover/raid-over-woskom": {
   "author": "rideover",
@@ -39690,7 +41559,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI0NTY0OTIzLnBuZw==/315x250%23c/I43yxJ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -39994,7 +41863,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI0NjY5MDUxLnBuZw==/315x250%23c/fihapc.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -40018,7 +41887,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI1MzAzODc4LmdpZg==/original/1bdgWv.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -40054,6 +41923,30 @@
   "title": "Poubelle City Métropolitain Zinzin",
   "updated": "2026-11-22T23:07:50Z",
   "url": "https://rono-ok.itch.io/poubelle-city-mtropolitain-zinzin"
+ },
+ "itch:roromai/1842": {
+  "author": "roromai",
+  "currency": "USD",
+  "description": "Same station, same train, every evening. Look carefully before you board.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDU2NDMzLnBuZw==/315x250%23c/JDpp9u.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "osx",
+   "windows"
+  ],
+  "price": 1.99,
+  "price_jpy": 298.5,
+  "published": "2026-12-22T16:48:52Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "18:42",
+  "updated": "2026-12-27T19:55:11Z",
+  "url": "https://roromai.itch.io/1842"
  },
  "itch:ros-skl/scpsecond": {
   "author": "ros-skl",
@@ -40501,6 +42394,29 @@
   "updated": "2026-12-24T10:11:27Z",
   "url": "https://rylannnn.itch.io/lullaby"
  },
+ "itch:ryomengames/the-backrooms": {
+  "author": "ryomengames",
+  "currency": "USD",
+  "description": "Explore the endless yellow corridors. Find a way out. You are not alone.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTQ0NzI2LnBuZw==/315x250%23c/3jGEc4.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 4.99,
+  "price_jpy": 748.5,
+  "published": "2026-12-26T16:53:40Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "The Backrooms",
+  "updated": "2026-12-27T18:23:54Z",
+  "url": "https://ryomengames.itch.io/the-backrooms"
+ },
  "itch:ryon-games/five-nights-at-friedrichs": {
   "author": "ryon-games",
   "currency": "USD",
@@ -40646,6 +42562,29 @@
   "updated": "2026-11-30T20:08:10Z",
   "url": "https://sailor24.itch.io/peglet"
  },
+ "itch:salam42007-alt/border-crossers-guard": {
+  "author": "salam42007-alt",
+  "currency": "USD",
+  "description": "Inspect drivers at a foggy night checkpoint. Spot the mutants before they slip through.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyNTAwLnBuZw==/315x250%23c/X%2FE3%2Fc.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:26:48Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Border Crossers Guard",
+  "updated": "2026-12-28T09:42:43Z",
+  "url": "https://salam42007-alt.itch.io/border-crossers-guard"
+ },
  "itch:salamendigames/topocalypse": {
   "author": "salamendigames",
   "currency": "USD",
@@ -40702,7 +42641,7 @@
   ],
   "first_seen": "2026-12-17T09:44:46Z",
   "image": "https://img.itch.zone/aW1nLzMxMTk3MjMzLnBuZw==/315x250%23c/YG3lRf.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -40749,7 +42688,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEwMTQwMDgwLnBuZw==/315x250%23c/kZueVr.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "osx",
    "windows"
@@ -41133,6 +43072,27 @@
   "updated": "2025-09-04T23:12:15Z",
   "url": "https://saucekye.itch.io/wop"
  },
+ "itch:saudistudio/still": {
+  "author": "saudistudio",
+  "currency": "USD",
+  "description": "Backrooms",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzM3NzA2LnBuZw==/315x250%23c/idT9H3.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T17:07:57Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Still",
+  "updated": "2026-12-25T13:49:02Z",
+  "url": "https://saudistudio.itch.io/still"
+ },
  "itch:savepoint-games/content-goblin": {
   "author": "savepoint-games",
   "currency": "USD",
@@ -41306,7 +43266,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE5MTE4NDIyLmdpZg==/original/firNeO.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -41330,7 +43290,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzcyODM3ODAucG5n/315x250%23c/ecoxg0.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -41636,7 +43596,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "osx",
@@ -42480,6 +44440,30 @@
   "updated": "2026-12-04T01:46:38Z",
   "url": "https://shotframe.itch.io/gravewire"
  },
+ "itch:shrooms-dev/anthology-of-fear-demo": {
+  "author": "shrooms-dev",
+  "currency": "USD",
+  "description": "Explore unsettling liminal locations and solve riddles.",
+  "feeds": [
+   "popular",
+   "top_rated"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzEwMTk4ODkwLmpwZw==/315x250%23c/8HQ3Cw.jpg",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2022-10-03T13:50:03Z",
+  "tags_matched": [
+   "liminal"
+  ],
+  "title": "Anthology Of Fear DEMO",
+  "updated": "2022-10-04T07:48:57Z",
+  "url": "https://shrooms-dev.itch.io/anthology-of-fear-demo"
+ },
  "itch:shubh355/just-let-me-in": {
   "author": "shubh355",
   "currency": "USD",
@@ -43239,6 +45223,27 @@
   "updated": "2025-07-04T21:45:40Z",
   "url": "https://smellygoobus.itch.io/shrimpos-demise"
  },
+ "itch:smilertron/ad-nauseam-demo-1": {
+  "author": "smilertron",
+  "currency": "USD",
+  "description": "Go through doors, solve puzzles, and sit with a weird narrator.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzM2ODk2LnBuZw==/315x250%23c/RaoHr7.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T16:57:48Z",
+  "tags_matched": [
+   "liminal"
+  ],
+  "title": "Ad Nauseam - Demo 1",
+  "updated": "2026-12-24T17:14:47Z",
+  "url": "https://smilertron.itch.io/ad-nauseam-demo-1"
+ },
  "itch:smithy61/world-zombie": {
   "author": "smithy61",
   "currency": "USD",
@@ -43261,6 +45266,29 @@
   "title": "World Zombie",
   "updated": "2026-12-24T09:16:14Z",
   "url": "https://smithy61.itch.io/world-zombie"
+ },
+ "itch:snoopyzak/noclip-banana": {
+  "author": "snoopyzak",
+  "currency": "USD",
+  "description": "You are a banana cat in the backrooms. You will cry.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTI3NDQzLnBuZw==/315x250%23c/vSa0yo.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T03:45:15Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "NO-CLIP BANANA",
+  "updated": "2026-12-28T03:58:23Z",
+  "url": "https://snoopyzak.itch.io/noclip-banana"
  },
  "itch:snovaa/n-world": {
   "author": "snovaa",
@@ -43457,7 +45485,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI5MjQyOTk5LmpwZw==/315x250%23c/mHXUkG.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -43616,7 +45644,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE5MzU0MjE3LnBuZw==/315x250%23c/9kuHwt.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -43643,7 +45671,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -44032,6 +46060,29 @@
   "updated": "2026-11-15T05:42:27Z",
   "url": "https://srnewvegas.itch.io/un-mundo-maravilloso"
  },
+ "itch:srstudiogames/three-dinners": {
+  "author": "srstudiogames",
+  "currency": "USD",
+  "description": "You are a tick, you can't see and you need three dinners. Feel what comes past and grab the right one.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU1MzMzLnBuZw==/315x250%23c/OI%2FKE1.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:02:43Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Three Dinners",
+  "updated": "2026-12-28T10:06:18Z",
+  "url": "https://srstudiogames.itch.io/three-dinners"
+ },
  "itch:ssebaaa/the-house-ages-in-the-dark": {
   "author": "ssebaaa",
   "currency": "USD",
@@ -44155,7 +46206,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzEwMTIxNDIwLmpwZw==/315x250%23c/gFoqb4.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -44177,7 +46228,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzg4ODk1MzMucG5n/315x250%23c/xUcVnQ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -44201,7 +46252,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzc5ODA0MDQucG5n/315x250%23c/I5rCWh.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -44738,7 +46789,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzYwMjU5NTIuanBn/315x250%23c/Acl6jq.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -44797,6 +46848,29 @@
   "title": "The Brass Key",
   "updated": "2026-12-17T08:13:57Z",
   "url": "https://suhailahmad916sgmailcom.itch.io/the-brass-key"
+ },
+ "itch:sulaiman164/mafia-town": {
+  "author": "sulaiman164",
+  "currency": "USD",
+  "description": "A small town, five nights, and one of you is a traitor. A 3D multiplayer horror game to play with friends or strangers.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTU2Mzg1LnBuZw==/315x250%23c/P5mrQy.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T10:11:24Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Mafia Town",
+  "updated": "2026-12-28T10:20:10Z",
+  "url": "https://sulaiman164.itch.io/mafia-town"
  },
  "itch:sullyjrose/backroads": {
   "author": "sullyjrose",
@@ -45296,7 +47370,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxNzY1NDQ3LnBuZw==/315x250%23c/MXfRuT.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -45320,7 +47394,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEzNDc2MDE0LnBuZw==/315x250%23c/jtqaJ1.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -45522,6 +47596,29 @@
   "updated": "2026-11-26T10:49:19Z",
   "url": "https://tacoz1105.itch.io/no-two-weeks-notice"
  },
+ "itch:takhun/nowhere-vhs-dreamcore": {
+  "author": "takhun",
+  "currency": "USD",
+  "description": "Step inside a forgotten tape. A liminal VHS dreamcore exploration experience.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDc1ODYzLnBuZw==/315x250%23c/7KJX9I.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T18:24:09Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "NOWHERE — VHS Dreamcore",
+  "updated": "2026-12-27T18:45:14Z",
+  "url": "https://takhun.itch.io/nowhere-vhs-dreamcore"
+ },
  "itch:tamanidamani/nijikas-ahoge": {
   "author": "tamanidamani",
   "currency": "USD",
@@ -45567,6 +47664,29 @@
   "title": "Santa Man Burger",
   "updated": "2026-12-21T09:29:36Z",
   "url": "https://tangel-dangel69.itch.io/santa-man-burger"
+ },
+ "itch:tap-grove-games/hushtread": {
+  "author": "tap-grove-games",
+  "currency": "USD",
+  "description": "Bring the keys to the lift in an endless, empty hotel. The Porter can only walk where you have walked.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTQ5ODI1LmdpZg==/original/QlsLST.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T17:42:03Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Hushtread",
+  "updated": "2026-12-27T15:32:57Z",
+  "url": "https://tap-grove-games.itch.io/hushtread"
  },
  "itch:tapergames/the-worlds-scariest-christmas-game": {
   "author": "tapergames",
@@ -45736,16 +47856,16 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0NjE5NDk2LnBuZw==/315x250%23c/pkpeRu.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
-  "price": 7.49,
-  "price_jpy": 1460.55,
+  "price": 6.0,
+  "price_jpy": 1170.0,
   "published": "2026-12-23T14:52:27Z",
   "tags_matched": [
    "liminal"
   ],
   "title": "Soviet Lab Pack – Secret Laboratory, Test Chamber & Specimen Tanks (Horror / Low Poly)",
-  "updated": "2026-12-23T15:39:39Z",
+  "updated": "2026-12-27T09:36:05Z",
   "url": "https://teabagflux.itch.io/soviet-lab-pack-secret-laboratory-test-chamber-specimen-tanks-horror-low-poly"
  },
  "itch:teagher/liminascent": {
@@ -45757,7 +47877,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEyMTA3MjM1LnBuZw==/315x250%23c/LmPPjQ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -45898,7 +48018,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1hZ2UvMTA2NTk5LzU4NjAxMi5naWY=/original/%2Fz0let.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -46113,7 +48233,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE1MDU2ODk0LmpwZw==/315x250%23c/HjLurt.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -46242,6 +48362,30 @@
   "title": "FartiGang",
   "updated": "2026-11-19T07:50:49Z",
   "url": "https://th3sniff.itch.io/fartiboy"
+ },
+ "itch:tharealvadez/backroomz": {
+  "author": "tharealvadez",
+  "currency": "USD",
+  "description": "A found-footage horror game. You, an old camcorder, and rooms that never end.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTgzNzAzLnBuZw==/315x250%23c/9FgMdQ.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 2.49,
+  "price_jpy": 373.5,
+  "published": "2026-12-27T00:09:27Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "Backroomz",
+  "updated": "2026-12-27T17:26:52Z",
+  "url": "https://tharealvadez.itch.io/backroomz"
  },
  "itch:the-alien01/backrooms": {
   "author": "the-alien01",
@@ -46436,7 +48580,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMyNDAyMjkzLmpwZw==/315x250%23c/XqrnHM.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -46527,7 +48671,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzg1NDIzNzUucG5n/315x250%23c/MdZp8J.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -46739,7 +48883,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEwMzk1Mjk1LmpwZw==/315x250%23c/7p0A%2Fn.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -46762,7 +48906,7 @@
   ],
   "first_seen": "2026-12-17T09:44:46Z",
   "image": "https://img.itch.zone/aW1nLzM0MDUxMjY5LnBuZw==/315x250%23c/iWbPAg.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -46776,6 +48920,29 @@
   "title": "Project BackB - Backrooms",
   "updated": "2026-12-19T05:44:31Z",
   "url": "https://theivan321.itch.io/project-backb"
+ },
+ "itch:thekersh/gamble": {
+  "author": "thekersh",
+  "currency": "USD",
+  "description": "Every gamble is free. It just never costs you money.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTQxNTU5LnBuZw==/315x250%23c/WROsfD.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T07:02:02Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "GamBle",
+  "updated": "2026-12-28T10:55:11Z",
+  "url": "https://thekersh.itch.io/gamble"
  },
  "itch:thelazysavant/worlds-worst-job-interview": {
   "author": "thelazysavant",
@@ -47172,6 +49339,54 @@
   "updated": "2026-11-15T20:04:36Z",
   "url": "https://thovex.itch.io/away-with-you-vile-hero"
  },
+ "itch:three34/after-hours": {
+  "author": "three34",
+  "currency": "USD",
+  "description": "You fell asleep at work. Every place you have ever waited in is joined together.",
+  "feeds": [
+   "newest",
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTIxNjkzLnBuZw==/315x250%23c/Kjim6Y.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T12:41:15Z",
+  "tags_matched": [
+   "liminal",
+   "liminal-space"
+  ],
+  "title": "After Hours",
+  "updated": "2026-12-26T12:50:27Z",
+  "url": "https://three34.itch.io/after-hours"
+ },
+ "itch:thufly-games/curse-of-ikot-demo": {
+  "author": "thufly-games",
+  "currency": "USD",
+  "description": "First-person PS1-style horror. Wake up in a dark house, find your little sister Eve, and hide from Null.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTUyMjE2LnBuZw==/315x250%23c/PYU6LZ.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-28T09:19:01Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Curse of Ikot (Demo)",
+  "updated": "2026-12-28T10:58:06Z",
+  "url": "https://thufly-games.itch.io/curse-of-ikot-demo"
+ },
  "itch:thunderlips79/fear-the-light": {
   "author": "thunderlips79",
   "currency": "USD",
@@ -47480,7 +49695,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxMTQxODI4LmpwZw==/315x250%23c/TwETGq.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -47741,6 +49956,29 @@
   "updated": "2022-09-13T22:53:22Z",
   "url": "https://torch60.itch.io/brave-hero-yuusha-ex"
  },
+ "itch:tornado-ex/endless-fields": {
+  "author": "tornado-ex",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTY2MzM4LnBuZw==/315x250%23c/NCq0QO.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T20:42:01Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Endless Fields",
+  "updated": "2026-12-26T20:48:18Z",
+  "url": "https://tornado-ex.itch.io/endless-fields"
+ },
  "itch:totally-fungal/drowned": {
   "author": "totally-fungal",
   "currency": "USD",
@@ -47750,7 +49988,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEwMDA0NjQxLnBuZw==/315x250%23c/qIQwSc.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -47775,7 +50013,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzkzMzk2MTIucG5n/315x250%23c/MbTPqo.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -48092,6 +50330,29 @@
   "updated": "2026-12-04T18:55:13Z",
   "url": "https://truetiergames.itch.io/stray-current"
  },
+ "itch:truvex-interactive/the-backrooms-level-0": {
+  "author": "truvex-interactive",
+  "currency": "USD",
+  "description": "3D Backrooms Level 0 survival horror. Collect 5 cores, avoid the entity, open the exit door.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzUyODIzLnBuZw==/315x250%23c/ZgpsYo.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T20:03:17Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "THE BACKROOMS: LEVEL 0",
+  "updated": "2026-12-24T20:13:24Z",
+  "url": "https://truvex-interactive.itch.io/the-backrooms-level-0"
+ },
  "itch:trxzlol/gorilla-purgatory": {
   "author": "trxzlol",
   "currency": "USD",
@@ -48215,7 +50476,7 @@
   ],
   "first_seen": "2026-12-24T10:16:17Z",
   "image": "https://img.itch.zone/aW1nLzM0Njc2OTcxLnBuZw==/315x250%23c/Kg8um%2F.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -48229,6 +50490,27 @@
   "title": "I Don't Know Where This Is",
   "updated": "2026-12-24T03:17:20Z",
   "url": "https://tuck43.itch.io/i-dont-know-where-this-is"
+ },
+ "itch:tuckerontop/chad-tag-horror": {
+  "author": "tuckerontop",
+  "currency": "USD",
+  "description": "A VR monkey game with mining, cosmetics and things that chase you.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODc1MjY5LnBuZw==/315x250%23c/AEPF6B.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T00:27:38Z",
+  "tags_matched": [
+   "backrooms"
+  ],
+  "title": "Chad Tag Horror",
+  "updated": "2026-12-26T01:07:05Z",
+  "url": "https://tuckerontop.itch.io/chad-tag-horror"
  },
  "itch:tunanh007/sinhvienkyan": {
   "author": "tunanh007",
@@ -48356,7 +50638,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxNDU3ODc1LmpwZw==/315x250%23c/mdJM5E.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "windows"
@@ -49607,7 +51889,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE4OTMzNDQyLmpwZWc=/315x250%23c/Sqr1Gx.jpeg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -49783,7 +52065,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzIyODY1NzE2LnBuZw==/315x250%23c/PeXLmk.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -50190,6 +52472,30 @@
   "updated": "2026-11-05T12:22:25Z",
   "url": "https://vox-zthorn.itch.io/tck-bomberman"
  },
+ "itch:voyagerplay/async-threshold": {
+  "author": "voyagerplay",
+  "currency": "USD",
+  "description": "Open the door to the Backrooms. Hang the cameras. Do not run.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MDk1MTAxLnBuZw==/315x250%23c/sqJABV.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-27T21:21:55Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "Async Threshold",
+  "updated": "2026-12-27T21:25:20Z",
+  "url": "https://voyagerplay.itch.io/async-threshold"
+ },
  "itch:vrakpaint/kevin-and-kyle-fight-for-the-apple": {
   "author": "vrakpaint",
   "currency": "USD",
@@ -50311,7 +52617,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzE0NTU3OTk5LmdpZg==/original/bTWEyd.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -50336,7 +52642,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEzNzQ4Mjk4LnBuZw==/315x250%23c/iZPWf5.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -50430,7 +52736,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzcxMDUyNjUucG5n/315x250%23c/%2FSHfYQ.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -50690,7 +52996,7 @@
   ],
   "first_seen": "2026-12-07T13:16:15Z",
   "image": "https://img.itch.zone/aW1nLzI1MTcyODcxLmpwZw==/315x250%23c/Te%2BD3l.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -51294,7 +53600,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxODg5ODc4LnBuZw==/315x250%23c/WuiYsE.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -51388,7 +53694,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMwNjQ5MDMxLnBuZw==/315x250%23c/bt28bc.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "html"
   ],
@@ -52007,6 +54313,31 @@
   "updated": "2026-12-03T00:00:15Z",
   "url": "https://yana1a.itch.io/b2"
  },
+ "itch:yassdev/santa-massacre": {
+  "author": "yassdev",
+  "currency": "USD",
+  "description": "A Christmas horror game with PS1 graphics. It listens to your microphone.",
+  "feeds": [
+   "popular"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NjM0OTQ5LmdpZg==/original/0xh61c.gif",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "linux",
+   "osx",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-23T16:54:20Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "Santa Massacre",
+  "updated": "2026-12-27T15:55:41Z",
+  "url": "https://yassdev.itch.io/santa-massacre"
+ },
  "itch:yatoimtop/liminal-ranger": {
   "author": "yatoimtop",
   "currency": "USD",
@@ -52017,7 +54348,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzUwMjQ1MjkuanBn/315x250%23c/27%2BR%2Fo.jpg",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "windows"
@@ -52126,6 +54457,29 @@
   "updated": "2026-11-30T12:25:48Z",
   "url": "https://yeowchie-compiler.itch.io/clocking-out"
  },
+ "itch:yeshenshadow-art/limen": {
+  "author": "yeshenshadow-art",
+  "currency": "USD",
+  "description": "小鸭子说它没看你。再靠近一步试试？ The duck says it isn’t looking. Take one more step.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0OTQyNDkyLnBuZw==/315x250%23c/x93uVW.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-26T15:56:49Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "阈境 | LIMEN",
+  "updated": "2026-12-26T16:40:11Z",
+  "url": "https://yeshenshadow-art.itch.io/limen"
+ },
  "itch:yeswhat/where": {
   "author": "yeswhat",
   "currency": "USD",
@@ -52136,7 +54490,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzI2MDIwMjcyLnBuZw==/315x250%23c/1grVBh.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "linux",
@@ -52175,6 +54529,30 @@
   "title": "[FIRST UPDATE]Escape",
   "updated": "2026-12-20T08:38:13Z",
   "url": "https://ygcsss.itch.io/escape"
+ },
+ "itch:yksanjo1/the-yellow-hours": {
+  "author": "yksanjo1",
+  "currency": "USD",
+  "description": "A first-person chase through endless yellow rooms.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0ODY5MTUyLnBuZw==/315x250%23c/iLzCd%2B.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "html"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T23:35:13Z",
+  "tags_matched": [
+   "backrooms",
+   "liminal-space"
+  ],
+  "title": "The Yellow Hours",
+  "updated": "2026-12-26T01:46:50Z",
+  "url": "https://yksanjo1.itch.io/the-yellow-hours"
  },
  "itch:yl1204/a-perfect-kitchen": {
   "author": "yl1204",
@@ -52221,6 +54599,30 @@
   "title": "UNSUBSCRIBE.EXE",
   "updated": "2026-11-30T03:57:34Z",
   "url": "https://yngkmai.itch.io/unsubscribe-exe"
+ },
+ "itch:yodak/who-killed-english": {
+  "author": "yodak",
+  "currency": "USD",
+  "description": "",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzY2NDE3LnBuZw==/315x250%23c/4GZqMp.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-25T01:23:48Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "Who killed English?",
+  "updated": "2026-12-25T02:08:20Z",
+  "url": "https://yodak.itch.io/who-killed-english"
  },
  "itch:yonderkit/odd-hallway": {
   "author": "yonderkit",
@@ -52360,6 +54762,30 @@
   "updated": "2026-04-01T16:01:54Z",
   "url": "https://younghorses.itch.io/rebungered"
  },
+ "itch:ysouls/veille-double-tour": {
+  "author": "ysouls",
+  "currency": "USD",
+  "description": "Anfa, Casablanca. 03 h 17. Vous avez fermé à double tour. Quelqu’un vient de tourner la poignée.",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM1MTExMzI5LnBuZw==/315x250%23c/sHjwZL.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "osx",
+   "windows"
+  ],
+  "price": 2.99,
+  "price_jpy": 448.5,
+  "published": "2026-12-28T00:13:44Z",
+  "tags_matched": [
+   "horror"
+  ],
+  "title": "VEILLE — Double Tour",
+  "updated": "2026-12-28T10:55:10Z",
+  "url": "https://ysouls.itch.io/veille-double-tour"
+ },
  "itch:yu930306/bao-da-dong-shi-zhang": {
   "author": "yu930306",
   "currency": "USD",
@@ -52415,7 +54841,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzMxNzAyNzU0LnBuZw==/315x250%23c/kxkQyg.png",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [],
   "price": 0.0,
   "price_jpy": 0.0,
@@ -52437,7 +54863,7 @@
   ],
   "first_seen": "2026-12-04T19:00:07Z",
   "image": "https://img.itch.zone/aW1nLzEwODQ2MzMwLmdpZg==/original/QMNBDk.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "windows"
   ],
@@ -52849,7 +55275,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzIxNTI3NTAuZ2lm/original/zeDrXs.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "linux",
    "osx",
@@ -52911,6 +55337,29 @@
   "title": "Last Shift at St. Jude's",
   "updated": "2026-12-04T18:54:51Z",
   "url": "https://zerodepend.itch.io/last-shift-at-st-judes"
+ },
+ "itch:zerodreams/the-lamppost-is-a-lie": {
+  "author": "zerodreams",
+  "currency": "USD",
+  "description": "What did you do to end up here?",
+  "feeds": [
+   "newest"
+  ],
+  "first_seen": "2026-12-28T11:22:04Z",
+  "image": "https://img.itch.zone/aW1nLzM0NzMxODQ3LnBuZw==/315x250%23c/0FQ7rC.png",
+  "last_seen": "2026-12-28T11:22:04Z",
+  "platforms": [
+   "windows"
+  ],
+  "price": 0.0,
+  "price_jpy": 0.0,
+  "published": "2026-12-24T15:44:15Z",
+  "tags_matched": [
+   "liminal-space"
+  ],
+  "title": "The Lamppost is a Lie",
+  "updated": "2026-12-24T17:08:51Z",
+  "url": "https://zerodreams.itch.io/the-lamppost-is-a-lie"
  },
  "itch:zerotracestudios/backrooms-infinite": {
   "author": "zerotracestudios",
@@ -53032,7 +55481,7 @@
   ],
   "first_seen": "2026-11-14T17:50:58Z",
   "image": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
-  "last_seen": "2026-12-24T10:16:17Z",
+  "last_seen": "2026-12-28T11:22:04Z",
   "platforms": [
    "android",
    "osx",
